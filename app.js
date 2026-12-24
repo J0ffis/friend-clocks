@@ -19,12 +19,17 @@ function isZone(zone) {
   }
 }
 
+// A trip's last day is stored as YYYY-MM-DD.
+function isDay(text) {
+  return /^\d{4}-\d{2}-\d{2}$/.test(text) && !Number.isNaN(Date.parse(text));
+}
+
 // Anything from storage, a file or a link passes through here.
 function clean(list) {
   if (!Array.isArray(list)) return [];
   return list
-    .filter((f) => f && typeof f.name === "string" && f.name.trim() && Object.hasOwn(CULTURES, f.country) && typeof f.zone === "string" && isZone(f.zone))
-    .map((f) => ({ id: crypto.randomUUID?.() ?? String(Math.random()), name: f.name.trim().slice(0, 40), country: f.country, zone: f.zone }));
+    .filter((f) => f && typeof f.name === "string" && f.name.trim() && Object.hasOwn(CULTURES, f.country) && typeof f.zone === "string" && isZone(f.zone) && (f.until == null || isDay(f.until)))
+    .map((f) => ({ id: crypto.randomUUID?.() ?? String(Math.random()), name: f.name.trim().slice(0, 40), country: f.country, zone: f.zone, ...(f.until && { until: f.until }) }));
 }
 
 function load() {
@@ -44,12 +49,12 @@ function save() {
   }
 }
 
-const portable = () => state.friends.map(({ name, country, zone }) => ({ name, country, zone }));
+const portable = () => state.friends.map(({ name, country, zone, until }) => ({ name, country, zone, until }));
 
 function merge(list) {
-  const key = (f) => `${f.name}|${f.country}|${f.zone}`;
+  const key = (f) => `${f.name}|${f.country}|${f.zone}|${f.until ?? ""}`;
   const have = new Set(state.friends.map(key));
-  const fresh = clean(list).filter((f) => !have.has(key(f)));
+  const fresh = clean(list).filter((f) => !have.has(key(f)) && !isOver(f));
   state.friends.push(...fresh);
   save();
   render();
@@ -92,6 +97,30 @@ function holidayInfo(culture, wall) {
   if (!next) return { isToday: false, text: "No upcoming holiday listed" };
   const wait = next.day - today;
   return { isToday: false, text: `Next: ${next.name} ${wait === 1 ? "tomorrow" : `in ${wait} days`}` };
+}
+
+// ---------- trips ----------
+
+// Days until the trip's last day, on the clock's own calendar. Negative once it is over.
+const daysLeft = (friend, date) => Date.parse(friend.until) / DAY - dayNumber(wallClock(date, friend.zone));
+
+const isOver = (friend) => Boolean(friend.until) && daysLeft(friend, new Date()) < 0;
+
+function tripText(friend, date) {
+  const left = daysLeft(friend, date);
+  if (left < 0) return "✈️ Trip will be over by then";
+  const day = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", weekday: "short", month: "short", day: "numeric" }).format(Date.parse(friend.until));
+  return `✈️ Here until ${day} · ${left === 0 ? "last day" : `${left} day${left === 1 ? "" : "s"} left`}`;
+}
+
+// Doesn't save, because a tab left open could overwrite newer changes from another tab.
+// Finished trips still in storage are dropped the next time the page opens.
+function removeFinishedTrips() {
+  const over = state.friends.filter(isOver);
+  if (!over.length) return false;
+  state.friends = state.friends.filter((f) => !over.includes(f));
+  say(`Trip over, clock removed: ${over.map((f) => f.name).join(", ")}.`);
+  return true;
 }
 
 // ---------- rendering ----------
@@ -153,6 +182,7 @@ function render() {
 }
 
 function tick() {
+  if (removeFinishedTrips()) return render();
   const date = viewedDate();
   const mine = wallClock(date, localZone);
   $("local-time").textContent = timeText(date, localZone);
@@ -180,6 +210,8 @@ function tick() {
     set(".sky", icon);
     set(".zone", `${culture.country} · ${friend.zone.replaceAll("_", " ")}`);
     set(".time", timeText(date, friend.zone));
+    card.querySelector(".trip").hidden = !friend.until;
+    if (friend.until) set(".trip", tripText(friend, date));
     set(".date", new Intl.DateTimeFormat("en-US", { timeZone: friend.zone, weekday: "long", month: "long", day: "numeric" }).format(date));
     set(".diff", describeDiff(wall, mine));
     set(".vibe", mood);
@@ -242,6 +274,13 @@ function showZones(country, saved) {
   $("f-zone-auto").textContent = options.length === 1 ? `Time zone: ${options[0].text}` : "";
 }
 
+// Disabled while hidden, so an empty date can't block saving.
+function showTrip(on) {
+  $("f-trip").checked = on;
+  $("f-until").disabled = !on;
+  $("f-until-pick").hidden = !on;
+}
+
 function openDialog(friend) {
   editingId = friend?.id ?? null;
   $("dialog-title").textContent = friend ? "Edit friend" : "Add friend";
@@ -249,6 +288,8 @@ function openDialog(friend) {
   $("f-search").value = "";
   listCountries("", friend?.country ?? "JP");
   showZones($("f-country").value, friend?.zone);
+  $("f-until").value = friend?.until ?? "";
+  showTrip(Boolean(friend?.until));
   $("f-error").textContent = "";
   $("friend-dialog").showModal();
   $("f-country").selectedOptions[0]?.scrollIntoView({ block: "nearest" });
@@ -265,14 +306,20 @@ function setup() {
   });
   $("f-country").addEventListener("change", (e) => showZones(e.target.value));
 
+  $("f-trip").addEventListener("change", (e) => showTrip(e.target.checked));
+
   $("add-btn").addEventListener("click", () => openDialog());
   $("cancel-btn").addEventListener("click", () => $("friend-dialog").close());
   $("friend-form").addEventListener("submit", (e) => {
     e.preventDefault();
     const zone = $("f-zone").value;
-    const [friend] = clean([{ name: $("f-name").value, country: $("f-country").value, zone }]);
+    const [friend] = clean([{ name: $("f-name").value, country: $("f-country").value, zone, until: $("f-trip").checked ? $("f-until").value : undefined }]);
     if (!friend) {
       $("f-error").textContent = "Enter a name and pick a country.";
+      return;
+    }
+    if (isOver(friend)) {
+      $("f-error").textContent = "That day is already over there. Pick a later one.";
       return;
     }
     const index = state.friends.findIndex((f) => f.id === editingId);
@@ -296,7 +343,7 @@ function setup() {
     const url = `${location.href.split("#")[0]}#friends=${encodeURIComponent(JSON.stringify(portable()))}`;
     try {
       await navigator.clipboard.writeText(url);
-      say("Link copied. It contains your friends' names, so send it only to people you trust.");
+      say("Link copied. It contains your friends' names and trip dates, so send it only to people you trust.");
     } catch {
       location.hash = url.split("#")[1];
       say("Couldn't copy automatically. Copy the link from the address bar.");
@@ -326,6 +373,7 @@ function setup() {
   $("incoming-no").addEventListener("click", closeIncoming);
   window.addEventListener("hashchange", readLink);
 
+  if (removeFinishedTrips()) save();
   readLink();
   render();
   setInterval(tick, 1000);
@@ -341,11 +389,11 @@ function setShift(hours) {
 function readLink() {
   if (!location.hash.startsWith("#friends=")) return;
   try {
-    incoming = clean(JSON.parse(decodeURIComponent(location.hash.slice(9))));
+    incoming = clean(JSON.parse(decodeURIComponent(location.hash.slice(9)))).filter((f) => !isOver(f));
   } catch {
     incoming = [];
   }
-  if (!incoming.length) return say("That share link didn't contain any friends.");
+  if (!incoming.length) return say("That share link has no friends to add, or their trips are over.");
   $("incoming-text").textContent = `This link shares: ${incoming.map((f) => f.name).join(", ")}.`;
   $("incoming").hidden = false;
 }

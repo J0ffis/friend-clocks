@@ -48,6 +48,11 @@
         <select id="f-zone"></select>
       </label>
       <p id="f-zone-auto" class="zone"></p>
+      <label class="check"><input id="f-trip" type="checkbox"> Just visiting (temporary clock)</label>
+      <label id="f-until-pick" hidden>Last day there
+        <input id="f-until" type="date" required disabled>
+        <small>The clock removes itself when this day ends there.</small>
+      </label>
       <p id="f-error" class="error" role="alert"></p>
       <div class="actions">
         <button type="button" id="cancel-btn">Cancel</button>
@@ -63,6 +68,7 @@
         <span class="sky"></span>
       </div>
       <p class="zone"></p>
+      <p class="trip" hidden></p>
       <p class="time"></p>
       <p class="date"></p>
       <p><span class="diff"></span> <span class="vibe"></span></p>
