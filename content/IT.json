@@ -159,6 +159,982 @@
                       "lang":  "it",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Italian_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A buon intenditor, poche parole.",
+                      "meaning":  "A word to the wise is enough.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_buon_intenditor_poche_parole"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A mali estremi, estremi rimedi.",
+                      "meaning":  "Desperate times call for desperate measures.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_mali_estremi,_estremi_rimedi"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Acqua passata non macina più.",
+                      "meaning":  "Let bygones be bygones; what's done is done.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/acqua_passata_non_macina_pi%C3%B9"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ad ognuno il suo.",
+                      "meaning":  "To each his own.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ad_ognuno_il_suo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Aiutati che il ciel t'aiuta.",
+                      "meaning":  "Heaven helps those who help themselves.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/aiutati_che_il_ciel_t'aiuta"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ambasciator non porta pena.",
+                      "meaning":  "Don't shoot the messenger.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ambasciator_non_porta_pena"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Can che abbaia non morde.",
+                      "meaning":  "A barking dog doesn't bite.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/can_che_abbaia_non_morde"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chi cerca trova.",
+                      "meaning":  "Seek and you shall find.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chi_cerca_trova"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chi la dura la vince.",
+                      "meaning":  "Whoever perseveres is likely to succeed.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chi_la_dura_la_vince"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chi nasce tondo non muore quadrato.",
+                      "meaning":  "Whoever is born round doesn't die square: a leopard cannot change its spots.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chi_nasce_tondo_non_muore_quadrato"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chi non risica non rosica.",
+                      "meaning":  "Nothing ventured, nothing gained.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chi_non_risica_non_rosica"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chi non semina non raccoglie.",
+                      "meaning":  "Whoever doesn't sow doesn't reap: success takes hard work.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chi_non_semina_non_raccoglie"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chi si accontenta gode.",
+                      "meaning":  "A contented mind is a perpetual feast.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chi_si_accontenta_gode"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chi si loda s'imbroda.",
+                      "meaning":  "Those who praise themselves stain themselves: self-praise is no recommendation.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chi_si_loda_s'imbroda"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chi troppo vuole nulla stringe.",
+                      "meaning":  "Grasp all, lose all.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chi_troppo_vuole_nulla_stringe"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chi trova un amico trova un tesoro.",
+                      "meaning":  "A good friend is worth their weight in gold.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chi_trova_un_amico_trova_un_tesoro"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chi va piano va sano e va lontano.",
+                      "meaning":  "Slow and steady wins the race.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chi_va_piano_va_sano_e_va_lontano"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chi vivrà vedrà.",
+                      "meaning":  "Whoever lives will see: time will tell.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chi_vivr%C3%A0_vedr%C3%A0"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cosa fatta capo ha.",
+                      "meaning":  "What's done is done; no use crying over spilt milk.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cosa_fatta_capo_ha"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Del senno di poi son piene le fosse.",
+                      "meaning":  "Hindsight is 20/20.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/del_senno_di_poi_son_piene_le_fosse"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Di notte tutti i gatti sono bigi.",
+                      "meaning":  "All cats are grey in the dark.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/di_notte_tutti_i_gatti_sono_bigi"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Dio li fa e poi li accoppia.",
+                      "meaning":  "Birds of a feather flock together.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Dio_li_fa_e_poi_li_accoppia"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Fra i due litiganti il terzo gode.",
+                      "meaning":  "When two people quarrel, a third one benefits.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/fra_i_due_litiganti_il_terzo_gode"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Hai voluto la bicicletta? E adesso pedala!",
+                      "meaning":  "You wanted the bicycle, so now pedal: you made your bed, now lie in it.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hai_voluto_la_bicicletta_e_adesso_pedala"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "I panni sporchi si lavano in famiglia.",
+                      "meaning":  "Dirty laundry is washed within the family, not in public.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/i_panni_sporchi_si_lavano_in_famiglia"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "I soldi non crescono sugli alberi.",
+                      "meaning":  "Money doesn't grow on trees.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/i_soldi_non_crescono_sugli_alberi"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il bisogno aguzza l'ingegno.",
+                      "meaning":  "Necessity is the mother of invention.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_bisogno_aguzza_l'ingegno"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il diavolo fa le pentole ma non i coperchi.",
+                      "meaning":  "The devil makes the pots but not the lids: he teaches us his tricks but not how to hide them.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_diavolo_fa_le_pentole_ma_non_i_coperchi"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il gioco non vale la candela.",
+                      "meaning":  "The game is not worth the candle.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_gioco_non_vale_la_candela"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il lupo perde il pelo ma non il vizio.",
+                      "meaning":  "The wolf may lose its fur but not its bad habits.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_lupo_perde_il_pelo_ma_non_il_vizio"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il mattino ha l'oro in bocca.",
+                      "meaning":  "The morning has gold in its mouth: the early bird gets the worm.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_mattino_ha_l'oro_in_bocca"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il meglio è nemico del bene.",
+                      "meaning":  "Perfect is the enemy of good.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_meglio_%C3%A8_nemico_del_bene"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il tempo è galantuomo.",
+                      "meaning":  "Time is a gentleman: as it passes, honesty and integrity will prevail.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_tempo_%C3%A8_galantuomo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il troppo stroppia.",
+                      "meaning":  "Enough is as good as a feast.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_troppo_stroppia"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "L'abito non fa il monaco.",
+                      "meaning":  "The habit does not make the monk: you can't judge a book by its cover.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/l'abito_non_fa_il_monaco"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "L'appetito vien mangiando.",
+                      "meaning":  "Appetite comes with eating.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/l'appetito_vien_mangiando"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "L'erba del vicino è sempre più verde.",
+                      "meaning":  "The neighbour's grass is always greener.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/l'erba_del_vicino_%C3%A8_sempre_pi%C3%B9_verde"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "L'unione fa la forza.",
+                      "meaning":  "Unity is strength.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/l'unione_fa_la_forza"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La fortuna aiuta gli audaci.",
+                      "meaning":  "Fortune favours the bold.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_fortuna_aiuta_gli_audaci"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La gatta frettolosa fece i gattini ciechi.",
+                      "meaning":  "The hasty cat had blind kittens: haste makes waste.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_gatta_frettolosa_fece_i_gattini_ciechi"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La mela non cade lontano dall'albero.",
+                      "meaning":  "The apple doesn't fall far from the tree.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_mela_non_cade_lontano_dall'albero"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La notte porta consiglio.",
+                      "meaning":  "Night brings good advice: sleep on it.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_notte_porta_consiglio"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La pazienza è la virtù dei forti.",
+                      "meaning":  "Good things come to those who wait.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_pazienza_%C3%A8_la_virt%C3%B9_dei_forti"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La speranza è l'ultima a morire.",
+                      "meaning":  "Hope springs eternal.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_speranza_%C3%A8_l'ultima_a_morire"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Le acque chete rovinano i ponti.",
+                      "meaning":  "Calm waters ruin bridges: still waters run deep.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/le_acque_chete_rovinano_i_ponti"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Lontano dagli occhi, lontano dal cuore.",
+                      "meaning":  "Far from the eyes, far from the heart: out of sight, out of mind.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/lontano_dagli_occhi,_lontano_dal_cuore"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Meglio tardi che mai.",
+                      "meaning":  "Better late than never.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/meglio_tardi_che_mai"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Meglio un uovo oggi che una gallina domani.",
+                      "meaning":  "Better an egg today than a hen tomorrow.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/meglio_un_uovo_oggi_che_una_gallina_domani"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Morto un papa se ne fa un altro.",
+                      "meaning":  "When one pope dies, another is made: no one is indispensable.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/morto_un_papa_se_ne_fa_un_altro"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nelle botti piccole sta il vino buono.",
+                      "meaning":  "Good wine is in small barrels: good things come in small packages.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nelle_botti_piccole_sta_il_vino_buono"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nessuna nuova, buone nuove.",
+                      "meaning":  "No news is good news.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nessuna_nuova,_buone_nuove"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Non c'è due senza tre.",
+                      "meaning":  "There's no two without three: things come in threes.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/non_c'%C3%A8_due_senza_tre"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Non c'è rosa senza spine.",
+                      "meaning":  "Every rose has its thorn.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/non_c'%C3%A8_rosa_senza_spine"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Non dire gatto se non ce l'hai nel sacco.",
+                      "meaning":  "Don't say cat until it's in the sack: don't count your chickens before they're hatched.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/non_dire_gatto_se_non_ce_l'hai_nel_sacco"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Non è tutto oro quello che luccica.",
+                      "meaning":  "All that glitters is not gold.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/non_%C3%A8_tutto_oro_quello_che_luccica"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Non tutte le ciambelle riescono col buco.",
+                      "meaning":  "Not all doughnuts come out with a hole: things don't always go as planned.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/non_tutte_le_ciambelle_riescono_col_buco"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Non tutto il male viene per nuocere.",
+                      "meaning":  "Not every misfortune comes to do harm: sometimes there's a silver lining.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/non_tutto_il_male_viene_per_nuocere"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ogni lasciata è persa.",
+                      "meaning":  "Opportunity seldom knocks twice.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ogni_lasciata_%C3%A8_persa"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ogni promessa è debito.",
+                      "meaning":  "Every promise is a debt.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ogni_promessa_%C3%A8_debito"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Paese che vai, usanze che trovi.",
+                      "meaning":  "Every country you go to has its own customs, so accept them.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/paese_che_vai,_usanze_che_trovi"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Patti chiari, amicizia lunga.",
+                      "meaning":  "Clear agreements make long friendships.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/patti_chiari,_amici_cari"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Più siamo, meglio è.",
+                      "meaning":  "The more the merrier.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pi%C3%B9_siamo_meglio_%C3%A8"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quando il gatto non c'è, i topi ballano.",
+                      "meaning":  "When the cat's away, the mice will play.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quando_il_gatto_non_c'%C3%A8,_i_topi_ballano"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ride bene chi ride ultimo.",
+                      "meaning":  "Whoever laughs last laughs best.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ride_bene_chi_ride_ultimo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Roma non fu fatta in un giorno.",
+                      "meaning":  "Rome wasn't built in a day.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Roma_non_fu_fatta_in_un_giorno"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Rosso di sera, bel tempo si spera.",
+                      "meaning":  "Red sky in the evening, good weather is hoped for.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/rosso_di_sera,_bel_tempo_si_spera"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Sbagliando s'impara.",
+                      "meaning":  "You learn by your mistakes.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sbagliando_s'impara"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Se mia nonna avesse le ruote, sarebbe una carriola.",
+                      "meaning":  "If my grandmother had wheels, she'd be a wheelbarrow.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/se_mia_nonna_avesse_le_ruote,_sarebbe_una_carriola"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Se son rose, fioriranno.",
+                      "meaning":  "If they're roses, they will bloom: time will tell.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/se_son_rose_fioriranno"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Sposa bagnata, sposa fortunata.",
+                      "meaning":  "Wet bride, lucky bride: rain on the wedding day brings good luck.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sposa_bagnata,_sposa_fortunata"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Squadra che vince non si cambia.",
+                      "meaning":  "Don't change a winning team.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/squadra_che_vince_non_si_cambia"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tentar non nuoce.",
+                      "meaning":  "There's no harm in trying.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tentar_non_nuoce"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tra il dire e il fare c'è di mezzo il mare.",
+                      "meaning":  "Between saying and doing there's a sea: easier said than done.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tra_il_dire_e_il_fare_c'%C3%A8_di_mezzo_il_mare"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tutte le strade portano a Roma.",
+                      "meaning":  "All roads lead to Rome: different paths can reach the same goal.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tutte_le_strade_portano_a_Roma"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tutti i nodi vengono al pettine.",
+                      "meaning":  "All knots end up in the comb: the truth will out.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tutti_i_nodi_vengono_al_pettine"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tutto è bene quel che finisce bene.",
+                      "meaning":  "All's well that ends well.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tutto_%C3%A8_bene_quel_che_finisce_bene"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Una mela al giorno toglie il medico di torno.",
+                      "meaning":  "An apple a day keeps the doctor away.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/una_mela_al_giorno_toglie_il_medico_di_torno"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Una rondine non fa primavera.",
+                      "meaning":  "One swallow doesn't make a spring.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/una_rondine_non_fa_primavera"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Uomo avvisato, mezzo salvato.",
+                      "meaning":  "Forewarned is forearmed.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/uomo_avvisato,_mezzo_salvato"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Vivi e lascia vivere.",
+                      "meaning":  "Live and let live.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/vivi_e_lascia_vivere"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Volere è potere.",
+                      "meaning":  "Where there's a will, there's a way.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/volere_%C3%A8_potere"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Benvenuto!",
+                      "meaning":  "Welcome! (to a man or boy)",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/benvenuto"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Buon anno!",
+                      "meaning":  "Happy New Year!",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/buon_anno"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Buon compleanno!",
+                      "meaning":  "Happy birthday!",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/buon_compleanno"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Buon Natale!",
+                      "meaning":  "Merry Christmas!",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/buon_Natale"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Buona Pasqua!",
+                      "meaning":  "Happy Easter!",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/buona_Pasqua"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Buona giornata.",
+                      "meaning":  "Have a nice day.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/buona_giornata"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Buon pomeriggio.",
+                      "meaning":  "Good afternoon.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/buon_pomeriggio"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "A presto!",
+                      "meaning":  "See you soon!",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_presto"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "A dopo!",
+                      "meaning":  "See you later!",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_dopo"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ci vediamo!",
+                      "meaning":  "See you!",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ci_vediamo"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Come butta?",
+                      "meaning":  "What's up? (very casual)",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/come_butta"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Pronto?",
+                      "meaning":  "Hello? (when answering the phone)",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pronto"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Permesso?",
+                      "meaning":  "May I come in?",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/permesso"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sogni d'oro!",
+                      "meaning":  "Golden dreams: sweet dreams!",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sogni_d'oro"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Piacere di conoscerti.",
+                      "meaning":  "Nice to meet you. (informal)",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Italian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "In bocca al lupo!",
+                      "meaning":  "Into the wolf's mouth: good luck!",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/in_bocca_al_lupo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Crepi il lupo!",
+                      "meaning":  "May the wolf die! The reply to \"In bocca al lupo!\"",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/crepi_il_lupo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Buon appetito!",
+                      "meaning":  "Enjoy your meal!",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/buon_appetito"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Buon lavoro!",
+                      "meaning":  "Work well! A wish for someone's working day or task.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/buon_lavoro"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Buon proseguimento!",
+                      "meaning":  "Enjoy the rest! A wish for something already under way.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/buon_proseguimento"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Salute!",
+                      "meaning":  "Cheers! Also \"bless you\" after a sneeze.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/salute"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mamma mia!",
+                      "meaning":  "My goodness!",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mamma_mia"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Meno male!",
+                      "meaning":  "Thank goodness!",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/meno_male"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Magari!",
+                      "meaning":  "If only! I wish!",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/magari"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Boh!",
+                      "meaning":  "Dunno!",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/boh"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Acqua in bocca!",
+                      "meaning":  "Water in your mouth: keep it a secret!",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/acqua_in_bocca"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A buon rendere.",
+                      "meaning":  "Thanks, I owe you one.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_buon_rendere"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ci penso io.",
+                      "meaning":  "I'll deal with it.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ci_penso_io"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ti voglio bene.",
+                      "meaning":  "I love you, said with affection to a friend, partner or relative.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ti_voglio_bene"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mi manchi.",
+                      "meaning":  "I miss you.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mi_manchi"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Non si sa mai.",
+                      "meaning":  "You never know.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/non_si_sa_mai"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dolce far niente",
+                      "meaning":  "The sweet enjoyment of doing nothing.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dolce_far_niente"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Abbiocco",
+                      "meaning":  "A fit of drowsiness, especially after a meal.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/abbiocco"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Fare la scarpetta",
+                      "meaning":  "To mop up the sauce on your plate with a piece of bread (literally \"do the little shoe\").",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/fare_la_scarpetta"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Avere gli occhi foderati di prosciutto",
+                      "meaning":  "To have eyes covered with ham: to miss the obvious.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/avere_gli_occhi_foderati_di_prosciutto"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Affogare in un bicchier d'acqua",
+                      "meaning":  "To drown in a glass of water: to lose heart at the smallest difficulty.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/affogare_in_un_bicchier_d'acqua"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Scoprire l'acqua calda",
+                      "meaning":  "To discover hot water: to reinvent the wheel.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/scoprire_l'acqua_calda"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Il giorno di San Mai",
+                      "meaning":  "Saint Never's day: a day that will never come.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_giorno_di_San_Mai"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Quando gli asini voleranno",
+                      "meaning":  "When donkeys fly: never.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quando_gli_asini_voleranno"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Parla come mangi!",
+                      "meaning":  "Speak the way you eat: say it more simply!",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/parla_come_mangi"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Prendere due piccioni con una fava",
+                      "meaning":  "To catch two pigeons with one bean: kill two birds with one stone.",
+                      "lang":  "it",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/prendere_due_piccioni_con_una_fava"
                   }
               ],
     "facts":  [
@@ -193,6 +1169,182 @@
                   {
                       "text":  "Most churches close for a midday break, with only the largest staying open.",
                       "source":  "https://en.wikivoyage.org/wiki/Italy"
+                  },
+                  {
+                      "text":  "The red tomatoes, white mozzarella and green basil on a pizza Margherita are popularly said to stand for the colours of the Italian flag.",
+                      "source":  "https://en.wikipedia.org/wiki/Pizza_Margherita"
+                  },
+                  {
+                      "text":  "In Italian, \"gelato\" simply means \"frozen\", and it is the everyday word for any kind of ice cream.",
+                      "source":  "https://en.wikipedia.org/wiki/Gelato"
+                  },
+                  {
+                      "text":  "The name of the coffee-soaked dessert tiramisu comes from \"tirami su\", which means \"pick me up\" or \"cheer me up\".",
+                      "source":  "https://en.wikipedia.org/wiki/Tiramisu"
+                  },
+                  {
+                      "text":  "Ciabatta bread was only created in 1982, by a baker in the Veneto region answering the popularity of French baguettes. Its name means \"carpet slipper\".",
+                      "source":  "https://en.wikipedia.org/wiki/Ciabatta"
+                  },
+                  {
+                      "text":  "When Enrico Piaggio first saw his company's new scooter, he exclaimed \"Sembra una vespa!\" (it looks like a wasp!), and the name stuck.",
+                      "source":  "https://en.wikipedia.org/wiki/Vespa"
+                  },
+                  {
+                      "text":  "Siena's Palio horse race is run twice each summer, on 2 July and 16 August. Ten riders go bareback, each for one of the city's seventeen wards.",
+                      "source":  "https://en.wikipedia.org/wiki/Palio_di_Siena"
+                  },
+                  {
+                      "text":  "At the carnival of Ivrea, thousands of townspeople split into nine teams and throw oranges at each other for three days.",
+                      "source":  "https://en.wikipedia.org/wiki/Carnival_of_Ivrea"
+                  },
+                  {
+                      "text":  "The Leaning Tower of Pisa has two fewer steps on the north side of its seventh-floor staircase.",
+                      "source":  "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
+                  },
+                  {
+                      "text":  "Tradition says that if you throw a coin into Rome's Trevi Fountain before leaving, you will return to the city one day.",
+                      "source":  "https://en.wikipedia.org/wiki/Trevi_Fountain"
+                  },
+                  {
+                      "text":  "Almost two thousand years after it was built, the Pantheon in Rome still has the world's largest unreinforced concrete dome.",
+                      "source":  "https://en.wikipedia.org/wiki/Pantheon,_Rome"
+                  },
+                  {
+                      "text":  "Venice is built on 126 islands, and parts of the city are linked by 472 bridges.",
+                      "source":  "https://en.wikipedia.org/wiki/Venice"
+                  },
+                  {
+                      "text":  "A Venetian gondola is lopsided on purpose. Its asymmetrical shape makes it more efficient to row with a single oar.",
+                      "source":  "https://en.wikipedia.org/wiki/Gondola"
+                  },
+                  {
+                      "text":  "A modern gondola is made of 280 handmade pieces, using eight types of wood.",
+                      "source":  "https://en.wikipedia.org/wiki/Gondola"
+                  },
+                  {
+                      "text":  "Burano, an island in the Venetian Lagoon, is known for its lace and its brightly coloured houses.",
+                      "source":  "https://en.wikipedia.org/wiki/Burano"
+                  },
+                  {
+                      "text":  "Trulli are the cone-roofed stone huts of Apulia, traditionally built without any mortar or cement.",
+                      "source":  "https://en.wikipedia.org/wiki/Trullo"
+                  },
+                  {
+                      "text":  "The southern city of Matera, famous for its rock-cut old town known as the Sassi, has been lived in continuously since prehistoric times.",
+                      "source":  "https://en.wikipedia.org/wiki/Matera"
+                  },
+                  {
+                      "text":  "Mount Etna is the highest peak in Italy south of the Alps, though its height varies with summit eruptions.",
+                      "source":  "https://en.wikipedia.org/wiki/Mount_Etna"
+                  },
+                  {
+                      "text":  "The island volcano Stromboli erupts so constantly that it is nicknamed the \"Lighthouse of the Mediterranean\".",
+                      "source":  "https://en.wikipedia.org/wiki/Stromboli"
+                  },
+                  {
+                      "text":  "The basic Italian alphabet has just 21 letters. J, K, W, X and Y are not native to it and turn up mainly in borrowed words, names and scientific terms.",
+                      "source":  "https://en.wikipedia.org/wiki/Italian_orthography"
+                  },
+                  {
+                      "text":  "The University of Bologna is the oldest university in continuous operation in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/University_of_Bologna"
+                  },
+                  {
+                      "text":  "The Italian scientist Alessandro Volta is credited as the inventor of the electric battery. He came up with his voltaic pile in 1799.",
+                      "source":  "https://en.wikipedia.org/wiki/Alessandro_Volta"
+                  },
+                  {
+                      "text":  "The piano was invented by an Italian instrument maker, Bartolomeo Cristofori.",
+                      "source":  "https://en.wikipedia.org/wiki/Bartolomeo_Cristofori"
+                  },
+                  {
+                      "text":  "Antonio Stradivari is thought to have made 1,116 instruments, 960 of them violins. Around 650 of his instruments survive.",
+                      "source":  "https://en.wikipedia.org/wiki/Antonio_Stradivari"
+                  },
+                  {
+                      "text":  "The first eyeglasses are thought to have been made in central Italy, most likely in Pisa or Florence, by about 1290.",
+                      "source":  "https://en.wikipedia.org/wiki/Glasses"
+                  },
+                  {
+                      "text":  "Panettone may look like bread, but in Italy it counts as a dessert and would be out of place in a bread bakery.",
+                      "source":  "https://en.wikipedia.org/wiki/Panettone"
+                  },
+                  {
+                      "text":  "Pesto gets its name from a Genoese verb meaning \"to pound\", because its ingredients are crushed in a marble mortar.",
+                      "source":  "https://en.wikipedia.org/wiki/Pesto"
+                  },
+                  {
+                      "text":  "Pasta comes in 310 specific shapes, known by over 1,300 documented names.",
+                      "source":  "https://en.wikipedia.org/wiki/Pasta"
+                  },
+                  {
+                      "text":  "The wolf is unofficially considered the national animal of Italy.",
+                      "source":  "https://en.wikipedia.org/wiki/Italian_wolf"
+                  },
+                  {
+                      "text":  "The Lagotto Romagnolo, an Italian dog breed, was a water retriever in marshes but is now more often used to hunt for truffles.",
+                      "source":  "https://en.wikipedia.org/wiki/Lagotto_Romagnolo"
+                  },
+                  {
+                      "text":  "On the night of 5 January, Italian folklore says the Befana rides in on her broom, bringing toys or candy to good children and coal or cinders to naughty ones.",
+                      "source":  "https://en.wikipedia.org/wiki/Befana"
+                  },
+                  {
+                      "text":  "The Giro d'Italia cycling race began in 1909 as a way to sell more copies of the newspaper La Gazzetta dello Sport.",
+                      "source":  "https://en.wikipedia.org/wiki/Giro_d'Italia"
+                  },
+                  {
+                      "text":  "More than 7,000 nuraghes, huge ancient stone buildings, have been found on the island of Sardinia.",
+                      "source":  "https://en.wikipedia.org/wiki/Nuraghe"
+                  },
+                  {
+                      "text":  "To enter Capri's glowing Blue Grotto, visitors must lie flat on the bottom of a small rowing boat.",
+                      "source":  "https://en.wikipedia.org/wiki/Blue_Grotto_(Capri)"
+                  },
+                  {
+                      "text":  "Legend says the Mouth of Truth, an ancient marble mask in Rome, will bite off the hand of any liar who puts it inside.",
+                      "source":  "https://en.wikipedia.org/wiki/Bocca_della_Verit%C3%A0"
+                  },
+                  {
+                      "text":  "Cappuccino is named after the Capuchin friars, because the drink matches the colour of their habits.",
+                      "source":  "https://en.wikipedia.org/wiki/Cappuccino"
+                  },
+                  {
+                      "text":  "In Italy, cappuccino is traditionally a morning drink, usually had with breakfast.",
+                      "source":  "https://en.wikipedia.org/wiki/Cappuccino"
+                  },
+                  {
+                      "text":  "Padua's botanical garden, founded in 1545, is the world's oldest academic botanical garden still in its original location.",
+                      "source":  "https://en.wikipedia.org/wiki/Orto_botanico_di_Padova"
+                  },
+                  {
+                      "text":  "Arancini, a Sicilian rice snack, get their name from a word for oranges, because of their shape and colour once cooked.",
+                      "source":  "https://en.wikipedia.org/wiki/Arancini"
+                  },
+                  {
+                      "text":  "Gianduja, a smooth blend of chocolate and hazelnut paste, was invented in Turin in Napoleon's time.",
+                      "source":  "https://en.wikipedia.org/wiki/Gianduja_(chocolate)"
+                  },
+                  {
+                      "text":  "The tiny village of Civita di Bagnoregio can only be reached by a pedestrian bridge, built in 1965.",
+                      "source":  "https://en.wikipedia.org/wiki/Civita_di_Bagnoregio"
+                  },
+                  {
+                      "text":  "Trieste's Barcolana was named the world's greatest sailing race by Guinness in 2019, thanks to 2,689 boats sharing one starting line.",
+                      "source":  "https://en.wikipedia.org/wiki/Barcolana"
+                  },
+                  {
+                      "text":  "The Venice Film Festival, founded in August 1932, is the oldest film festival in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Venice_Film_Festival"
+                  },
+                  {
+                      "text":  "The name of Florence's famous Uffizi gallery simply means \"offices\". It was built to house the city's committees, agencies and guilds.",
+                      "source":  "https://en.wikipedia.org/wiki/Uffizi"
+                  },
+                  {
+                      "text":  "In the original book, Pinocchio's nose also grows when Geppetto first carves it, not only when he tells a lie.",
+                      "source":  "https://en.wikipedia.org/wiki/Pinocchio"
                   }
               ]
 }

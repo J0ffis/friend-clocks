@@ -75,7 +75,7 @@
                   {
                       "type":  "phrase",
                       "original":  "Bir şey değil",
-                      "meaning":  "You\u0027re welcome",
+                      "meaning":  "You're welcome",
                       "lang":  "tr",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
@@ -99,7 +99,7 @@
                   {
                       "type":  "saying",
                       "original":  "Ateş olmayan yerden duman çıkmaz.",
-                      "meaning":  "There\u0027s no smoke without fire.",
+                      "meaning":  "There's no smoke without fire.",
                       "lang":  "tr",
                       "roman":  "",
                       "source":  "https://en.wikiquote.org/wiki/Turkish_proverbs"
@@ -107,7 +107,7 @@
                   {
                       "type":  "saying",
                       "original":  "Bir vurmakla ağaç devrilmez.",
-                      "meaning":  "A tree doesn\u0027t fall with a single blow.",
+                      "meaning":  "A tree doesn't fall with a single blow.",
                       "lang":  "tr",
                       "roman":  "",
                       "source":  "https://en.wikiquote.org/wiki/Turkish_proverbs"
@@ -159,11 +159,971 @@
                       "lang":  "tr",
                       "roman":  "",
                       "source":  "https://en.wikiquote.org/wiki/Turkish_proverbs"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Selam!",
+                      "meaning":  "Hi!",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/selam"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Nasılsınız?",
+                      "meaning":  "How are you? (formal)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nasılsınız"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "N'aber?",
+                      "meaning":  "What's up? (very informal; short for \"ne haber\", literally \"what is new?\")",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Teşekkürler, iyiyim.",
+                      "meaning":  "Fine, thank you.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "İyi günler.",
+                      "meaning":  "Good day. (a common greeting throughout the day)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "İyi uykular.",
+                      "meaning":  "Good night. (said to someone going to sleep)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hoşça kal.",
+                      "meaning":  "Goodbye. (informal, said by the person leaving)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hoşça_kal"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Allah'a ısmarladık.",
+                      "meaning":  "Goodbye. (said by the person leaving)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Allah'a_ısmarladık"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hoş geldin!",
+                      "meaning":  "Welcome! (informal, to one person)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hoş_geldin"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hoş geldiniz!",
+                      "meaning":  "Welcome! (formal or to several people)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hoş_geldiniz"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hoş bulduk.",
+                      "meaning":  "Thank you. (the reply to \"hoş geldin\", welcome)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hoş_bulduk"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Görüşürüz.",
+                      "meaning":  "See you.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/görüşürüz"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Kendine iyi bak.",
+                      "meaning":  "Take care of yourself. (to one person)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kendine_iyi_bak"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Alo?",
+                      "meaning":  "Hello? (only when picking up the phone)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/alo"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Efendim?",
+                      "meaning":  "Hello? (when answering the phone)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/efendim"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ne var ne yok?",
+                      "meaning":  "What's new? What's up?",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ne_var_ne_yok"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hayırlı sabahlar.",
+                      "meaning":  "Good morning.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hayırlı_sabahlar"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Tanıştığımıza memnun oldum.",
+                      "meaning":  "Nice to meet you; literally \"I'm glad at our having met\".",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tanıştığımıza_memnun_oldum"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Doğum günün kutlu olsun!",
+                      "meaning":  "Happy birthday!",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/doğum_günün_kutlu_olsun"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Yolun açık olsun!",
+                      "meaning":  "Godspeed! (a wish for someone setting off)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/yolun_açık_olsun"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Geçmiş olsun.",
+                      "meaning":  "Get well soon. (also said after someone finishes something difficult, such as an exam)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/geçmiş_olsun"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Kolay gelsin.",
+                      "meaning":  "Said to someone who is working or has a long or difficult task ahead.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kolay_gelsin"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sıhhatler olsun!",
+                      "meaning":  "Said to someone who has just had a shower or a haircut.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sıhhatler_olsun"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Gözün aydın!",
+                      "meaning":  "Congratulations!",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gözün_aydın"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Affedersiniz.",
+                      "meaning":  "Excuse me; I'm sorry. (polite)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/affedersiniz"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bakar mısınız?",
+                      "meaning":  "Excuse me. (polite, to get someone's attention)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Özür dilerim.",
+                      "meaning":  "I'm sorry.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kusura bakma.",
+                      "meaning":  "Sorry.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kusura_bakma"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Eline sağlık!",
+                      "meaning":  "\"Health to your hand\": praise for good work, especially good cooking.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/eline_sağlık"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Afiyet olsun!",
+                      "meaning":  "Enjoy your meal!",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/afiyet_olsun"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Çok yaşa!",
+                      "meaning":  "Bless you! (said to someone who has sneezed)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/çok_yaşa"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Rica ederim.",
+                      "meaning":  "You're welcome; don't mention it.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/rica_ederim"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Estağfurullah.",
+                      "meaning":  "Don't mention it. (a polite response to thanks or praise)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/estağfurullah"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Çok teşekkür ederim.",
+                      "meaning":  "Thank you so much.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/çok_teşekkür_ederim"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sağ ol!",
+                      "meaning":  "Thank you!",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sağ_ol"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Eyvallah!",
+                      "meaning":  "Thanks! (it can also mean okay or goodbye)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/eyvallah"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Aferin!",
+                      "meaning":  "Well done! Bravo! (often childish or sarcastic)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/aferin"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hadi!",
+                      "meaning":  "Come on!",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hadi"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Buyurun.",
+                      "meaning":  "Here you are; how can I help you?",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/buyurun"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tamam.",
+                      "meaning":  "OK.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tamam"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bol şans!",
+                      "meaning":  "Good luck!",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bol_şans"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Seni seviyorum.",
+                      "meaning":  "I love you.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/seni_seviyorum"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Canım.",
+                      "meaning":  "Dear, darling.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/canım"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bir sorum var.",
+                      "meaning":  "I have a question.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bir_sorum_var"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Anlamadım.",
+                      "meaning":  "I don't understand.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/anlamadım"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Saat kaç?",
+                      "meaning":  "What time is it?",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/saat_kaç"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kar yağıyor.",
+                      "meaning":  "It's snowing.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kar_yağıyor"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Çok lezizdi.",
+                      "meaning":  "It was delicious.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bir tane daha, lütfen.",
+                      "meaning":  "One more, please.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bu kaç para?",
+                      "meaning":  "How much is this? (informal)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tuvalet nerede?",
+                      "meaning":  "Where is the toilet?",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kayboldum.",
+                      "meaning":  "I'm lost.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Yavaş yavaş.",
+                      "meaning":  "Slowly, gradually.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/yavaş_yavaş"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Etekleri zil çalmak.",
+                      "meaning":  "To be extremely happy; literally \"to ring bells by one's skirts\".",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/etekleri_zil_çalmak"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ağzı kulaklarına varmak.",
+                      "meaning":  "To smile from ear to ear.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ağzı_kulaklarına_varmak"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Balık kavağa çıkınca.",
+                      "meaning":  "When pigs fly; literally \"when the fish climbs a poplar\".",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/balık_kavağa_çıkınca"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Çıkmaz ayın son çarşambası.",
+                      "meaning":  "When pigs fly; never.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/çıkmaz_ayın_son_çarşambası"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Çantada keklik.",
+                      "meaning":  "Something certain, or easy to get hold of.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/çantada_keklik"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Çocuk oyuncağı.",
+                      "meaning":  "Child's play; something very simple or easy.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/çocuk_oyuncağı"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dört gözle beklemek.",
+                      "meaning":  "To look forward to something; literally \"to wait with four eyes\".",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dört_gözle_beklemek"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kulağına küpe olmak.",
+                      "meaning":  "To take advice or learn from a mistake; literally \"to be an earring to one's ear\".",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kulağına_küpe_olmak"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pireyi deve yapmak.",
+                      "meaning":  "To make a mountain out of a molehill.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pireyi_deve_yapmak"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Armut piş ağzıma düş.",
+                      "meaning":  "Said of someone who expects to gain something without effort.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/armut_piş_ağzıma_düş"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bir taşla iki kuş vurmak.",
+                      "meaning":  "To hit two birds with one stone.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bir_taşla_iki_kuş_vurmak"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Atı alan Üsküdar'ı geçti.",
+                      "meaning":  "That ship has sailed.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/atı_alan_Üsküdar'ı_geçti"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kulak misafiri olmak.",
+                      "meaning":  "To overhear.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kulak_misafiri_olmak"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kulak kesilmek.",
+                      "meaning":  "To be all ears.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kulak_kesilmek"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bal dök yala.",
+                      "meaning":  "Spotlessly clean; so clean you could eat off the floor.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bal_dök_yala"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bir bardak suda fırtına koparmak.",
+                      "meaning":  "To exaggerate a minor, insignificant problem.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bir_bardak_suda_fırtına_koparmak"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Göz açıp kapayıncaya kadar.",
+                      "meaning":  "In the blink of an eye.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/göz_açıp_kapayıncaya_kadar"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kara gün dostu.",
+                      "meaning":  "A friend in times of need; literally \"rainy day friend\".",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kara_gün_dostu"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Püf noktası.",
+                      "meaning":  "The trick or secret that sets the experienced apart; literally \"the puff point\".",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/püf_noktası"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sır küpü.",
+                      "meaning":  "Someone who knows many secrets but does not reveal them; literally \"pot of secrets\".",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sır_küpü"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Samanlıkta iğne.",
+                      "meaning":  "A needle in a haystack.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/samanlıkta_iğne"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Maydanoz olmak.",
+                      "meaning":  "To chime in on everything, especially when not invited.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/maydanoz_olmak"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Elmayla armut.",
+                      "meaning":  "Apples and oranges; literally \"apple and pear\".",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/elmayla_armut"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bu ne perhiz, bu ne lahana turşusu?",
+                      "meaning":  "Said when someone's actions don't match their words.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bu_ne_perhiz_bu_ne_lahana_turşusu"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Darısı başına!",
+                      "meaning":  "A wish that something good that happened to one person will happen to another.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/darısı_başına"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Canla başla.",
+                      "meaning":  "Wholeheartedly, with heart and soul.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/canla_başla"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tadını çıkarmak.",
+                      "meaning":  "To enjoy, to savour.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tadını_çıkarmak"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tereciye tere satmak.",
+                      "meaning":  "To teach grandma how to suck eggs.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tereciye_tere_satmak"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pot kırmak.",
+                      "meaning":  "To put your foot in your mouth, to make a gaffe.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pot_kırmak"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Acele işe şeytan karışır.",
+                      "meaning":  "Great haste makes great waste.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/acele_işe_şeytan_karışır"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ağaç yaşken eğilir.",
+                      "meaning":  "People are easily trained at a young age.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ağaç_yaşken_eğilir"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ak akçe kara gün içindir.",
+                      "meaning":  "Money saved now will be useful when times are hard.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ak_akçe_kara_gün_içindir"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Akılsız başın cezasını ayaklar çeker.",
+                      "meaning":  "The punishment of the foolish head is suffered by the feet.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/akılsız_başın_cezasını_ayaklar_çeker"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Aslan yattığı yerden belli olur.",
+                      "meaning":  "A lion is known by where it lies: you can tell a person's character from their surroundings.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/aslan_yattığı_yerden_belli_olur"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ayağını yorganına göre uzat.",
+                      "meaning":  "Stretch your feet according to your quilt: live within your income.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ayağını_yorganına_göre_uzat"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bal olan yerde sinek de olur.",
+                      "meaning":  "Where there is honey, there are also flies.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bal_olan_yerde_sinek_de_olur"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bir elin nesi var, iki elin sesi var.",
+                      "meaning":  "Two heads are better than one; many hands make light work.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bir_elin_nesi_var_iki_elin_sesi_var"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Can çıkar, huy çıkmaz.",
+                      "meaning":  "Life goes, habit doesn't: old habits die hard.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/can_çıkar_huy_çıkmaz"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Damlaya damlaya göl olur.",
+                      "meaning":  "Drop by drop becomes a lake.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/damlaya_damlaya_göl_olur"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Davulun sesi uzaktan hoş gelir.",
+                      "meaning":  "The distant drum sounds pleasant: the grass is always greener on the other side.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/davulun_sesi_uzaktan_hoş_gelir"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Denize düşen yılana sarılır.",
+                      "meaning":  "A drowning man will clutch at a straw.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/denize_düşen_yılana_sarılır"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Elçiye zeval olmaz.",
+                      "meaning":  "Don't shoot the messenger.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/elçiye_zeval_olmaz"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Geç olsun da güç olmasın.",
+                      "meaning":  "Better late than never.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/geç_olsun_da_güç_olmasın"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gözden ırak olan gönülden de ırak olur.",
+                      "meaning":  "What is far from the eye is also far from the heart.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gözden_ırak_olan_gönülden_de_ırak_olur"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Güneş balçıkla sıvanmaz.",
+                      "meaning":  "The apparent truth cannot be falsified by denying it.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/güneş_balçıkla_sıvanmaz"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Hatasız kul olmaz.",
+                      "meaning":  "To err is human.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hatasız_kul_olmaz"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Havlayan köpek ısırmaz.",
+                      "meaning":  "Barking dogs seldom bite.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/havlayan_köpek_ısırmaz"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Her koyun kendi bacağından asılır.",
+                      "meaning":  "Everyone is responsible for their own actions.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/her_koyun_kendi_bacağından_asılır"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "İt ürür, kervan yürür.",
+                      "meaning":  "The dogs bark, but the caravan passes on.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Turkish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Komşu komşunun külüne muhtaçtır.",
+                      "meaning":  "Neighbors need each other even for the smallest things.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/komşu_komşunun_külüne_muhtaçtır"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Lafla peynir gemisi yürümez.",
+                      "meaning":  "Actions speak louder than words.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/lafla_peynir_gemisi_yürümez"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ne ekersen onu biçersin.",
+                      "meaning":  "You reap what you sow.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ne_ekersen_onu_biçersin"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Parayı veren düdüğü çalar.",
+                      "meaning":  "Who pays the piper calls the tune.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/parayı_veren_düdüğü_çalar"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Sabreden derviş muradına ermiş.",
+                      "meaning":  "The patient dervish got his wish: Rome wasn't built in a day.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sabreden_derviş_muradına_ermiş"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Sakla samanı, gelir zamanı.",
+                      "meaning":  "What seems unnecessary now may be necessary in the future.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sakla_samanı,_gelir_zamanı"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Söz gümüşse sükût altındır.",
+                      "meaning":  "Silence is a wiser option than talking.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/söz_gümüşse_sükût_altındır"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Sütten ağzı yanan, yoğurdu üfleyerek yer.",
+                      "meaning":  "Whoever has burnt their mouth on milk blows on their yogurt: once bitten, twice shy.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sütten_ağzı_yanan,_yoğurdu_üfleyerek_yer"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tarih tekerrürden ibarettir.",
+                      "meaning":  "History is made up of repetitions.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tarih_tekerrürden_ibarettir"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Taş yerinde ağırdır.",
+                      "meaning":  "The value of a person or thing is known in its own environment.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/taş_yerinde_ağırdır"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tekkeyi bekleyen çorbayı içer.",
+                      "meaning":  "Whoever waits at the dervish lodge gets the soup: no pain, no gain.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tekkeyi_bekleyen_çorbayı_içer"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Üzüm üzüme baka baka kararır.",
+                      "meaning":  "A grape darkens by looking at another grape: people who are always together influence each other.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/üzüm_üzüme_baka_baka_kararır"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Üzümü ye, bağını sorma.",
+                      "meaning":  "Don't investigate the origin of things that benefit you.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/üzümü_ye_bağını_sorma"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Vakit nakittir.",
+                      "meaning":  "Time is cash.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/vakit_nakittir"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Yalancının mumu yatsıya kadar yanar.",
+                      "meaning":  "A liar's candle only burns until the night prayer: a lie has no legs.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/yalancının_mumu_yatsıya_kadar_yanar"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Yuvarlanan taş yosun tutmaz.",
+                      "meaning":  "A rolling stone gathers no moss.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/yuvarlanan_taş_yosun_tutmaz"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Güneşte yanmayan gölgenin kıymetini bilmez.",
+                      "meaning":  "If you haven't been burnt by the sun, you may not appreciate the shade.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Turkish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Zorla güzellik olmaz.",
+                      "meaning":  "Forced beauty won't do.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Turkish_proverbs"
                   }
               ],
     "facts":  [
                   {
-                      "text":  "The Kırkpınar oil wrestling tournament in Edirne dates to 1362 and is described as the world\u0027s oldest continuously running sporting event.",
+                      "text":  "The Kırkpınar oil wrestling tournament in Edirne dates to 1362 and is described as the world's oldest continuously running sporting event.",
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_Turkey"
                   },
                   {
@@ -183,7 +1143,7 @@
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_Turkey"
                   },
                   {
-                      "text":  "Noel Baba, Turkey\u0027s version of Santa, is said to bring children gifts on New Year\u0027s Eve.",
+                      "text":  "Noel Baba, Turkey's version of Santa, is said to bring children gifts on New Year's Eve.",
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_Turkey"
                   },
                   {
@@ -193,6 +1153,182 @@
                   {
                       "text":  "The bağlama, a long-necked stringed instrument, is a mainstay of Turkish music.",
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_Turkey"
+                  },
+                  {
+                      "text":  "In Kuşköy, a Black Sea village whose name means \"Village of the Birds\", people use a whistled language that is 400 years old.",
+                      "source":  "https://en.wikipedia.org/wiki/Kuşköy"
+                  },
+                  {
+                      "text":  "The stone pillars of Göbekli Tepe are among the world's oldest known megaliths, and many are decorated with reliefs of wild animals.",
+                      "source":  "https://en.wikipedia.org/wiki/Göbekli_Tepe"
+                  },
+                  {
+                      "text":  "Istanbul's Grand Bazaar is practically a town under a roof, with 61 covered streets and over 4,000 shops.",
+                      "source":  "https://en.wikipedia.org/wiki/Grand_Bazaar,_Istanbul"
+                  },
+                  {
+                      "text":  "The ancient underground city of Derinkuyu goes about 85 metres down and was large enough for as many as 20,000 people, plus their livestock and food stores.",
+                      "source":  "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+                  },
+                  {
+                      "text":  "Pamukkale means \"cotton castle\". Its snow-white terraces were shaped by hot springs loaded with minerals.",
+                      "source":  "https://en.wikipedia.org/wiki/Pamukkale"
+                  },
+                  {
+                      "text":  "Istanbul's Tünel, a short underground funicular opened in January 1875, is the second-oldest underground urban railway in the world after London's.",
+                      "source":  "https://en.wikipedia.org/wiki/Tünel"
+                  },
+                  {
+                      "text":  "NASA has said that the minerals and rocks of Turkey's Lake Salda are the nearest match on Earth to those around the Mars crater where the Perseverance rover landed.",
+                      "source":  "https://en.wikipedia.org/wiki/Lake_Salda"
+                  },
+                  {
+                      "text":  "İztuzu Beach near Dalyan is nicknamed Turtle Beach because it is one of the Mediterranean's main breeding grounds for loggerhead sea turtles.",
+                      "source":  "https://en.wikipedia.org/wiki/İztuzu_Beach"
+                  },
+                  {
+                      "text":  "At Yanartaş, flames burn straight out of the rock, fed by gases such as methane. Some ancient writers thought the place inspired the myth of the Chimera.",
+                      "source":  "https://en.wikipedia.org/wiki/Mount_Chimaera"
+                  },
+                  {
+                      "text":  "When a suitor's family comes to ask for her hand, a Turkish bride-to-be may put salt instead of sugar in the groom's coffee to test his character.",
+                      "source":  "https://en.wikipedia.org/wiki/Turkish_coffee"
+                  },
+                  {
+                      "text":  "The grounds left in the cup after drinking Turkish coffee are sometimes used to tell fortunes.",
+                      "source":  "https://en.wikipedia.org/wiki/Turkish_coffee"
+                  },
+                  {
+                      "text":  "Turkish tea is served in small tulip-shaped glasses called ince belli, or \"slim-waisted\". You hold them by the rim to avoid burning your fingertips.",
+                      "source":  "https://en.wikipedia.org/wiki/Tea_in_Turkey"
+                  },
+                  {
+                      "text":  "Tea matters so much in the Black Sea region that some towns changed their names to include çay, the word for tea, such as Çayeli and Çaykara.",
+                      "source":  "https://en.wikipedia.org/wiki/Tea_in_Turkey"
+                  },
+                  {
+                      "text":  "Simit, the sesame bread ring, has been made in Istanbul since 1525. The traveller Evliya Çelebi counted 70 simit bakeries there in the 1630s.",
+                      "source":  "https://en.wikipedia.org/wiki/Simit"
+                  },
+                  {
+                      "text":  "Simit sellers in Turkey may carry their bread rings on a tray on their head, and shout \"El yakıyor!\" (\"It burns the hand!\") when they are extremely hot.",
+                      "source":  "https://en.wikipedia.org/wiki/Simit"
+                  },
+                  {
+                      "text":  "Nasreddin Hodja, the wise fool of countless funny stories, has his own international festival every year from 5 to 10 July in Akşehir.",
+                      "source":  "https://en.wikipedia.org/wiki/Nasreddin"
+                  },
+                  {
+                      "text":  "The most prized Van cats have one amber-green eye and one blue eye, and the cats are known for enjoying a swim in Lake Van.",
+                      "source":  "https://en.wikipedia.org/wiki/Van_cat"
+                  },
+                  {
+                      "text":  "In the early 20th century, the Atatürk Forest Farm and Zoo set up a breeding program to protect pure white Angora cats. It especially prized those with odd-coloured eyes.",
+                      "source":  "https://en.wikipedia.org/wiki/Turkish_Angora"
+                  },
+                  {
+                      "text":  "Turkish Kangal dogs help save cheetahs. Since 1994, about 300 have been given to farmers in Namibia to guard livestock, so farmers kill fewer of the cats.",
+                      "source":  "https://en.wikipedia.org/wiki/Kangal_Shepherd_Dog"
+                  },
+                  {
+                      "text":  "If a nazar bead breaks, the belief is that it absorbed a very strong evil eye and broke to protect its wearer.",
+                      "source":  "https://en.wikipedia.org/wiki/Nazar_(amulet)"
+                  },
+                  {
+                      "text":  "In 62 BC, King Antiochus I built a tomb-sanctuary on top of Mount Nemrut, flanked by statues 8 to 9 metres high of himself, gods, lions and eagles.",
+                      "source":  "https://en.wikipedia.org/wiki/Mount_Nemrut"
+                  },
+                  {
+                      "text":  "Maraş ice cream, from the Kahramanmaraş region, is so tough and sticky that it is sometimes eaten with a knife and fork.",
+                      "source":  "https://en.wikipedia.org/wiki/Dondurma"
+                  },
+                  {
+                      "text":  "In Turkish, dotted i and dotless ı are two different letters. The capital of i is İ, and the capital of ı is I.",
+                      "source":  "https://en.wikipedia.org/wiki/Turkish_alphabet"
+                  },
+                  {
+                      "text":  "The mudbrick houses of ancient Çatalhöyük were packed so tightly that there were no streets. The rooftops served instead, and most homes were entered through a hole in the ceiling.",
+                      "source":  "https://en.wikipedia.org/wiki/Çatalhöyük"
+                  },
+                  {
+                      "text":  "Legend says an emperor locked his daughter in Istanbul's Maiden's Tower to save her from a prophesied snake bite, but a snake arrived hidden in a basket of fruit.",
+                      "source":  "https://en.wikipedia.org/wiki/Maiden's_Tower"
+                  },
+                  {
+                      "text":  "Istanbul's underground Basilica Cistern has a ceiling held up by 336 marble columns, and two of them stand on blocks carved with the face of Medusa.",
+                      "source":  "https://en.wikipedia.org/wiki/Basilica_Cistern"
+                  },
+                  {
+                      "text":  "On the festival of Hıdırellez, wishes are believed to come true, so some people write theirs on paper and leave it under a rose tree.",
+                      "source":  "https://en.wikipedia.org/wiki/Hıdırellez"
+                  },
+                  {
+                      "text":  "Tombili, a street cat famous for a photo of him lounging on an Istanbul pavement, was honoured with a statue in 2016 after a petition got 17,000 signatures.",
+                      "source":  "https://en.wikipedia.org/wiki/Tombili"
+                  },
+                  {
+                      "text":  "The cymbal maker Zildjian was founded in Constantinople, today's Istanbul, in 1623. It is the world's oldest manufacturer of musical instruments.",
+                      "source":  "https://en.wikipedia.org/wiki/Zildjian"
+                  },
+                  {
+                      "text":  "Safranbolu is named after saffron, which was grown and traded there. Some is still grown in a nearby village.",
+                      "source":  "https://en.wikipedia.org/wiki/Safranbolu"
+                  },
+                  {
+                      "text":  "The Library of Celsus at Ephesus is believed to have held around 12,000 scrolls, making it the third-largest library in the Greco-Roman world.",
+                      "source":  "https://en.wikipedia.org/wiki/Library_of_Celsus"
+                  },
+                  {
+                      "text":  "Saint Nicholas, whose secret gift-giving inspired the folklore of Santa Claus, is said to have been born in the Anatolian seaport of Patara.",
+                      "source":  "https://en.wikipedia.org/wiki/Saint_Nicholas"
+                  },
+                  {
+                      "text":  "A shop founded in 1876 in Istanbul's Vefa district still sells boza, a thick, tart drink, and is run by descendants of its founders.",
+                      "source":  "https://en.wikipedia.org/wiki/Boza"
+                  },
+                  {
+                      "text":  "Turkey was the first country to officially make Children's Day a national holiday. It is celebrated on 23 April.",
+                      "source":  "https://en.wikipedia.org/wiki/National_Sovereignty_and_Children's_Day"
+                  },
+                  {
+                      "text":  "Turkey is the giant of the hazelnut world: in 2023 it grew 57.7% of the global crop.",
+                      "source":  "https://en.wikipedia.org/wiki/Hazelnut"
+                  },
+                  {
+                      "text":  "The word tulip is thought to come from a Turkish word for turban, perhaps because the flower looked like one.",
+                      "source":  "https://en.wikipedia.org/wiki/Tulip"
+                  },
+                  {
+                      "text":  "Estimates of Istanbul's street cat population range from a hundred thousand to over a million, and many Turks see street animals as pets that everyone shares.",
+                      "source":  "https://en.wikipedia.org/wiki/Feral_cats_in_Istanbul"
+                  },
+                  {
+                      "text":  "The main span of the 1915 Çanakkale Bridge is 2,023 metres long, a nod to the Turkish Republic's centennial in 2023.",
+                      "source":  "https://en.wikipedia.org/wiki/1915_Çanakkale_Bridge"
+                  },
+                  {
+                      "text":  "Menemen, a breakfast dish of eggs, tomato and green peppers, is named after a small town, and whether it should contain onions is often debated.",
+                      "source":  "https://en.wikipedia.org/wiki/Menemen_(food)"
+                  },
+                  {
+                      "text":  "Istanbul's Marmaray trains run between Europe and Asia through the world's deepest undersea immersed tube tunnel.",
+                      "source":  "https://en.wikipedia.org/wiki/Marmaray"
+                  },
+                  {
+                      "text":  "Lake Tuz dries up in summer and leaves a salt layer about 30 cm thick. Three mines there produce 63% of the salt consumed in Turkey.",
+                      "source":  "https://en.wikipedia.org/wiki/Lake_Tuz"
+                  },
+                  {
+                      "text":  "English borrowed the word yogurt from Ottoman Turkish. Its root, yog, means \"to condense\".",
+                      "source":  "https://en.wikipedia.org/wiki/Yogurt"
+                  },
+                  {
+                      "text":  "The word turquoise comes from an Old French word for \"Turkish\", because the stone first reached Europe through the Ottoman Empire.",
+                      "source":  "https://en.wikipedia.org/wiki/Turquoise"
+                  },
+                  {
+                      "text":  "The Bosporus, which runs through Istanbul, is the world's narrowest strait used for international navigation.",
+                      "source":  "https://en.wikipedia.org/wiki/Bosporus"
                   }
               ]
 }

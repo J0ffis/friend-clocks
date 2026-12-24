@@ -21,7 +21,7 @@
                       "original":  "早安。",
                       "meaning":  "Good morning.",
                       "lang":  "zh-Hans",
-                      "roman":  "zǎo\u0027ān",
+                      "roman":  "zǎo'ān",
                       "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
                   },
                   {
@@ -29,7 +29,7 @@
                       "original":  "晚安。",
                       "meaning":  "Good night.",
                       "lang":  "zh-Hans",
-                      "roman":  "wǎn\u0027ān",
+                      "roman":  "wǎn'ān",
                       "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
                   },
                   {
@@ -59,7 +59,7 @@
                   {
                       "type":  "phrase",
                       "original":  "不客气。",
-                      "meaning":  "You\u0027re welcome.",
+                      "meaning":  "You're welcome.",
                       "lang":  "zh-Hans",
                       "roman":  "bú kèqi",
                       "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
@@ -67,7 +67,7 @@
                   {
                       "type":  "phrase",
                       "original":  "对不起。",
-                      "meaning":  "I\u0027m sorry.",
+                      "meaning":  "I'm sorry.",
                       "lang":  "zh-Hans",
                       "roman":  "duìbuqǐ",
                       "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
@@ -75,7 +75,7 @@
                   {
                       "type":  "phrase",
                       "original":  "没关系。",
-                      "meaning":  "It\u0027s okay.",
+                      "meaning":  "It's okay.",
                       "lang":  "zh-Hans",
                       "roman":  "méi guānxi",
                       "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
@@ -107,7 +107,7 @@
                   {
                       "type":  "saying",
                       "original":  "今日事，今日毕",
-                      "meaning":  "Finish today\u0027s work today.",
+                      "meaning":  "Finish today's work today.",
                       "lang":  "zh-Hans",
                       "roman":  "jīnrì shì, jīnrì bì",
                       "source":  "https://en.wikiquote.org/wiki/Chinese_proverbs"
@@ -155,10 +155,994 @@
                   {
                       "type":  "saying",
                       "original":  "宝剑锋从磨砺出，梅花香自苦寒来",
-                      "meaning":  "A sword is sharpened by grinding; plum blossom\u0027s scent comes from bitter cold.",
+                      "meaning":  "A sword is sharpened by grinding; plum blossom's scent comes from bitter cold.",
                       "lang":  "zh-Hans",
                       "roman":  "bǎojiàn fēng cóng mólì chū, méihuā xiāng zì kǔhán lái",
                       "source":  "https://en.wikiquote.org/wiki/Chinese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "亡羊补牢",
+                      "meaning":  "Mend the pen after the sheep is lost: act belatedly.",
+                      "lang":  "zh-Hans",
+                      "roman":  "wáng yáng bǔ láo",
+                      "source":  "https://en.wiktionary.org/wiki/%E4%BA%A1%E7%BE%8A%E8%A3%9C%E7%89%A2"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "画蛇添足",
+                      "meaning":  "Draw a snake and add feet: spoil something by improving it needlessly.",
+                      "lang":  "zh-Hans",
+                      "roman":  "huà shé tiān zú",
+                      "source":  "https://en.wiktionary.org/wiki/%E7%95%AB%E8%9B%87%E6%B7%BB%E8%B6%B3"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "守株待兔",
+                      "meaning":  "Watch a tree stump waiting for a rabbit: sit around and wait.",
+                      "lang":  "zh-Hans",
+                      "roman":  "shǒu zhū dài tù",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%AE%88%E6%A0%AA%E5%BE%85%E5%85%94"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "井底之蛙",
+                      "meaning":  "A frog at the bottom of a well: someone with a very limited outlook.",
+                      "lang":  "zh-Hans",
+                      "roman":  "jǐng dǐ zhī wā",
+                      "source":  "https://en.wiktionary.org/wiki/%E4%BA%95%E5%BA%95%E4%B9%8B%E8%9B%99"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "对牛弹琴",
+                      "meaning":  "Play the guqin to a cow: talk to someone who cannot understand.",
+                      "lang":  "zh-Hans",
+                      "roman":  "duì niú tán qín",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%B0%8D%E7%89%9B%E5%BD%88%E7%90%B4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "塞翁失马，焉知非福",
+                      "meaning":  "The old man at the frontier lost his horse, but who knew it would not be lucky? A setback may be a blessing in disguise.",
+                      "lang":  "zh-Hans",
+                      "roman":  "sàiwēng shī mǎ, yānzhī fēi fú",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%A1%9E%E7%BF%81%E5%A4%B1%E9%A6%AC%EF%BC%8C%E7%84%89%E7%9F%A5%E9%9D%9E%E7%A6%8F"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "熟能生巧",
+                      "meaning":  "Practice makes perfect.",
+                      "lang":  "zh-Hans",
+                      "roman":  "shú néng shēng qiǎo",
+                      "source":  "https://en.wiktionary.org/wiki/%E7%86%9F%E8%83%BD%E7%94%9F%E5%B7%A7"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "入乡随俗",
+                      "meaning":  "When you enter a village, follow its customs.",
+                      "lang":  "zh-Hans",
+                      "roman":  "rù xiāng suí sú",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%85%A5%E9%84%89%E9%9A%A8%E4%BF%97"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "百闻不如一见",
+                      "meaning":  "Hearing something a hundred times is not as good as seeing it once.",
+                      "lang":  "zh-Hans",
+                      "roman":  "bǎi wén bù rú yī jiàn",
+                      "source":  "https://en.wiktionary.org/wiki/%E7%99%BE%E8%81%9E%E4%B8%8D%E5%A6%82%E4%B8%80%E8%A6%8B"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "千里之行，始于足下",
+                      "meaning":  "A journey of a thousand miles begins with a single step.",
+                      "lang":  "zh-Hans",
+                      "roman":  "qiānlǐ zhī xíng, shǐ yú zú xià",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%8D%83%E9%87%8C%E4%B9%8B%E8%A1%8C%EF%BC%8C%E5%A7%8B%E6%96%BC%E8%B6%B3%E4%B8%8B"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "有志者事竟成",
+                      "meaning":  "Where there's a will, there's a way.",
+                      "lang":  "zh-Hans",
+                      "roman":  "yǒu zhì zhě shì jìng chéng",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%9C%89%E5%BF%97%E8%80%85%E4%BA%8B%E7%AB%9F%E6%88%90"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "欲速则不达",
+                      "meaning":  "Haste makes waste.",
+                      "lang":  "zh-Hans",
+                      "roman":  "yù sù zé bù dá",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%AC%B2%E9%80%9F%E5%89%87%E4%B8%8D%E9%81%94"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "水滴石穿",
+                      "meaning":  "Dripping water wears through rock: small efforts add up.",
+                      "lang":  "zh-Hans",
+                      "roman":  "shuǐ dī shí chuān",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%B0%B4%E6%BB%B4%E7%9F%B3%E7%A9%BF"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "雪中送炭",
+                      "meaning":  "Deliver coal in the snow: help someone in their hour of need.",
+                      "lang":  "zh-Hans",
+                      "roman":  "xuě zhōng sòng tàn",
+                      "source":  "https://en.wiktionary.org/wiki/%E9%9B%AA%E4%B8%AD%E9%80%81%E7%82%AD"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "锦上添花",
+                      "meaning":  "Add flowers to brocade: make something good even better.",
+                      "lang":  "zh-Hans",
+                      "roman":  "jǐn shàng tiān huā",
+                      "source":  "https://en.wiktionary.org/wiki/%E9%8C%A6%E4%B8%8A%E6%B7%BB%E8%8A%B1"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "人山人海",
+                      "meaning":  "People like mountains and seas: extremely crowded.",
+                      "lang":  "zh-Hans",
+                      "roman":  "rén shān rén hǎi",
+                      "source":  "https://en.wiktionary.org/wiki/%E4%BA%BA%E5%B1%B1%E4%BA%BA%E6%B5%B7"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "虎父无犬子",
+                      "meaning":  "A father tiger does not have a puppy for a son: like father, like son.",
+                      "lang":  "zh-Hans",
+                      "roman":  "hǔ fù wú quǎn zǐ",
+                      "source":  "https://en.wiktionary.org/wiki/%E8%99%8E%E7%88%B6%E7%84%A1%E7%8A%AC%E5%AD%90"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "青出于蓝",
+                      "meaning":  "Blue is made from indigo: the student has surpassed the teacher.",
+                      "lang":  "zh-Hans",
+                      "roman":  "qīng chū yú lán",
+                      "source":  "https://en.wiktionary.org/wiki/%E9%9D%92%E5%87%BA%E6%96%BC%E8%97%8D"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "柳暗花明",
+                      "meaning":  "A glimmer of hope at one's darkest hour.",
+                      "lang":  "zh-Hans",
+                      "roman":  "liǔ àn huā míng",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%9F%B3%E6%9A%97%E8%8A%B1%E6%98%8E"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "情人眼里出西施",
+                      "meaning":  "In a lover's eyes appears Xi Shi, the famous beauty: beauty is in the eye of the beholder.",
+                      "lang":  "zh-Hans",
+                      "roman":  "qíngrén yǎn lǐ chū Xīshī",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%83%85%E4%BA%BA%E7%9C%BC%E8%A3%A1%E5%87%BA%E8%A5%BF%E6%96%BD"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "活到老，学到老",
+                      "meaning":  "Live till old, learn till old: it is never too late to learn.",
+                      "lang":  "zh-Hans",
+                      "roman":  "huó dào lǎo, xué dào lǎo",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%B4%BB%E5%88%B0%E8%80%81%EF%BC%8C%E5%AD%B8%E5%88%B0%E8%80%81"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "一寸光阴一寸金，寸金难买寸光阴",
+                      "meaning":  "Time is worth its length in gold, but no gold can buy time.",
+                      "lang":  "zh-Hans",
+                      "roman":  "yī cùn guāngyīn yī cùn jīn, cùn jīn nán mǎi cùn guāngyīn",
+                      "source":  "https://en.wiktionary.org/wiki/%E4%B8%80%E5%AF%B8%E5%85%89%E9%99%B0%E4%B8%80%E5%AF%B8%E9%87%91%EF%BC%8C%E5%AF%B8%E9%87%91%E9%9B%A3%E8%B2%B7%E5%AF%B8%E5%85%89%E9%99%B0"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "民以食为天",
+                      "meaning":  "People see food as their primary need.",
+                      "lang":  "zh-Hans",
+                      "roman":  "mín yǐ shí wéi tiān",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%B0%91%E4%BB%A5%E9%A3%9F%E7%82%BA%E5%A4%A9"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "船到桥头自然直",
+                      "meaning":  "The boat straightens itself when it reaches the bridge: everything will work out in the end.",
+                      "lang":  "zh-Hans",
+                      "roman":  "chuán dào qiáotóu zìrán zhí",
+                      "source":  "https://en.wiktionary.org/wiki/%E8%88%B9%E5%88%B0%E6%A9%8B%E9%A0%AD%E8%87%AA%E7%84%B6%E7%9B%B4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "说曹操，曹操到",
+                      "meaning":  "Speak of Cao Cao and Cao Cao arrives: speak of the devil.",
+                      "lang":  "zh-Hans",
+                      "roman":  "shuō Cáo Cāo, Cáo Cāo dào",
+                      "source":  "https://en.wiktionary.org/wiki/%E8%AA%AA%E6%9B%B9%E6%93%8D%EF%BC%8C%E6%9B%B9%E6%93%8D%E5%88%B0"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "近朱者赤，近墨者黑",
+                      "meaning":  "Near cinnabar you turn red, near ink you turn black: we are shaped by our surroundings.",
+                      "lang":  "zh-Hans",
+                      "roman":  "jìn zhū zhě chì, jìn mò zhě hēi",
+                      "source":  "https://en.wiktionary.org/wiki/%E8%BF%91%E6%9C%B1%E8%80%85%E8%B5%A4%EF%BC%8C%E8%BF%91%E5%A2%A8%E8%80%85%E9%BB%91"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "不入虎穴，焉得虎子",
+                      "meaning":  "If you don't enter the tiger's den, how will you get the cub? Nothing ventured, nothing gained.",
+                      "lang":  "zh-Hans",
+                      "roman":  "bù rù hǔxué, yān dé hǔzǐ",
+                      "source":  "https://en.wiktionary.org/wiki/%E4%B8%8D%E5%85%A5%E8%99%8E%E7%A9%B4%EF%BC%8C%E7%84%89%E5%BE%97%E8%99%8E%E5%AD%90"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "笨鸟先飞",
+                      "meaning":  "Clumsy birds start flying early: a humble way to say you need a head start.",
+                      "lang":  "zh-Hans",
+                      "roman":  "bèn niǎo xiān fēi",
+                      "source":  "https://en.wiktionary.org/wiki/%E7%AC%A8%E9%B3%A5%E5%85%88%E9%A3%9B"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "远亲不如近邻",
+                      "meaning":  "Nearby neighbours are better than distant relatives.",
+                      "lang":  "zh-Hans",
+                      "roman":  "yuǎnqīn bù rú jìnlín",
+                      "source":  "https://en.wiktionary.org/wiki/%E9%81%A0%E8%A6%AA%E4%B8%8D%E5%A6%82%E8%BF%91%E9%84%B0"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "路遥知马力，日久见人心",
+                      "meaning":  "A long road tests a horse's strength, and time proves a person's heart.",
+                      "lang":  "zh-Hans",
+                      "roman":  "lù yáo zhī mǎlì, rì jiǔ jiàn rénxīn",
+                      "source":  "https://en.wiktionary.org/wiki/%E8%B7%AF%E9%81%99%E7%9F%A5%E9%A6%AC%E5%8A%9B%EF%BC%8C%E6%97%A5%E4%B9%85%E8%A6%8B%E4%BA%BA%E5%BF%83"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "种瓜得瓜，种豆得豆",
+                      "meaning":  "Plant melons and you get melons, plant beans and you get beans.",
+                      "lang":  "zh-Hans",
+                      "roman":  "zhòng guā dé guā, zhòng dòu dé dòu",
+                      "source":  "https://en.wiktionary.org/wiki/%E7%A8%AE%E7%93%9C%E5%BE%97%E7%93%9C%EF%BC%8C%E7%A8%AE%E8%B1%86%E5%BE%97%E8%B1%86"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "吃一堑，长一智",
+                      "meaning":  "A fall into the pit, a gain in your wit.",
+                      "lang":  "zh-Hans",
+                      "roman":  "chī yī qiàn, zhǎng yī zhì",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%90%83%E4%B8%80%E5%A1%B9%EF%BC%8C%E9%95%B7%E4%B8%80%E6%99%BA"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "好事多磨",
+                      "meaning":  "Good things never come easy.",
+                      "lang":  "zh-Hans",
+                      "roman":  "hǎo shì duō mó",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%A5%BD%E4%BA%8B%E5%A4%9A%E7%A3%A8"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "不到长城非好汉",
+                      "meaning":  "Whoever fails to reach the Great Wall is no true hero: do not give up until you succeed.",
+                      "lang":  "zh-Hans",
+                      "roman":  "bù dào Chángchéng fēi hǎohàn",
+                      "source":  "https://en.wiktionary.org/wiki/%E4%B8%8D%E5%88%B0%E9%95%B7%E5%9F%8E%E9%9D%9E%E5%A5%BD%E6%BC%A2"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "上有天堂，下有苏杭",
+                      "meaning":  "Above there is heaven, below there are Suzhou and Hangzhou: praise for two beautiful cities.",
+                      "lang":  "zh-Hans",
+                      "roman":  "shàng yǒu tiāntáng, xià yǒu Sū Háng",
+                      "source":  "https://en.wiktionary.org/wiki/%E4%B8%8A%E6%9C%89%E5%A4%A9%E5%A0%82%EF%BC%8C%E4%B8%8B%E6%9C%89%E8%98%87%E6%9D%AD"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "冰冻三尺，非一日之寒",
+                      "meaning":  "Three feet of ice is not the result of one cold day.",
+                      "lang":  "zh-Hans",
+                      "roman":  "bīng dòng sān chǐ, fēi yī rì zhī hán",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%86%B0%E5%87%8D%E4%B8%89%E5%B0%BA%EF%BC%8C%E9%9D%9E%E4%B8%80%E6%97%A5%E4%B9%8B%E5%AF%92"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "千里送鹅毛",
+                      "meaning":  "A goose feather sent a thousand miles: a small gift with a weighty thought behind it.",
+                      "lang":  "zh-Hans",
+                      "roman":  "qiānlǐ sòng émáo",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%8D%83%E9%87%8C%E9%80%81%E9%B5%9D%E6%AF%9B"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "失败是成功之母",
+                      "meaning":  "Failure is the mother of success.",
+                      "lang":  "zh-Hans",
+                      "roman":  "shībài shì chénggōng zhī mǔ",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%A4%B1%E6%95%97%E6%98%AF%E6%88%90%E5%8A%9F%E4%B9%8B%E6%AF%8D"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "三人行，必有我师",
+                      "meaning":  "Among any group of people there is always someone you can learn from.",
+                      "lang":  "zh-Hans",
+                      "roman":  "sān rén xíng, bì yǒu wǒ shī",
+                      "source":  "https://en.wiktionary.org/wiki/%E4%B8%89%E4%BA%BA%E8%A1%8C%EF%BC%8C%E5%BF%85%E6%9C%89%E6%88%91%E5%B8%AB"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "温故知新",
+                      "meaning":  "Reviewing what you have learnt helps you understand it better.",
+                      "lang":  "zh-Hans",
+                      "roman":  "wēn gù zhī xīn",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%BA%AB%E6%95%85%E7%9F%A5%E6%96%B0"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "己所不欲，勿施于人",
+                      "meaning":  "Do not do to others what you would not like done to yourself.",
+                      "lang":  "zh-Hans",
+                      "roman":  "jǐ suǒ bù yù, wù shī yú rén",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%B7%B1%E6%89%80%E4%B8%8D%E6%AC%B2%EF%BC%8C%E5%8B%BF%E6%96%BD%E6%96%BC%E4%BA%BA"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "饮水思源",
+                      "meaning":  "When you drink water, consider the source: do not forget your roots.",
+                      "lang":  "zh-Hans",
+                      "roman":  "yǐn shuǐ sī yuán",
+                      "source":  "https://en.wiktionary.org/wiki/%E9%A3%B2%E6%B0%B4%E6%80%9D%E6%BA%90"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "愚公移山",
+                      "meaning":  "The foolish man moves mountains: be resolute whatever the hardship.",
+                      "lang":  "zh-Hans",
+                      "roman":  "yú gōng yí shān",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%84%9A%E5%85%AC%E7%A7%BB%E5%B1%B1"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "画龙点睛",
+                      "meaning":  "Draw a dragon and dot in its eyes: add the finishing touch.",
+                      "lang":  "zh-Hans",
+                      "roman":  "huà lóng diǎn jīng",
+                      "source":  "https://en.wiktionary.org/wiki/%E7%95%AB%E9%BE%8D%E9%BB%9E%E7%9D%9B"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "如鱼得水",
+                      "meaning":  "Like a fish getting water: perfectly in one's element.",
+                      "lang":  "zh-Hans",
+                      "roman":  "rú yú dé shuǐ",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%A6%82%E9%AD%9A%E5%BE%97%E6%B0%B4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "胸有成竹",
+                      "meaning":  "To have the bamboo in mind before painting it: to have a well-thought-out plan.",
+                      "lang":  "zh-Hans",
+                      "roman":  "xiōng yǒu chéng zhú",
+                      "source":  "https://en.wiktionary.org/wiki/%E8%83%B8%E6%9C%89%E6%88%90%E7%AB%B9"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "掩耳盗铃",
+                      "meaning":  "Cover your ears while stealing a bell: fool only yourself.",
+                      "lang":  "zh-Hans",
+                      "roman":  "yǎn ěr dào líng",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%8E%A9%E8%80%B3%E7%9B%9C%E9%88%B4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "拔苗助长",
+                      "meaning":  "Pull up seedlings to help them grow: ruin things through haste.",
+                      "lang":  "zh-Hans",
+                      "roman":  "bá miáo zhù zhǎng",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%8B%94%E8%8B%97%E5%8A%A9%E9%95%B7"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "杞人忧天",
+                      "meaning":  "The man of Qi who feared the sky might fall: groundless worry.",
+                      "lang":  "zh-Hans",
+                      "roman":  "Qǐ rén yōu tiān",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%9D%9E%E4%BA%BA%E6%86%82%E5%A4%A9"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "一日不见，如隔三秋",
+                      "meaning":  "A day without seeing you feels like three autumns.",
+                      "lang":  "zh-Hans",
+                      "roman":  "yī rì bù jiàn, rú gé sān qiū",
+                      "source":  "https://en.wiktionary.org/wiki/%E4%B8%80%E6%97%A5%E4%B8%8D%E8%A6%8B%EF%BC%8C%E5%A6%82%E9%9A%94%E4%B8%89%E7%A7%8B"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "君子之交淡如水",
+                      "meaning":  "True friendship need not be overly demonstrative.",
+                      "lang":  "zh-Hans",
+                      "roman":  "jūnzǐ zhī jiāo dàn rú shuǐ",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%90%9B%E5%AD%90%E4%B9%8B%E4%BA%A4%E6%B7%A1%E5%A6%82%E6%B0%B4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "四海之内皆兄弟",
+                      "meaning":  "Within the four seas, all people are brothers.",
+                      "lang":  "zh-Hans",
+                      "roman":  "sìhǎi zhī nèi jiē xiōngdì",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%9B%9B%E6%B5%B7%E4%B9%8B%E5%85%A7%E7%9A%86%E5%85%84%E5%BC%9F"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "物以类聚，人以群分",
+                      "meaning":  "Similar things group together, and so do similar people.",
+                      "lang":  "zh-Hans",
+                      "roman":  "wù yǐ lèi jù, rén yǐ qún fēn",
+                      "source":  "https://en.wiktionary.org/wiki/%E7%89%A9%E4%BB%A5%E9%A1%9E%E8%81%9A%EF%BC%8C%E4%BA%BA%E4%BB%A5%E7%BE%A4%E5%88%86"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "知足常乐",
+                      "meaning":  "One who is contented is always happy.",
+                      "lang":  "zh-Hans",
+                      "roman":  "zhī zú cháng lè",
+                      "source":  "https://en.wiktionary.org/wiki/%E7%9F%A5%E8%B6%B3%E5%B8%B8%E6%A8%82"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "家和万事兴",
+                      "meaning":  "Harmony in the family makes everything prosper.",
+                      "lang":  "zh-Hans",
+                      "roman":  "jiā hé wànshì xīng",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%AE%B6%E5%92%8C%E8%90%AC%E4%BA%8B%E8%88%88"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "姜还是老的辣",
+                      "meaning":  "It is the older ginger that is spicy: age brings wisdom.",
+                      "lang":  "zh-Hans",
+                      "roman":  "jiāng háishì lǎo de là",
+                      "source":  "https://en.wiktionary.org/wiki/%E8%96%91%E9%82%84%E6%98%AF%E8%80%81%E7%9A%84%E8%BE%A3"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "瑞雪兆丰年",
+                      "meaning":  "A timely snow promises a good harvest year.",
+                      "lang":  "zh-Hans",
+                      "roman":  "ruìxuě zhào fēngnián",
+                      "source":  "https://en.wiktionary.org/wiki/%E7%91%9E%E9%9B%AA%E5%85%86%E8%B1%90%E5%B9%B4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "饭后百步走，活到九十九",
+                      "meaning":  "Walk a hundred steps after each meal and you will live to ninety-nine.",
+                      "lang":  "zh-Hans",
+                      "roman":  "fàn hòu bǎi bù zǒu, huó dào jiǔshíjiǔ",
+                      "source":  "https://en.wiktionary.org/wiki/%E9%A3%AF%E5%BE%8C%E7%99%BE%E6%AD%A5%E8%B5%B0%EF%BC%8C%E6%B4%BB%E5%88%B0%E4%B9%9D%E5%8D%81%E4%B9%9D"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "人不可貌相",
+                      "meaning":  "You cannot judge people by their appearance.",
+                      "lang":  "zh-Hans",
+                      "roman":  "rén bùkě màoxiàng",
+                      "source":  "https://en.wiktionary.org/wiki/%E4%BA%BA%E4%B8%8D%E5%8F%AF%E8%B2%8C%E7%9B%B8"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "酒逢知己千杯少",
+                      "meaning":  "With a bosom friend, a thousand cups are too few.",
+                      "lang":  "zh-Hans",
+                      "roman":  "jiǔ féng zhījǐ qiān bēi shǎo",
+                      "source":  "https://en.wiktionary.org/wiki/%E9%85%92%E9%80%A2%E7%9F%A5%E5%B7%B1%E5%8D%83%E6%9D%AF%E5%B0%91"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "酒香不怕巷子深",
+                      "meaning":  "Fragrant wine fears no deep alley: quality needs no advertising.",
+                      "lang":  "zh-Hans",
+                      "roman":  "jiǔ xiāng bù pà xiàngzi shēn",
+                      "source":  "https://en.wiktionary.org/wiki/%E9%85%92%E9%A6%99%E4%B8%8D%E6%80%95%E5%B7%B7%E5%AD%90%E6%B7%B1"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "山中无老虎，猴子称大王",
+                      "meaning":  "When there are no tigers on the mountain, the monkeys reign.",
+                      "lang":  "zh-Hans",
+                      "roman":  "shān zhōng wú lǎohǔ, hóuzi chēng dàwáng",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%B1%B1%E4%B8%AD%E7%84%A1%E8%80%81%E8%99%8E%EF%BC%8C%E7%8C%B4%E5%AD%90%E7%A8%B1%E5%A4%A7%E7%8E%8B"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "落叶归根",
+                      "meaning":  "Falling leaves return to their roots: people eventually go home.",
+                      "lang":  "zh-Hans",
+                      "roman":  "luò yè guī gēn",
+                      "source":  "https://en.wiktionary.org/wiki/%E8%90%BD%E8%91%89%E6%AD%B8%E6%A0%B9"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "鸡毛蒜皮",
+                      "meaning":  "Chicken feathers and garlic skin: trivial matters.",
+                      "lang":  "zh-Hans",
+                      "roman":  "jī máo suàn pí",
+                      "source":  "https://en.wiktionary.org/wiki/%E9%9B%9E%E6%AF%9B%E8%92%9C%E7%9A%AE"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "七上八下",
+                      "meaning":  "Seven up, eight down: to have butterflies in your stomach.",
+                      "lang":  "zh-Hans",
+                      "roman":  "qī shàng bā xià",
+                      "source":  "https://en.wiktionary.org/wiki/%E4%B8%83%E4%B8%8A%E5%85%AB%E4%B8%8B"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "九牛一毛",
+                      "meaning":  "One hair from nine oxen: a drop in the bucket.",
+                      "lang":  "zh-Hans",
+                      "roman":  "jiǔ niú yī máo",
+                      "source":  "https://en.wiktionary.org/wiki/%E4%B9%9D%E7%89%9B%E4%B8%80%E6%AF%9B"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "开门见山",
+                      "meaning":  "Open the door and see the mountain: get straight to the point.",
+                      "lang":  "zh-Hans",
+                      "roman":  "kāi mén jiàn shān",
+                      "source":  "https://en.wiktionary.org/wiki/%E9%96%8B%E9%96%80%E8%A6%8B%E5%B1%B1"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "八仙过海，各显神通",
+                      "meaning":  "The Eight Immortals cross the sea: everyone uses their own talents towards a common goal.",
+                      "lang":  "zh-Hans",
+                      "roman":  "bā xiān guò hǎi, gè xiǎn shéntōng",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%85%AB%E4%BB%99%E9%81%8E%E6%B5%B7%EF%BC%8C%E5%90%84%E9%A1%AF%E7%A5%9E%E9%80%9A"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "爱屋及乌",
+                      "meaning":  "Love the house and even its crow: love me, love my dog.",
+                      "lang":  "zh-Hans",
+                      "roman":  "ài wū jí wū",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%84%9B%E5%B1%8B%E5%8F%8A%E7%83%8F"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "临时抱佛脚",
+                      "meaning":  "Grab the Buddha's feet at the last minute: often said of cramming for exams.",
+                      "lang":  "zh-Hans",
+                      "roman":  "línshí bào fójiǎo",
+                      "source":  "https://en.wiktionary.org/wiki/%E8%87%A8%E6%99%82%E6%8A%B1%E4%BD%9B%E8%85%B3"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "雨后春笋",
+                      "meaning":  "Spring bamboo shoots after the rain: many things appearing in quick succession.",
+                      "lang":  "zh-Hans",
+                      "roman":  "yǔ hòu chūnsǔn",
+                      "source":  "https://en.wiktionary.org/wiki/%E9%9B%A8%E5%BE%8C%E6%98%A5%E7%AD%8D"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "耳听为虚，眼见为实",
+                      "meaning":  "Don't believe what you hear until you see it for yourself.",
+                      "lang":  "zh-Hans",
+                      "roman":  "ěr tīng wéi xū, yǎn jiàn wéi shí",
+                      "source":  "https://en.wiktionary.org/wiki/%E8%80%B3%E8%81%BD%E7%82%BA%E8%99%9B%EF%BC%8C%E7%9C%BC%E8%A6%8B%E7%82%BA%E5%AF%A6"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "桃李满天下",
+                      "meaning":  "Peaches and plums all over the world: said of a teacher who has taught many students.",
+                      "lang":  "zh-Hans",
+                      "roman":  "táolǐ mǎn tiānxià",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%A1%83%E6%9D%8E%E6%BB%BF%E5%A4%A9%E4%B8%8B"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "苦尽甘来",
+                      "meaning":  "When bitterness ends, sweetness comes.",
+                      "lang":  "zh-Hans",
+                      "roman":  "kǔ jìn gān lái",
+                      "source":  "https://en.wiktionary.org/wiki/%E8%8B%A6%E7%9B%A1%E7%94%98%E4%BE%86"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "青梅竹马",
+                      "meaning":  "Green plums and a bamboo horse: childhood sweethearts.",
+                      "lang":  "zh-Hans",
+                      "roman":  "qīng méi zhú mǎ",
+                      "source":  "https://en.wiktionary.org/wiki/%E9%9D%92%E6%A2%85%E7%AB%B9%E9%A6%AC"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "心有灵犀一点通",
+                      "meaning":  "Two hearts linked as one, two minds in sync.",
+                      "lang":  "zh-Hans",
+                      "roman":  "xīn yǒu língxī yī diǎn tōng",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%BF%83%E6%9C%89%E9%9D%88%E7%8A%80%E4%B8%80%E9%BB%9E%E9%80%9A"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "磨刀不误砍柴工",
+                      "meaning":  "Sharpening the axe does not delay the woodcutting: preparation pays off.",
+                      "lang":  "zh-Hans",
+                      "roman":  "mó dāo bù wù kǎnchái gōng",
+                      "source":  "https://en.wiktionary.org/wiki/%E7%A3%A8%E5%88%80%E4%B8%8D%E8%AA%A4%E7%A0%8D%E6%9F%B4%E5%B7%A5"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "一个巴掌拍不响",
+                      "meaning":  "One hand clapping makes no sound: it takes two.",
+                      "lang":  "zh-Hans",
+                      "roman":  "yī gè bāzhang pāi bù xiǎng",
+                      "source":  "https://en.wiktionary.org/wiki/%E4%B8%80%E5%80%8B%E5%B7%B4%E6%8E%8C%E6%8B%8D%E4%B8%8D%E9%9F%BF"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "书到用时方恨少",
+                      "meaning":  "Only when you need your knowledge do you regret not having learnt more.",
+                      "lang":  "zh-Hans",
+                      "roman":  "shū dào yòng shí fāng hèn shǎo",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%9B%B8%E5%88%B0%E7%94%A8%E6%99%82%E6%96%B9%E6%81%A8%E5%B0%91"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "早起的鸟儿有虫吃",
+                      "meaning":  "The early bird gets the worm.",
+                      "lang":  "zh-Hans",
+                      "roman":  "zǎoqǐ de niǎor yǒu chóng chī",
+                      "source":  "https://en.wikiquote.org/wiki/Chinese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "三个和尚没水喝",
+                      "meaning":  "Three monks have no water to drink: too many cooks spoil the broth.",
+                      "lang":  "zh-Hans",
+                      "roman":  "sān gè héshàng méi shuǐ hē",
+                      "source":  "https://en.wikiquote.org/wiki/Chinese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "师傅领进门，修行在个人",
+                      "meaning":  "Teachers open the door, but you enter by yourself.",
+                      "lang":  "zh-Hans",
+                      "roman":  "shīfu lǐng jìn mén, xiūxíng zài gèrén",
+                      "source":  "https://en.wikiquote.org/wiki/Chinese_proverbs"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "慢走。",
+                      "meaning":  "Take care! (said politely to someone who is leaving)",
+                      "lang":  "zh-Hans",
+                      "roman":  "màn zǒu",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%85%A2%E8%B5%B0"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "加油！",
+                      "meaning":  "Come on, go for it! (literally \"add fuel\")",
+                      "lang":  "zh-Hans",
+                      "roman":  "jiāyóu!",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%8A%A0%E6%B2%B9"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "没事。",
+                      "meaning":  "No problem, don't worry about it.",
+                      "lang":  "zh-Hans",
+                      "roman":  "méi shì",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%B2%92%E4%BA%8B"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "没问题。",
+                      "meaning":  "Sure, no problem.",
+                      "lang":  "zh-Hans",
+                      "roman":  "méi wèntí",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%B2%92%E5%95%8F%E9%A1%8C"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "小菜一碟。",
+                      "meaning":  "A small dish of food: a piece of cake.",
+                      "lang":  "zh-Hans",
+                      "roman":  "xiǎocài yī dié",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%B0%8F%E8%8F%9C%E4%B8%80%E7%A2%9F"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "马马虎虎。",
+                      "meaning":  "So-so. (literally \"horse horse tiger tiger\")",
+                      "lang":  "zh-Hans",
+                      "roman":  "mǎmǎhūhū",
+                      "source":  "https://en.wiktionary.org/wiki/%E9%A6%AC%E9%A6%AC%E8%99%8E%E8%99%8E"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "一言为定！",
+                      "meaning":  "It's a deal!",
+                      "lang":  "zh-Hans",
+                      "roman":  "yī yán wéi dìng!",
+                      "source":  "https://en.wiktionary.org/wiki/%E4%B8%80%E8%A8%80%E7%82%BA%E5%AE%9A"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "不好意思。",
+                      "meaning":  "Sorry, excuse me.",
+                      "lang":  "zh-Hans",
+                      "roman":  "bù hǎoyìsi",
+                      "source":  "https://en.wiktionary.org/wiki/%E4%B8%8D%E5%A5%BD%E6%84%8F%E6%80%9D"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "太好了！",
+                      "meaning":  "Great, marvellous!",
+                      "lang":  "zh-Hans",
+                      "roman":  "tài hǎo le!",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%A4%AA%E5%A5%BD%E4%BA%86"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "干杯！",
+                      "meaning":  "Cheers! (literally \"dry cup\")",
+                      "lang":  "zh-Hans",
+                      "roman":  "gānbēi!",
+                      "source":  "https://en.wiktionary.org/wiki/%E4%B9%BE%E6%9D%AF"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "怎么了？",
+                      "meaning":  "What happened? What's wrong?",
+                      "lang":  "zh-Hans",
+                      "roman":  "zěnme le?",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%80%8E%E9%BA%BC%E4%BA%86"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "怎么办？",
+                      "meaning":  "What should we do?",
+                      "lang":  "zh-Hans",
+                      "roman":  "zěnme bàn?",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%80%8E%E9%BA%BC%E8%BE%A6"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "顺其自然。",
+                      "meaning":  "Let nature take its course.",
+                      "lang":  "zh-Hans",
+                      "roman":  "shùn qí zìrán",
+                      "source":  "https://en.wiktionary.org/wiki/%E9%A0%86%E5%85%B6%E8%87%AA%E7%84%B6"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "随便。",
+                      "meaning":  "Whatever you like, it's up to you.",
+                      "lang":  "zh-Hans",
+                      "roman":  "suíbiàn",
+                      "source":  "https://en.wiktionary.org/wiki/%E9%9A%A8%E4%BE%BF"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "很好吃。",
+                      "meaning":  "It was delicious.",
+                      "lang":  "zh-Hans",
+                      "roman":  "hěn hǎochī",
+                      "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "这个多少钱？",
+                      "meaning":  "How much is this?",
+                      "lang":  "zh-Hans",
+                      "roman":  "zhège duōshǎo qián?",
+                      "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "太贵了。",
+                      "meaning":  "That's too expensive.",
+                      "lang":  "zh-Hans",
+                      "roman":  "tài guì le",
+                      "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "我听不懂。",
+                      "meaning":  "I don't understand. (what I hear)",
+                      "lang":  "zh-Hans",
+                      "roman":  "wǒ tīng bu dǒng",
+                      "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "已经吃了。",
+                      "meaning":  "Yes, I've eaten. (a reply to \"Have you eaten?\")",
+                      "lang":  "zh-Hans",
+                      "roman":  "yǐjīng chī le",
+                      "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "我爱你。",
+                      "meaning":  "I love you.",
+                      "lang":  "zh-Hans",
+                      "roman":  "wǒ ài nǐ",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%88%91%E6%84%9B%E4%BD%A0"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "好久不见！",
+                      "meaning":  "Long time no see!",
+                      "lang":  "zh-Hans",
+                      "roman":  "hǎojiǔ bù jiàn!",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%A5%BD%E4%B9%85%E4%B8%8D%E8%A6%8B"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "早上好。",
+                      "meaning":  "Good morning.",
+                      "lang":  "zh-Hans",
+                      "roman":  "zǎoshang hǎo",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%97%A9%E4%B8%8A%E5%A5%BD"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "下午好。",
+                      "meaning":  "Good afternoon.",
+                      "lang":  "zh-Hans",
+                      "roman":  "xiàwǔ hǎo",
+                      "source":  "https://en.wiktionary.org/wiki/%E4%B8%8B%E5%8D%88%E5%A5%BD"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "晚上好。",
+                      "meaning":  "Good evening.",
+                      "lang":  "zh-Hans",
+                      "roman":  "wǎnshang hǎo",
+                      "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "喂。",
+                      "meaning":  "Hello. (only on the telephone)",
+                      "lang":  "zh-Hans",
+                      "roman":  "wéi",
+                      "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "拜拜。",
+                      "meaning":  "Bye-bye. (informal)",
+                      "lang":  "zh-Hans",
+                      "roman":  "báibái",
+                      "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "明天见。",
+                      "meaning":  "See you tomorrow.",
+                      "lang":  "zh-Hans",
+                      "roman":  "míngtiān jiàn",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%98%8E%E5%A4%A9%E8%A6%8B"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "回头见。",
+                      "meaning":  "See you later.",
+                      "lang":  "zh-Hans",
+                      "roman":  "huítóu jiàn",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%9B%9E%E9%A0%AD%E8%A6%8B"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "幸会。",
+                      "meaning":  "Pleased to meet you. (formal, literally \"fortunate meeting\")",
+                      "lang":  "zh-Hans",
+                      "roman":  "xìnghuì",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%B9%B8%E6%9C%83"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "久仰。",
+                      "meaning":  "It's an honour to finally meet you. (polite)",
+                      "lang":  "zh-Hans",
+                      "roman":  "jiǔyǎng",
+                      "source":  "https://en.wiktionary.org/wiki/%E4%B9%85%E4%BB%B0"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "请多关照。",
+                      "meaning":  "Please treat me kindly. (said when first meeting)",
+                      "lang":  "zh-Hans",
+                      "roman":  "qǐng duō guānzhào",
+                      "source":  "https://en.wiktionary.org/wiki/%E8%AB%8B%E5%A4%9A%E9%97%9C%E7%85%A7"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "一路平安！",
+                      "meaning":  "Have a good trip!",
+                      "lang":  "zh-Hans",
+                      "roman":  "yīlù píng'ān!",
+                      "source":  "https://en.wiktionary.org/wiki/%E4%B8%80%E8%B7%AF%E5%B9%B3%E5%AE%89"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "新年快乐！",
+                      "meaning":  "Happy New Year!",
+                      "lang":  "zh-Hans",
+                      "roman":  "xīnnián kuàilè!",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%96%B0%E5%B9%B4%E5%BF%AB%E6%A8%82"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "恭喜发财！",
+                      "meaning":  "Best wishes for a prosperous Chinese New Year!",
+                      "lang":  "zh-Hans",
+                      "roman":  "gōngxǐ fācái!",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%81%AD%E5%96%9C%E7%99%BC%E8%B2%A1"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "春节快乐！",
+                      "meaning":  "Happy Spring Festival! (for Chinese New Year)",
+                      "lang":  "zh-Hans",
+                      "roman":  "Chūnjié kuàilè!",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%98%A5%E7%AF%80%E5%BF%AB%E6%A8%82"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "生日快乐！",
+                      "meaning":  "Happy birthday!",
+                      "lang":  "zh-Hans",
+                      "roman":  "shēngrì kuàilè!",
+                      "source":  "https://en.wiktionary.org/wiki/%E7%94%9F%E6%97%A5%E5%BF%AB%E6%A8%82"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "恭喜！",
+                      "meaning":  "Congratulations!",
+                      "lang":  "zh-Hans",
+                      "roman":  "gōngxǐ!",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%81%AD%E5%96%9C"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "万事如意！",
+                      "meaning":  "May all your hopes be fulfilled!",
+                      "lang":  "zh-Hans",
+                      "roman":  "wànshì rúyì!",
+                      "source":  "https://en.wiktionary.org/wiki/%E8%90%AC%E4%BA%8B%E5%A6%82%E6%84%8F"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "心想事成！",
+                      "meaning":  "May your dreams come true!",
+                      "lang":  "zh-Hans",
+                      "roman":  "xīn xiǎng shì chéng!",
+                      "source":  "https://en.wiktionary.org/wiki/%E5%BF%83%E6%83%B3%E4%BA%8B%E6%88%90"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "早日康复！",
+                      "meaning":  "Get well soon!",
+                      "lang":  "zh-Hans",
+                      "roman":  "zǎorì kāngfù!",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%97%A9%E6%97%A5%E5%BA%B7%E5%BE%A9"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "欢迎光临！",
+                      "meaning":  "Welcome! (said to customers entering a shop)",
+                      "lang":  "zh-Hans",
+                      "roman":  "huānyíng guānglín!",
+                      "source":  "https://en.wiktionary.org/wiki/%E6%AD%A1%E8%BF%8E%E5%85%89%E8%87%A8"
                   }
               ],
     "facts":  [
@@ -167,7 +1151,7 @@
                       "source":  "https://en.wikipedia.org/wiki/Chinese_culture"
                   },
                   {
-                      "text":  "The \u0027Four Treasures of the Study\u0027 are the brush, ink, paper and inkstone.",
+                      "text":  "The 'Four Treasures of the Study' are the brush, ink, paper and inkstone.",
                       "source":  "https://en.wikipedia.org/wiki/Chinese_culture"
                   },
                   {
@@ -193,6 +1177,182 @@
                   {
                       "text":  "Calligraphy (shūfǎ) is regarded as an art form and taught as a discipline.",
                       "source":  "https://en.wikipedia.org/wiki/Chinese_culture"
+                  },
+                  {
+                      "text":  "China's biangbiang noodles are named with one of the most complex characters around: its most widely accepted traditional form has 58 strokes.",
+                      "source":  "https://en.wikipedia.org/wiki/Biangbiang_noodles"
+                  },
+                  {
+                      "text":  "The travel rush around Chinese New Year, called chunyun, lasts 40 days and is known as the world's largest annual migration.",
+                      "source":  "https://en.wikipedia.org/wiki/Chinese_New_Year"
+                  },
+                  {
+                      "text":  "Of the four writing systems that scholars accept as independently invented, Chinese characters are the only one still in continuous use.",
+                      "source":  "https://en.wikipedia.org/wiki/Chinese_characters"
+                  },
+                  {
+                      "text":  "Legend says Emperor Shen Nong discovered tea in 2737 BC, when a leaf from a nearby shrub fell into the water he was boiling.",
+                      "source":  "https://en.wikipedia.org/wiki/Chinese_tea"
+                  },
+                  {
+                      "text":  "The earliest chopsticks found so far are a set of six made of bronze and 26 cm long, dug up at the Ruins of Yin near Anyang.",
+                      "source":  "https://en.wikipedia.org/wiki/Chopsticks"
+                  },
+                  {
+                      "text":  "The magnetic compass was first invented in Han dynasty China as a device for divination. Navigators only took it up in the 11th century.",
+                      "source":  "https://en.wikipedia.org/wiki/Compass"
+                  },
+                  {
+                      "text":  "The Danyang-Kunshan Grand Bridge, on the Beijing-Shanghai high-speed railway, was named the world's longest bridge by Guinness World Records in 2011.",
+                      "source":  "https://en.wikipedia.org/wiki/Danyang%E2%80%93Kunshan_Grand_Bridge"
+                  },
+                  {
+                      "text":  "Of the twelve animals of the traditional Chinese zodiac, only the dragon is a mythical creature.",
+                      "source":  "https://en.wikipedia.org/wiki/Dragon_boat"
+                  },
+                  {
+                      "text":  "Gates in the Forbidden City are decorated with nine-by-nine arrays of golden door nails. The exception is the East Glorious Gate, which has only eight rows.",
+                      "source":  "https://en.wikipedia.org/wiki/Forbidden_City"
+                  },
+                  {
+                      "text":  "A newborn giant panda is pink, blind and toothless, and is proportionally the smallest baby of any placental mammal.",
+                      "source":  "https://en.wikipedia.org/wiki/Giant_panda"
+                  },
+                  {
+                      "text":  "The game of Go was invented in China more than 2,500 years ago and is believed to be the oldest board game played continuously to the present day.",
+                      "source":  "https://en.wikipedia.org/wiki/Go_(game)"
+                  },
+                  {
+                      "text":  "It often snows where China's golden snub-nosed monkey lives, and it copes with colder average temperatures better than any other non-human primate.",
+                      "source":  "https://en.wikipedia.org/wiki/Golden_snub-nosed_monkey"
+                  },
+                  {
+                      "text":  "Selective breeding of goldfish was already firmly established in China by the Song dynasty (960 to 1279).",
+                      "source":  "https://en.wikipedia.org/wiki/Goldfish"
+                  },
+                  {
+                      "text":  "China's Grand Canal is known as the longest artificial waterway in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Grand_Canal_(China)"
+                  },
+                  {
+                      "text":  "The mortar of the Great Wall of China made extensive use of sticky rice soup mixed with slaked lime.",
+                      "source":  "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+                  },
+                  {
+                      "text":  "Harbin's winter festival once set a Guinness record for the world's largest snow sculpture: 250 metres long, using over 13,000 cubic metres of snow.",
+                      "source":  "https://en.wikipedia.org/wiki/Harbin_International_Ice_and_Snow_Sculpture_Festival"
+                  },
+                  {
+                      "text":  "The name of the Jiuzhaigou nature reserve means \"Nine Settlement Valley\", after the nine Tibetan settlements along its length.",
+                      "source":  "https://en.wikipedia.org/wiki/Jiuzhaigou"
+                  },
+                  {
+                      "text":  "The Chinese city of Weifang is home to the largest kite museum in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Kite"
+                  },
+                  {
+                      "text":  "The Leshan Giant Buddha in Sichuan is 71 metres tall and was carved into a red sandstone cliff where three rivers meet.",
+                      "source":  "https://en.wikipedia.org/wiki/Leshan_Giant_Buddha"
+                  },
+                  {
+                      "text":  "Legend says the Qianlong Emperor visited the Longjing tea region and granted imperial status to eighteen tea bushes near West Lake.",
+                      "source":  "https://en.wikipedia.org/wiki/Longjing_tea"
+                  },
+                  {
+                      "text":  "Authentic Peking duck serves mostly the thin, crispy skin with little meat, and the cook slices it in front of the diners.",
+                      "source":  "https://en.wikipedia.org/wiki/Peking_duck"
+                  },
+                  {
+                      "text":  "Tanggula station on the Qinghai-Tibet railway, 5,068 metres above sea level, is the highest railway station in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Qinghai%E2%80%93Tibet_railway"
+                  },
+                  {
+                      "text":  "In the legend behind China's Qixi Festival, a flock of magpies forms a bridge to reunite a couple, so a pair of magpies came to stand for a happy marriage.",
+                      "source":  "https://en.wikipedia.org/wiki/Qixi_Festival"
+                  },
+                  {
+                      "text":  "The red colour of the envelopes used for gifts of money symbolises good luck and is said to ward off evil spirits.",
+                      "source":  "https://en.wikipedia.org/wiki/Red_envelope"
+                  },
+                  {
+                      "text":  "The Shanghai maglev was the world's first commercial high-speed magnetic levitation train line.",
+                      "source":  "https://en.wikipedia.org/wiki/Shanghai_maglev_train"
+                  },
+                  {
+                      "text":  "Sichuan pepper makes your mouth tingle and go numb because of a compound called hydroxy-alpha sanshool.",
+                      "source":  "https://en.wikipedia.org/wiki/Sichuan_pepper"
+                  },
+                  {
+                      "text":  "Singles' Day falls on 11/11 because the numeral 1 looks like a bare stick, Chinese internet slang for an unmarried man.",
+                      "source":  "https://en.wikipedia.org/wiki/Singles'_Day"
+                  },
+                  {
+                      "text":  "The figures of the Terracotta Army vary in height according to their rank, and the tallest are the generals.",
+                      "source":  "https://en.wikipedia.org/wiki/Terracotta_Army"
+                  },
+                  {
+                      "text":  "All of China officially runs on a single time, UTC+08:00, even though the country spans five geographical time zones.",
+                      "source":  "https://en.wikipedia.org/wiki/Time_in_China"
+                  },
+                  {
+                      "text":  "The Yangtze is the longest river in China and the third-longest in the world. Its Chinese name, Chang Jiang, means \"long river\".",
+                      "source":  "https://en.wikipedia.org/wiki/Yangtze"
+                  },
+                  {
+                      "text":  "At 326 metres, the Bailong Elevator in Zhangjiajie is the world's tallest outdoor lift.",
+                      "source":  "https://en.wikipedia.org/wiki/Zhangjiajie_National_Forest_Park"
+                  },
+                  {
+                      "text":  "The view from the banks of the Li River appears on the 20 yuan note.",
+                      "source":  "https://en.wikipedia.org/wiki/Li_River"
+                  },
+                  {
+                      "text":  "Chang'e, a goddess of Chinese mythology, is known for rising to the Moon with her pet, the Moon rabbit, and living there in the Moon Palace.",
+                      "source":  "https://en.wikipedia.org/wiki/Chang'e"
+                  },
+                  {
+                      "text":  "\"Dim sum\" translates literally as \"touch the heart\".",
+                      "source":  "https://en.wikipedia.org/wiki/Dim_sum"
+                  },
+                  {
+                      "text":  "At dim sum, people thank whoever pours their tea by tapping their index and middle fingers twice on the table.",
+                      "source":  "https://en.wikipedia.org/wiki/Dim_sum"
+                  },
+                  {
+                      "text":  "Before refrigeration, tofu in China was usually sold only in winter, because it did not spoil so easily in cold weather.",
+                      "source":  "https://en.wikipedia.org/wiki/Tofu"
+                  },
+                  {
+                      "text":  "In one legend about the Chinese zodiac, the rat won the race between the animals and so received the first year of the 12-year cycle.",
+                      "source":  "https://en.wikipedia.org/wiki/Chinese_zodiac"
+                  },
+                  {
+                      "text":  "The Turpan Depression in far western China gets only about 15.7 mm of precipitation in an average year, falling on just 13 days.",
+                      "source":  "https://en.wikipedia.org/wiki/Turpan_Depression"
+                  },
+                  {
+                      "text":  "The Hanging Temple in Shanxi was built on a sheer precipice more than 1,500 years ago and brings together Buddhism, Taoism and Confucianism.",
+                      "source":  "https://en.wikipedia.org/wiki/Hanging_Temple"
+                  },
+                  {
+                      "text":  "Fujian's earthen tulou usually have only one main gate, guarded by thick wooden doors reinforced with an outer shell of iron plate.",
+                      "source":  "https://en.wikipedia.org/wiki/Fujian_tulou"
+                  },
+                  {
+                      "text":  "The Dujiangyan irrigation and flood control system in Sichuan was built around 256 BC and is still in use today.",
+                      "source":  "https://en.wikipedia.org/wiki/Dujiangyan"
+                  },
+                  {
+                      "text":  "The Anji Bridge in Hebei, built in the years 595 to 605, is the oldest standing bridge in China.",
+                      "source":  "https://en.wikipedia.org/wiki/Anji_Bridge"
+                  },
+                  {
+                      "text":  "The earliest known Chinese paper cut-out was found in 1959 in a grave site in Xinjiang and dates from between 386 and 581.",
+                      "source":  "https://en.wikipedia.org/wiki/Chinese_paper_cutting"
+                  },
+                  {
+                      "text":  "Pinyin, the system for writing Chinese in Latin letters, was developed in the 1950s by a group of linguists including Zhou Youguang, called the \"father of pinyin\".",
+                      "source":  "https://en.wikipedia.org/wiki/Pinyin"
                   }
               ]
 }

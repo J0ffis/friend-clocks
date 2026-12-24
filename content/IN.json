@@ -115,7 +115,7 @@
                   {
                       "type":  "saying",
                       "original":  "नाच न जाने, आँगन ठेढ़ा",
-                      "meaning":  "Can\u0027t dance, so blames the crooked courtyard.",
+                      "meaning":  "Can't dance, so blames the crooked courtyard.",
                       "lang":  "hi",
                       "roman":  "naach na jaane, aangan tedha",
                       "source":  "https://en.wikiquote.org/wiki/Hindi_proverbs"
@@ -143,6 +143,966 @@
                       "lang":  "hi",
                       "roman":  "haath kangan ko aarsi kya",
                       "source":  "https://en.wikiquote.org/wiki/Hindi_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "अंत भला तो सब भला",
+                      "meaning":  "All's well that ends well.",
+                      "lang":  "hi",
+                      "roman":  "ant bhala to sab bhala",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%85%E0%A4%82%E0%A4%A4_%E0%A4%AD%E0%A4%B2%E0%A4%BE_%E0%A4%A4%E0%A5%8B_%E0%A4%B8%E0%A4%AC_%E0%A4%AD%E0%A4%B2%E0%A4%BE"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "अकेला चना भाँड़ नहीं फोड़ता",
+                      "meaning":  "A single chickpea cannot break the pot: big things are hard to do alone.",
+                      "lang":  "hi",
+                      "roman":  "akela chana bhaand nahin phodta",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%85%E0%A4%95%E0%A5%87%E0%A4%B2%E0%A4%BE_%E0%A4%9A%E0%A4%A8%E0%A4%BE_%E0%A4%AD%E0%A4%BE%E0%A4%81%E0%A4%A1%E0%A4%BC_%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82_%E0%A4%AB%E0%A5%8B%E0%A4%A1%E0%A4%BC%E0%A4%A4%E0%A4%BE"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "अपनी गली में कुत्ता भी शेर होता है",
+                      "meaning":  "Even a dog is a lion in his own alley.",
+                      "lang":  "hi",
+                      "roman":  "apni gali mein kutta bhi sher hota hai",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%85%E0%A4%AA%E0%A4%A8%E0%A5%80_%E0%A4%97%E0%A4%B2%E0%A5%80_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%95%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE_%E0%A4%AD%E0%A5%80_%E0%A4%B6%E0%A5%87%E0%A4%B0_%E0%A4%B9%E0%A5%8B%E0%A4%A4%E0%A4%BE_%E0%A4%B9%E0%A5%88"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "आम के आम गुठलियों के दाम",
+                      "meaning":  "Eat the mango and sell the seeds too: gain twice from one action.",
+                      "lang":  "hi",
+                      "roman":  "aam ke aam guthliyon ke daam",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%86%E0%A4%AE_%E0%A4%95%E0%A5%87_%E0%A4%86%E0%A4%AE_%E0%A4%97%E0%A5%81%E0%A4%A0%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82_%E0%A4%95%E0%A5%87_%E0%A4%A6%E0%A4%BE%E0%A4%AE"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "आवश्यकता आविष्कार की जननी है",
+                      "meaning":  "Necessity is the mother of invention.",
+                      "lang":  "hi",
+                      "roman":  "aavashyakta aavishkaar ki janani hai",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%86%E0%A4%B5%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A4%95%E0%A4%A4%E0%A4%BE_%E0%A4%86%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0_%E0%A4%95%E0%A5%80_%E0%A4%9C%E0%A4%A8%E0%A4%A8%E0%A5%80_%E0%A4%B9%E0%A5%88"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "ऊँची दुकान फीका पकवान",
+                      "meaning":  "Fancy shop, tasteless food: reality may not match the image.",
+                      "lang":  "hi",
+                      "roman":  "oonchi dukaan pheeka pakvaan",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%8A%E0%A4%81%E0%A4%9A%E0%A5%80_%E0%A4%A6%E0%A5%81%E0%A4%95%E0%A4%BE%E0%A4%A8_%E0%A4%AB%E0%A5%80%E0%A4%95%E0%A4%BE_%E0%A4%AA%E0%A4%95%E0%A4%B5%E0%A4%BE%E0%A4%A8"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "ऊँट के मुँह में जीरा",
+                      "meaning":  "A cumin seed in a camel's mouth: far too little for a great need.",
+                      "lang":  "hi",
+                      "roman":  "oont ke munh mein jeera",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%8A%E0%A4%81%E0%A4%9F_%E0%A4%95%E0%A5%87_%E0%A4%AE%E0%A5%81%E0%A4%81%E0%A4%B9_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%9C%E0%A5%80%E0%A4%B0%E0%A4%BE"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "एक गंदी मछली पूरे तालाब को गंदा कर देती है",
+                      "meaning":  "One dirty fish dirties the whole pond.",
+                      "lang":  "hi",
+                      "roman":  "ek gandi machhli poore taalaab ko ganda kar deti hai",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%8F%E0%A4%95_%E0%A4%97%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%AE%E0%A4%9B%E0%A4%B2%E0%A5%80_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%87_%E0%A4%A4%E0%A4%BE%E0%A4%B2%E0%A4%BE%E0%A4%AC_%E0%A4%95%E0%A5%8B_%E0%A4%97%E0%A4%82%E0%A4%A6%E0%A4%BE_%E0%A4%95%E0%A4%B0_%E0%A4%A6%E0%A5%87%E0%A4%A4%E0%A5%80_%E0%A4%B9%E0%A5%88"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "एक पंथ दो काज",
+                      "meaning":  "One path, two tasks: kill two birds with one stone.",
+                      "lang":  "hi",
+                      "roman":  "ek panth do kaaj",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%8F%E0%A4%95_%E0%A4%AA%E0%A4%82%E0%A4%A5_%E0%A4%A6%E0%A5%8B_%E0%A4%95%E0%A4%BE%E0%A4%9C"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "एक हाथ से ताली नहीं बजती",
+                      "meaning":  "You cannot clap with just one hand: it takes two to make a quarrel.",
+                      "lang":  "hi",
+                      "roman":  "ek haath se taali nahin bajti",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%8F%E0%A4%95_%E0%A4%B9%E0%A4%BE%E0%A4%A5_%E0%A4%B8%E0%A5%87_%E0%A4%A4%E0%A4%BE%E0%A4%B2%E0%A5%80_%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82_%E0%A4%AC%E0%A4%9C%E0%A4%A4%E0%A5%80"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "कंगाली में आटा गीला",
+                      "meaning":  "In poverty, even the flour gets wet: when it rains, it pours.",
+                      "lang":  "hi",
+                      "roman":  "kangaali mein aata geela",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%95%E0%A4%82%E0%A4%97%E0%A4%BE%E0%A4%B2%E0%A5%80_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%86%E0%A4%9F%E0%A4%BE_%E0%A4%97%E0%A5%80%E0%A4%B2%E0%A4%BE"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "कुएँ का मेंढक",
+                      "meaning":  "A frog in a well: someone who knows little of the world outside.",
+                      "lang":  "hi",
+                      "roman":  "kuen ka mendhak",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%95%E0%A5%81%E0%A4%8F%E0%A4%81_%E0%A4%95%E0%A4%BE_%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%A2%E0%A4%95"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "खोदा पहाड़ निकली चुहिया",
+                      "meaning":  "Dug up a mountain and out came a mouse: much ado about nothing.",
+                      "lang":  "hi",
+                      "roman":  "khoda pahaad nikli chuhiya",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%96%E0%A5%8B%E0%A4%A6%E0%A4%BE_%E0%A4%AA%E0%A4%B9%E0%A4%BE%E0%A4%A1%E0%A4%BC_%E0%A4%A8%E0%A4%BF%E0%A4%95%E0%A4%B2%E0%A5%80_%E0%A4%9A%E0%A5%81%E0%A4%B9%E0%A4%BF%E0%A4%AF%E0%A4%BE"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "गागर में सागर भरना",
+                      "meaning":  "To say a great deal in a few words.",
+                      "lang":  "hi",
+                      "roman":  "gaagar mein saagar bharna",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%97%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AD%E0%A4%B0%E0%A4%A8%E0%A4%BE"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "चार दिन की चाँदनी फिर अँधेरी रात",
+                      "meaning":  "Four days of moonlight, then a dark night: all good things come to an end.",
+                      "lang":  "hi",
+                      "roman":  "chaar din ki chaandni phir andheri raat",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%9A%E0%A4%BE%E0%A4%B0_%E0%A4%A6%E0%A4%BF%E0%A4%A8_%E0%A4%95%E0%A5%80_%E0%A4%9A%E0%A4%BE%E0%A4%81%E0%A4%A6%E0%A4%A8%E0%A5%80_%E0%A4%AB%E0%A4%BF%E0%A4%B0_%E0%A4%85%E0%A4%81%E0%A4%A7%E0%A5%87%E0%A4%B0%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "जब जागो तभी सवेरा",
+                      "meaning":  "Whenever you wake up, that's your morning: better late than never.",
+                      "lang":  "hi",
+                      "roman":  "jab jaago tabhi savera",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%9C%E0%A4%AC_%E0%A4%9C%E0%A4%BE%E0%A4%97%E0%A5%8B_%E0%A4%A4%E0%A4%AD%E0%A5%80_%E0%A4%B8%E0%A4%B5%E0%A5%87%E0%A4%B0%E0%A4%BE"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "जहाँ चाह वहाँ राह",
+                      "meaning":  "Where there's a will, there's a way.",
+                      "lang":  "hi",
+                      "roman":  "jahaan chaah vahaan raah",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%9C%E0%A4%B9%E0%A4%BE%E0%A4%81_%E0%A4%9A%E0%A4%BE%E0%A4%B9_%E0%A4%B5%E0%A4%B9%E0%A4%BE%E0%A4%81_%E0%A4%B0%E0%A4%BE%E0%A4%B9"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "जैसा दाम वैसा काम",
+                      "meaning":  "As is the price, so is the work: you get what you pay for.",
+                      "lang":  "hi",
+                      "roman":  "jaisa daam vaisa kaam",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%9C%E0%A5%88%E0%A4%B8%E0%A4%BE_%E0%A4%A6%E0%A4%BE%E0%A4%AE_%E0%A4%B5%E0%A5%88%E0%A4%B8%E0%A4%BE_%E0%A4%95%E0%A4%BE%E0%A4%AE"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "जैसा देस वैसा भेस",
+                      "meaning":  "When in a country, wear the local dress.",
+                      "lang":  "hi",
+                      "roman":  "jaisa des vaisa bhes",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%9C%E0%A5%88%E0%A4%B8%E0%A4%BE_%E0%A4%A6%E0%A5%87%E0%A4%B8_%E0%A4%B5%E0%A5%88%E0%A4%B8%E0%A4%BE_%E0%A4%AD%E0%A5%87%E0%A4%B8"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "जैसी करनी वैसी भरनी",
+                      "meaning":  "As you sow, so shall you reap.",
+                      "lang":  "hi",
+                      "roman":  "jaisi karni vaisi bharni",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%9C%E0%A5%88%E0%A4%B8%E0%A5%80_%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%80_%E0%A4%B5%E0%A5%88%E0%A4%B8%E0%A5%80_%E0%A4%AD%E0%A4%B0%E0%A4%A8%E0%A5%80"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "जो गरजते हैं वो बरसते नहीं",
+                      "meaning":  "Those who thunder do not rain: barking dogs seldom bite.",
+                      "lang":  "hi",
+                      "roman":  "jo garajte hain vo baraste nahin",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%9C%E0%A5%8B_%E0%A4%97%E0%A4%B0%E0%A4%9C%E0%A4%A4%E0%A5%87_%E0%A4%B9%E0%A5%88%E0%A4%82_%E0%A4%B5%E0%A5%8B_%E0%A4%AC%E0%A4%B0%E0%A4%B8%E0%A4%A4%E0%A5%87_%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "जो बचाया सो कमाया",
+                      "meaning":  "What is saved is earned.",
+                      "lang":  "hi",
+                      "roman":  "jo bachaaya so kamaaya",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%9C%E0%A5%8B_%E0%A4%AC%E0%A4%9A%E0%A4%BE%E0%A4%AF%E0%A4%BE_%E0%A4%B8%E0%A5%8B_%E0%A4%95%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A4%BE"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "डूबते को तिनके का सहारा",
+                      "meaning":  "To a drowning person even a straw is support: the smallest help matters in a crisis.",
+                      "lang":  "hi",
+                      "roman":  "doobte ko tinke ka sahaara",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%A1%E0%A5%82%E0%A4%AC%E0%A4%A4%E0%A5%87_%E0%A4%95%E0%A5%8B_%E0%A4%A4%E0%A4%BF%E0%A4%A8%E0%A4%95%E0%A5%87_%E0%A4%95%E0%A4%BE_%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%BE"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "थाली का बैगन होना",
+                      "meaning":  "To be an eggplant on a plate: to keep switching sides.",
+                      "lang":  "hi",
+                      "roman":  "thaali ka baigan hona",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%A5%E0%A4%BE%E0%A4%B2%E0%A5%80_%E0%A4%95%E0%A4%BE_%E0%A4%AC%E0%A5%88%E0%A4%97%E0%A4%A8_%E0%A4%B9%E0%A5%8B%E0%A4%A8%E0%A4%BE"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "दाल में कुछ काला होना",
+                      "meaning":  "Something black in the lentils: something fishy is going on.",
+                      "lang":  "hi",
+                      "roman":  "daal mein kuchh kaala hona",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%A6%E0%A4%BE%E0%A4%B2_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%95%E0%A5%81%E0%A4%9B_%E0%A4%95%E0%A4%BE%E0%A4%B2%E0%A4%BE_%E0%A4%B9%E0%A5%8B%E0%A4%A8%E0%A4%BE"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "दिल्ली अभी दूर है",
+                      "meaning":  "Delhi is still far away: there is still much work to be done.",
+                      "lang":  "hi",
+                      "roman":  "Dilli abhi door hai",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%A6%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80_%E0%A4%85%E0%A4%AD%E0%A5%80_%E0%A4%A6%E0%A5%82%E0%A4%B0_%E0%A4%B9%E0%A5%88"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "दूध का जला छाछ भी फूँक फूँक कर पीता है",
+                      "meaning":  "Someone burnt by milk blows even on buttermilk: once bitten, twice shy.",
+                      "lang":  "hi",
+                      "roman":  "doodh ka jala chhaachh bhi phoonk phoonk kar peeta hai",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%A6%E0%A5%82%E0%A4%A7_%E0%A4%95%E0%A4%BE_%E0%A4%9C%E0%A4%B2%E0%A4%BE_%E0%A4%9B%E0%A4%BE%E0%A4%9B_%E0%A4%AD%E0%A5%80_%E0%A4%AB%E0%A5%82%E0%A4%81%E0%A4%95_%E0%A4%AB%E0%A5%82%E0%A4%81%E0%A4%95_%E0%A4%95%E0%A4%B0_%E0%A4%AA%E0%A5%80%E0%A4%A4%E0%A4%BE_%E0%A4%B9%E0%A5%88"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "देर आए दुरुस्त आए",
+                      "meaning":  "Come late, come safe: better late than never.",
+                      "lang":  "hi",
+                      "roman":  "der aaye durust aaye",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%A6%E0%A5%87%E0%A4%B0_%E0%A4%86%E0%A4%8F_%E0%A4%A6%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%A4_%E0%A4%86%E0%A4%8F"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "दो नावों की सवारी",
+                      "meaning":  "Riding two boats: pursuing two conflicting paths at once.",
+                      "lang":  "hi",
+                      "roman":  "do naavon ki savaari",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%A6%E0%A5%8B_%E0%A4%A8%E0%A4%BE%E0%A4%B5%E0%A5%8B%E0%A4%82_%E0%A4%95%E0%A5%80_%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%80"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "न नौ मन तेल होगा न राधा नाचेगी",
+                      "meaning":  "There won't be nine maunds of oil, and Radha won't dance: said of an impossible condition used as an excuse.",
+                      "lang":  "hi",
+                      "roman":  "na nau man tel hoga na Radha naachegi",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%A8_%E0%A4%A8%E0%A5%8C_%E0%A4%AE%E0%A4%A8_%E0%A4%A4%E0%A5%87%E0%A4%B2_%E0%A4%B9%E0%A5%8B%E0%A4%97%E0%A4%BE_%E0%A4%A8_%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BE_%E0%A4%A8%E0%A4%BE%E0%A4%9A%E0%A5%87%E0%A4%97%E0%A5%80"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "न रहेगा बाँस न बजेगी बाँसुरी",
+                      "meaning":  "No bamboo, no flute playing: remove the source and the problem goes.",
+                      "lang":  "hi",
+                      "roman":  "na rahega baans na bajegi baansuri",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%A8_%E0%A4%B0%E0%A4%B9%E0%A5%87%E0%A4%97%E0%A4%BE_%E0%A4%AC%E0%A4%BE%E0%A4%81%E0%A4%B8_%E0%A4%A8_%E0%A4%AC%E0%A4%9C%E0%A5%87%E0%A4%97%E0%A5%80_%E0%A4%AC%E0%A4%BE%E0%A4%81%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A5%80"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "नया नौ दिन पुराना सौ दिन",
+                      "meaning":  "The new lasts nine days, the old a hundred.",
+                      "lang":  "hi",
+                      "roman":  "naya nau din puraana sau din",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%A8%E0%A4%AF%E0%A4%BE_%E0%A4%A8%E0%A5%8C_%E0%A4%A6%E0%A4%BF%E0%A4%A8_%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%BE_%E0%A4%B8%E0%A5%8C_%E0%A4%A6%E0%A4%BF%E0%A4%A8"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "नाम बड़े और दर्शन छोटे",
+                      "meaning":  "The name is grand but the appearance is small: all hype and no substance.",
+                      "lang":  "hi",
+                      "roman":  "naam bade aur darshan chhote",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%AE_%E0%A4%AC%E0%A4%A1%E0%A4%BC%E0%A5%87_%E0%A4%94%E0%A4%B0_%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8_%E0%A4%9B%E0%A5%8B%E0%A4%9F%E0%A5%87"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "नेकी और पूछ पूछ",
+                      "meaning":  "A kindness, and you ask permission? No need to hesitate over a good deed.",
+                      "lang":  "hi",
+                      "roman":  "neki aur poochh poochh",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%A8%E0%A5%87%E0%A4%95%E0%A5%80_%E0%A4%94%E0%A4%B0_%E0%A4%AA%E0%A5%82%E0%A4%9B_%E0%A4%AA%E0%A5%82%E0%A4%9B"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "नौ दो ग्यारह होना",
+                      "meaning":  "Nine and two make eleven: to slip away or suddenly take to your heels.",
+                      "lang":  "hi",
+                      "roman":  "nau do gyaarah hona",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%A8%E0%A5%8C_%E0%A4%A6%E0%A5%8B_%E0%A4%97%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B0%E0%A4%B9_%E0%A4%B9%E0%A5%8B%E0%A4%A8%E0%A4%BE"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "पाँचों उंगलियाँ बराबर नहीं होती",
+                      "meaning":  "All five fingers are not equal: people are naturally different.",
+                      "lang":  "hi",
+                      "roman":  "paanchon ungliyaan baraabar nahin hoti",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8B%E0%A4%82_%E0%A4%89%E0%A4%82%E0%A4%97%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81_%E0%A4%AC%E0%A4%B0%E0%A4%BE%E0%A4%AC%E0%A4%B0_%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82_%E0%A4%B9%E0%A5%8B%E0%A4%A4%E0%A5%80"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "पाँचों उँगलियाँ घी में होना",
+                      "meaning":  "To have all five fingers in ghee: to have your bread buttered on both sides.",
+                      "lang":  "hi",
+                      "roman":  "paanchon ungliyaan ghee mein hona",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A5%8B%E0%A4%82_%E0%A4%89%E0%A4%81%E0%A4%97%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81_%E0%A4%98%E0%A5%80_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%B9%E0%A5%8B%E0%A4%A8%E0%A4%BE"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "पेट में चूहे कूदना",
+                      "meaning":  "Mice jumping in the stomach: to be starving.",
+                      "lang":  "hi",
+                      "roman":  "pet mein choohe koodna",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%AA%E0%A5%87%E0%A4%9F_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%9A%E0%A5%82%E0%A4%B9%E0%A5%87_%E0%A4%95%E0%A5%82%E0%A4%A6%E0%A4%A8%E0%A4%BE"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "बोया पेड़ बबूल का तो आम कहाँ से होए",
+                      "meaning":  "If you plant an acacia, how can you expect mangoes?",
+                      "lang":  "hi",
+                      "roman":  "boya ped babool ka to aam kahaan se hoye",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%AC%E0%A5%8B%E0%A4%AF%E0%A4%BE_%E0%A4%AA%E0%A5%87%E0%A4%A1%E0%A4%BC_%E0%A4%AC%E0%A4%AC%E0%A5%82%E0%A4%B2_%E0%A4%95%E0%A4%BE_%E0%A4%A4%E0%A5%8B_%E0%A4%86%E0%A4%AE_%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%81_%E0%A4%B8%E0%A5%87_%E0%A4%B9%E0%A5%8B%E0%A4%8F"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "भैंस के आगे बीन बजाना",
+                      "meaning":  "To play the snake charmer's flute to a buffalo: to waste your breath on someone.",
+                      "lang":  "hi",
+                      "roman":  "bhains ke aage been bajaana",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%AD%E0%A5%88%E0%A4%82%E0%A4%B8_%E0%A4%95%E0%A5%87_%E0%A4%86%E0%A4%97%E0%A5%87_%E0%A4%AC%E0%A5%80%E0%A4%A8_%E0%A4%AC%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%BE"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "मन चंगा तो कठौती में गंगा",
+                      "meaning":  "If the mind is pure, the Ganges is right there in your water pot.",
+                      "lang":  "hi",
+                      "roman":  "man changa to kathauti mein Ganga",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%AE%E0%A4%A8_%E0%A4%9A%E0%A4%82%E0%A4%97%E0%A4%BE_%E0%A4%A4%E0%A5%8B_%E0%A4%95%E0%A4%A0%E0%A5%8C%E0%A4%A4%E0%A5%80_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%97%E0%A4%82%E0%A4%97%E0%A4%BE"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "सब्र का फल मीठा होता है",
+                      "meaning":  "The fruit of patience is sweet.",
+                      "lang":  "hi",
+                      "roman":  "sabr ka phal meetha hota hai",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%B8%E0%A4%AC%E0%A5%8D%E0%A4%B0_%E0%A4%95%E0%A4%BE_%E0%A4%AB%E0%A4%B2_%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A4%BE_%E0%A4%B9%E0%A5%8B%E0%A4%A4%E0%A4%BE_%E0%A4%B9%E0%A5%88"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "सस्ता रोए बार-बार महँगा रोए एक बार",
+                      "meaning":  "Buy cheap and cry again and again, buy dear and cry once.",
+                      "lang":  "hi",
+                      "roman":  "sasta roye baar-baar mahanga roye ek baar",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%B8%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE_%E0%A4%B0%E0%A5%8B%E0%A4%8F_%E0%A4%AC%E0%A4%BE%E0%A4%B0-%E0%A4%AC%E0%A4%BE%E0%A4%B0_%E0%A4%AE%E0%A4%B9%E0%A4%81%E0%A4%97%E0%A4%BE_%E0%A4%B0%E0%A5%8B%E0%A4%8F_%E0%A4%8F%E0%A4%95_%E0%A4%AC%E0%A4%BE%E0%A4%B0"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "साँच को आँच नहीं",
+                      "meaning":  "Truth does not get scorched: it fears no trial.",
+                      "lang":  "hi",
+                      "roman":  "saanch ko aanch nahin",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%81%E0%A4%9A_%E0%A4%95%E0%A5%8B_%E0%A4%86%E0%A4%81%E0%A4%9A_%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "सौ सुनार की, एक लोहार की",
+                      "meaning":  "A hundred blows from a goldsmith are worth one from a blacksmith.",
+                      "lang":  "hi",
+                      "roman":  "sau sunaar ki, ek lohaar ki",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%B8%E0%A5%8C_%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A4%BE%E0%A4%B0_%E0%A4%95%E0%A5%80,_%E0%A4%8F%E0%A4%95_%E0%A4%B2%E0%A5%8B%E0%A4%B9%E0%A4%BE%E0%A4%B0_%E0%A4%95%E0%A5%80"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "हाथी के दांत खाने के और दिखाने के और",
+                      "meaning":  "An elephant has one set of teeth for eating and another for show: looks can deceive.",
+                      "lang":  "hi",
+                      "roman":  "haathi ke daant khaane ke aur dikhaane ke aur",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%B9%E0%A4%BE%E0%A4%A5%E0%A5%80_%E0%A4%95%E0%A5%87_%E0%A4%A6%E0%A4%BE%E0%A4%82%E0%A4%A4_%E0%A4%96%E0%A4%BE%E0%A4%A8%E0%A5%87_%E0%A4%95%E0%A5%87_%E0%A4%94%E0%A4%B0_%E0%A4%A6%E0%A4%BF%E0%A4%96%E0%A4%BE%E0%A4%A8%E0%A5%87_%E0%A4%95%E0%A5%87_%E0%A4%94%E0%A4%B0"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "घर का जोगी जोगड़ा, आन गाँव का सिद्ध",
+                      "meaning":  "The holy man from home seems ordinary, the one from another village a saint.",
+                      "lang":  "hi",
+                      "roman":  "ghar ka jogi jogda, aan gaanv ka siddh",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%98%E0%A4%B0_%E0%A4%95%E0%A4%BE_%E0%A4%9C%E0%A5%8B%E0%A4%97%E0%A5%80_%E0%A4%9C%E0%A5%8B%E0%A4%97%E0%A4%A1%E0%A4%BC%E0%A4%BE,_%E0%A4%86%E0%A4%A8_%E0%A4%97%E0%A4%BE%E0%A4%81%E0%A4%B5_%E0%A4%95%E0%A4%BE_%E0%A4%B8%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%A7"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "जंगल में मोर नाचा किस ने देखा?",
+                      "meaning":  "Who saw the peacock dance in the forest?",
+                      "lang":  "hi",
+                      "roman":  "jangal mein mor naacha kis ne dekha?",
+                      "source":  "https://en.wikiquote.org/wiki/Hindi_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "आसमान से गिरे खजूर में अटके",
+                      "meaning":  "Fell from the sky, got stuck in a date palm: out of the frying pan, into the fire.",
+                      "lang":  "hi",
+                      "roman":  "aasmaan se gire khajoor mein atke",
+                      "source":  "https://en.wikiquote.org/wiki/Indian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "बूँद-बूँद से घड़ा भरता है",
+                      "meaning":  "Drop by drop, the pitcher fills.",
+                      "lang":  "hi",
+                      "roman":  "boond-boond se ghada bharta hai",
+                      "source":  "https://en.wikiquote.org/wiki/Indian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "जल में रहकर मगर से बैर ठीक नहीं",
+                      "meaning":  "If you live in the water, don't make an enemy of the crocodile.",
+                      "lang":  "hi",
+                      "roman":  "jal mein rahkar magar se bair theek nahin",
+                      "source":  "https://en.wikiquote.org/wiki/Hindi_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "अक़्ल बड़ी या भैंस",
+                      "meaning":  "Which is greater, intelligence or the buffalo? (to tease someone who prefers force over brains)",
+                      "lang":  "hi",
+                      "roman":  "aql badi ya bhains",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%85%E0%A4%95%E0%A4%BC%E0%A5%8D%E0%A4%B2_%E0%A4%AC%E0%A4%A1%E0%A4%BC%E0%A5%80_%E0%A4%AF%E0%A4%BE_%E0%A4%AD%E0%A5%88%E0%A4%82%E0%A4%B8"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "चलती गाड़ी में रोड़ा नहीं अटकाते",
+                      "meaning":  "Don't wedge a stone under the wheel of a moving cart: if it works, leave it alone.",
+                      "lang":  "hi",
+                      "roman":  "chalti gaadi mein roda nahin atkaate",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%9A%E0%A4%B2%E0%A4%A4%E0%A5%80_%E0%A4%97%E0%A4%BE%E0%A4%A1%E0%A4%BC%E0%A5%80_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%B0%E0%A5%8B%E0%A4%A1%E0%A4%BC%E0%A4%BE_%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82_%E0%A4%85%E0%A4%9F%E0%A4%95%E0%A4%BE%E0%A4%A4%E0%A5%87"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "आटे दाल का भाव मालूम होना",
+                      "meaning":  "To learn the price of flour and lentils: to face the hard realities of life.",
+                      "lang":  "hi",
+                      "roman":  "aate daal ka bhaav maaloom hona",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%86%E0%A4%9F%E0%A5%87_%E0%A4%A6%E0%A4%BE%E0%A4%B2_%E0%A4%95%E0%A4%BE_%E0%A4%AD%E0%A4%BE%E0%A4%B5_%E0%A4%AE%E0%A4%BE%E0%A4%B2%E0%A5%82%E0%A4%AE_%E0%A4%B9%E0%A5%8B%E0%A4%A8%E0%A4%BE"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "क्या बात है!",
+                      "meaning":  "How wonderful! Bravo!",
+                      "lang":  "hi",
+                      "roman":  "kya baat hai!",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A4%BE_%E0%A4%AC%E0%A4%BE%E0%A4%A4_%E0%A4%B9%E0%A5%88"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "मुँह मीठा करना",
+                      "meaning":  "To sweeten one's mouth: to celebrate by sharing sweets.",
+                      "lang":  "hi",
+                      "roman":  "munh meetha karna",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%AE%E0%A5%81%E0%A4%81%E0%A4%B9_%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A4%BE_%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A4%BE"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "आँखों का तारा होना",
+                      "meaning":  "To be the star of someone's eyes: to be dearly loved.",
+                      "lang":  "hi",
+                      "roman":  "aankhon ka taara hona",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%86%E0%A4%81%E0%A4%96%E0%A5%8B%E0%A4%82_%E0%A4%95%E0%A4%BE_%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A4%BE_%E0%A4%B9%E0%A5%8B%E0%A4%A8%E0%A4%BE"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "घोड़े बेचकर सोना",
+                      "meaning":  "To sleep as if you had sold your horses: to sleep deeply and peacefully.",
+                      "lang":  "hi",
+                      "roman":  "ghode bechkar sona",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%98%E0%A5%8B%E0%A4%A1%E0%A4%BC%E0%A5%87_%E0%A4%AC%E0%A5%87%E0%A4%9A%E0%A4%95%E0%A4%B0_%E0%A4%B8%E0%A5%8B%E0%A4%A8%E0%A4%BE"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "दिमाग़ का दही",
+                      "meaning":  "Yogurt of the brain: when your brain feels fried or scrambled.",
+                      "lang":  "hi",
+                      "roman":  "dimaag ka dahi",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%A6%E0%A4%BF%E0%A4%AE%E0%A4%BE%E0%A4%97%E0%A4%BC_%E0%A4%95%E0%A4%BE_%E0%A4%A6%E0%A4%B9%E0%A5%80"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "पैसा वसूल",
+                      "meaning":  "Full value for money.",
+                      "lang":  "hi",
+                      "roman":  "paisa vasool",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%AA%E0%A5%88%E0%A4%B8%E0%A4%BE_%E0%A4%B5%E0%A4%B8%E0%A5%82%E0%A4%B2"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "ख़याली पुलाव",
+                      "meaning":  "Imaginary pilaf: a castle in the air, a daydream.",
+                      "lang":  "hi",
+                      "roman":  "khayaali pulaav",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%96%E0%A4%BC%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A5%80_%E0%A4%AA%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%B5"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "बुढ़िया के बाल",
+                      "meaning":  "Old woman's hair: what cotton candy is called.",
+                      "lang":  "hi",
+                      "roman":  "budhiya ke baal",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%AC%E0%A5%81%E0%A4%A2%E0%A4%BC%E0%A4%BF%E0%A4%AF%E0%A4%BE_%E0%A4%95%E0%A5%87_%E0%A4%AC%E0%A4%BE%E0%A4%B2"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "रायता फैलाना",
+                      "meaning":  "To spill the raita: to make a mess of things.",
+                      "lang":  "hi",
+                      "roman":  "raayta phailaana",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%B0%E0%A4%BE%E0%A4%AF%E0%A4%A4%E0%A4%BE_%E0%A4%AB%E0%A5%88%E0%A4%B2%E0%A4%BE%E0%A4%A8%E0%A4%BE"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "सोलह आने सच",
+                      "meaning":  "All sixteen annas true: absolutely right. (sixteen annas made a rupee)",
+                      "lang":  "hi",
+                      "roman":  "solah aane sach",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%B8%E0%A5%8B%E0%A4%B2%E0%A4%B9_%E0%A4%86%E0%A4%A8%E0%A5%87_%E0%A4%B8%E0%A4%9A"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "सूरज पश्चिम से उगेगा",
+                      "meaning":  "The sun will rise from the west: said when something is most unlikely.",
+                      "lang":  "hi",
+                      "roman":  "sooraj pashchim se ugega",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%B8%E0%A5%82%E0%A4%B0%E0%A4%9C_%E0%A4%AA%E0%A4%B6%E0%A5%8D%E0%A4%9A%E0%A4%BF%E0%A4%AE_%E0%A4%B8%E0%A5%87_%E0%A4%89%E0%A4%97%E0%A5%87%E0%A4%97%E0%A4%BE"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "मक्खन लगाना",
+                      "meaning":  "To apply butter: to butter someone up.",
+                      "lang":  "hi",
+                      "roman":  "makkhan lagaana",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%AE%E0%A4%95%E0%A5%8D%E0%A4%96%E0%A4%A8_%E0%A4%B2%E0%A4%97%E0%A4%BE%E0%A4%A8%E0%A4%BE"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "कोई बात नहीं",
+                      "meaning":  "No problem, it's no big deal.",
+                      "lang":  "hi",
+                      "roman":  "koi baat nahin",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%95%E0%A5%8B%E0%A4%88_%E0%A4%AC%E0%A4%BE%E0%A4%A4_%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "ठीक है",
+                      "meaning":  "OK, all right.",
+                      "lang":  "hi",
+                      "roman":  "theek hai",
+                      "source":  "https://en.wikivoyage.org/wiki/Hindi_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "धीरे धीरे बोलिये",
+                      "meaning":  "Please speak more slowly.",
+                      "lang":  "hi",
+                      "roman":  "dheere dheere boliye",
+                      "source":  "https://en.wikivoyage.org/wiki/Hindi_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "एक मिनट",
+                      "meaning":  "Just one minute.",
+                      "lang":  "hi",
+                      "roman":  "ek minat",
+                      "source":  "https://en.wikivoyage.org/wiki/Hindi_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "शाबाश!",
+                      "meaning":  "Good job!",
+                      "lang":  "hi",
+                      "roman":  "shaabaash!",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%B6%E0%A4%BE%E0%A4%AC%E0%A4%BE%E0%A4%B6"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "मुझे भूख लगी है",
+                      "meaning":  "I'm hungry.",
+                      "lang":  "hi",
+                      "roman":  "mujhe bhookh lagi hai",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87_%E0%A4%AD%E0%A5%82%E0%A4%96_%E0%A4%B2%E0%A4%97%E0%A5%80_%E0%A4%B9%E0%A5%88"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "तो क्या हुआ?",
+                      "meaning":  "So what? What does it matter?",
+                      "lang":  "hi",
+                      "roman":  "to kya hua?",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%A4%E0%A5%8B_%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A4%BE_%E0%A4%B9%E0%A5%81%E0%A4%86"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "क्या आप मेरी मदद कर सकते हैं?",
+                      "meaning":  "Can you help me?",
+                      "lang":  "hi",
+                      "roman":  "kya aap meri madad kar sakte hain?",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A4%BE_%E0%A4%86%E0%A4%AA_%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A5%80_%E0%A4%AE%E0%A4%A6%E0%A4%A6_%E0%A4%95%E0%A4%B0_%E0%A4%B8%E0%A4%95%E0%A4%A4%E0%A5%87_%E0%A4%B9%E0%A5%88%E0%A4%82"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "राम राम",
+                      "meaning":  "Hello or goodbye. (colloquial, among Hindus)",
+                      "lang":  "hi",
+                      "roman":  "raam raam",
+                      "source":  "https://en.wikivoyage.org/wiki/Hindi_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "आप कैसे हैं?",
+                      "meaning":  "How are you? (formal)",
+                      "lang":  "hi",
+                      "roman":  "aap kaise hain?",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%86%E0%A4%AA_%E0%A4%95%E0%A5%88%E0%A4%B8%E0%A5%87_%E0%A4%B9%E0%A5%88%E0%A4%82"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "क्या हाल है?",
+                      "meaning":  "How's it going?",
+                      "lang":  "hi",
+                      "roman":  "kya haal hai?",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A4%BE_%E0%A4%B9%E0%A4%BE%E0%A4%B2_%E0%A4%B9%E0%A5%88"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "क्या चल रहा है?",
+                      "meaning":  "What's up? (informal)",
+                      "lang":  "hi",
+                      "roman":  "kya chal raha hai?",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A4%BE_%E0%A4%9A%E0%A4%B2_%E0%A4%B0%E0%A4%B9%E0%A4%BE_%E0%A4%B9%E0%A5%88"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "सुप्रभात",
+                      "meaning":  "Good morning.",
+                      "lang":  "hi",
+                      "roman":  "suprabhaat",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%B8%E0%A5%81%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AD%E0%A4%BE%E0%A4%A4"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "शुभ रात्रि",
+                      "meaning":  "Good night.",
+                      "lang":  "hi",
+                      "roman":  "shubh raatri",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%B6%E0%A5%81%E0%A4%AD_%E0%A4%B0%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "जन्मदिन मुबारक हो!",
+                      "meaning":  "Happy birthday!",
+                      "lang":  "hi",
+                      "roman":  "janmadin mubaarak ho!",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%9C%E0%A4%A8%E0%A5%8D%E0%A4%AE%E0%A4%A6%E0%A4%BF%E0%A4%A8_%E0%A4%AE%E0%A5%81%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A4%95_%E0%A4%B9%E0%A5%8B"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "नया साल मुबारक!",
+                      "meaning":  "Happy New Year!",
+                      "lang":  "hi",
+                      "roman":  "naya saal mubaarak!",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%A8%E0%A4%AF%E0%A4%BE_%E0%A4%B8%E0%A4%BE%E0%A4%B2_%E0%A4%AE%E0%A5%81%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A4%95"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "सालगिरह मुबारक!",
+                      "meaning":  "Happy anniversary! (also used for birthdays)",
+                      "lang":  "hi",
+                      "roman":  "saalgirah mubaarak!",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B2%E0%A4%97%E0%A4%BF%E0%A4%B0%E0%A4%B9_%E0%A4%AE%E0%A5%81%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A4%95"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "बधाई हो!",
+                      "meaning":  "Congratulations!",
+                      "lang":  "hi",
+                      "roman":  "badhaai ho!",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%AC%E0%A4%A7%E0%A4%BE%E0%A4%88_%E0%A4%B9%E0%A5%8B"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "बुरा न मानो होली है!",
+                      "meaning":  "Don't mind, it's Holi! (said after a playful splash of colour)",
+                      "lang":  "hi",
+                      "roman":  "bura na maano Holi hai!",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%AC%E0%A5%81%E0%A4%B0%E0%A4%BE_%E0%A4%A8_%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%8B_%E0%A4%B9%E0%A5%8B%E0%A4%B2%E0%A5%80_%E0%A4%B9%E0%A5%88"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "ईद मुबारक",
+                      "meaning":  "Blessed Eid. (Muslim greeting at Eid)",
+                      "lang":  "hi",
+                      "roman":  "Eed mubaarak",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%88%E0%A4%A6_%E0%A4%AE%E0%A5%81%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A4%95"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "जुग जुग जियो",
+                      "meaning":  "May you live long!",
+                      "lang":  "hi",
+                      "roman":  "jug jug jiyo",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%9C%E0%A5%81%E0%A4%97_%E0%A4%9C%E0%A5%81%E0%A4%97_%E0%A4%9C%E0%A4%BF%E0%A4%AF%E0%A5%8B"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "வணக்கம்",
+                      "meaning":  "Hello. (Tamil)",
+                      "lang":  "ta",
+                      "roman":  "vanakkam",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%AE%B5%E0%AE%A3%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "போய் வருகிறேன்",
+                      "meaning":  "Goodbye. (Tamil)",
+                      "lang":  "ta",
+                      "roman":  "poy varugiren",
+                      "source":  "https://en.wikivoyage.org/wiki/Tamil_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "எப்படி இருக்கீங்க?",
+                      "meaning":  "How are you? (Tamil)",
+                      "lang":  "ta",
+                      "roman":  "eppadi irukkeenga?",
+                      "source":  "https://en.wikivoyage.org/wiki/Tamil_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "நன்றி",
+                      "meaning":  "Thank you. (Tamil)",
+                      "lang":  "ta",
+                      "roman":  "nandri",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%AE%A8%E0%AE%A9%E0%AF%8D%E0%AE%B1%E0%AE%BF"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "இக்கரைக்கு அக்கரை பச்சை",
+                      "meaning":  "From this bank, the far bank looks green: the grass is greener on the other side. (Tamil)",
+                      "lang":  "ta",
+                      "roman":  "ikkaraikku akkarai pachchai",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%AE%87%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%B0%E0%AF%88%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81_%E0%AE%85%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%B0%E0%AF%88_%E0%AE%AA%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AF%88"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "அளவுக்கு மிஞ்சினால் அமிர்தமும் நஞ்சு",
+                      "meaning":  "In excess, even nectar is poison. (Tamil)",
+                      "lang":  "ta",
+                      "roman":  "alavukku minjinaal amirdhamum nanju",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%AE%85%E0%AE%B3%E0%AE%B5%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81_%E0%AE%AE%E0%AE%BF%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%A9%E0%AE%BE%E0%AE%B2%E0%AF%8D_%E0%AE%85%E0%AE%AE%E0%AE%BF%E0%AE%B0%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AF%81%E0%AE%AE%E0%AF%8D_%E0%AE%A8%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AF%81"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "கற்றது கைம்மண்ணளவு கல்லாதது உலகளவு",
+                      "meaning":  "What you have learnt is a handful, what you have not is as wide as the world. (Tamil)",
+                      "lang":  "ta",
+                      "roman":  "katradhu kaimmannalavu kallaadhadhu ulagalavu",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%AE%95%E0%AE%B1%E0%AF%8D%E0%AE%B1%E0%AE%A4%E0%AF%81_%E0%AE%95%E0%AF%88%E0%AE%AE%E0%AF%8D%E0%AE%AE%E0%AE%A3%E0%AF%8D%E0%AE%A3%E0%AE%B3%E0%AE%B5%E0%AF%81_%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%BE%E0%AE%A4%E0%AE%A4%E0%AF%81_%E0%AE%89%E0%AE%B2%E0%AE%95%E0%AE%B3%E0%AE%B5%E0%AF%81"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "காக்கைக்கு தன் குஞ்சு பொன் குஞ்சு",
+                      "meaning":  "Even to a crow, her own chick is golden. (Tamil)",
+                      "lang":  "ta",
+                      "roman":  "kaakkaikku than kunju pon kunju",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%AE%95%E0%AE%BE%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%88%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81_%E0%AE%A4%E0%AE%A9%E0%AF%8D_%E0%AE%95%E0%AF%81%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AF%81_%E0%AE%AA%E0%AF%8A%E0%AE%A9%E0%AF%8D_%E0%AE%95%E0%AF%81%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AF%81"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "கடுகு சிறுத்தாலும் காரம் போகாது",
+                      "meaning":  "Though small, the mustard seed keeps its bite. (Tamil)",
+                      "lang":  "ta",
+                      "roman":  "kadugu siruththaalum kaaram pogaadhu",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%AE%95%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AF%81_%E0%AE%9A%E0%AE%BF%E0%AE%B1%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BE%E0%AE%B2%E0%AF%81%E0%AE%AE%E0%AF%8D_%E0%AE%95%E0%AE%BE%E0%AE%B0%E0%AE%AE%E0%AF%8D_%E0%AE%AA%E0%AF%8B%E0%AE%95%E0%AE%BE%E0%AE%A4%E0%AF%81"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "அகத்தின் அழகு முகத்தில் தெரியும்",
+                      "meaning":  "Inner beauty shows in the face. (Tamil)",
+                      "lang":  "ta",
+                      "roman":  "agaththin azhagu mugaththil theriyum",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%AE%85%E0%AE%95%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%85%E0%AE%B4%E0%AE%95%E0%AF%81_%E0%AE%AE%E0%AF%81%E0%AE%95%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B2%E0%AF%8D_%E0%AE%A4%E0%AF%86%E0%AE%B0%E0%AE%BF%E0%AE%AF%E0%AF%81%E0%AE%AE%E0%AF%8D"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "নমস্কার",
+                      "meaning":  "Hello or goodbye. (Bengali, chiefly among Hindus)",
+                      "lang":  "bn",
+                      "roman":  "nomoshkar",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A6%A8%E0%A6%AE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "কেমন আছেন?",
+                      "meaning":  "How are you? (Bengali)",
+                      "lang":  "bn",
+                      "roman":  "kemon achhen?",
+                      "source":  "https://en.wikivoyage.org/wiki/Bengali_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "শুভ নববর্ষ!",
+                      "meaning":  "Happy New Year! (Bengali)",
+                      "lang":  "bn",
+                      "roman":  "shubho noboborsho!",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A6%B6%E0%A7%81%E0%A6%AD_%E0%A6%A8%E0%A6%AC%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "ধন্যবাদ",
+                      "meaning":  "Thank you. (Bengali)",
+                      "lang":  "bn",
+                      "roman":  "dhonnobad",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A6%A7%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%BE%E0%A6%A6"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "ঘর পোড়া গরু সিঁদুরে মেঘ দেখে ডরায়",
+                      "meaning":  "A cow whose home once burnt fears even a red cloud: once bitten, twice shy. (Bengali)",
+                      "lang":  "bn",
+                      "roman":  "ghor pora goru shindure megh dekhe doray",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A6%98%E0%A6%B0_%E0%A6%AA%E0%A7%8B%E0%A6%A1%E0%A6%BC%E0%A6%BE_%E0%A6%97%E0%A6%B0%E0%A7%81_%E0%A6%B8%E0%A6%BF%E0%A6%81%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%87_%E0%A6%AE%E0%A7%87%E0%A6%98_%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A7%87_%E0%A6%A1%E0%A6%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "নিজের চরকায় তেল দাও",
+                      "meaning":  "Oil your own spinning wheel: mind your own business. (Bengali)",
+                      "lang":  "bn",
+                      "roman":  "nijer chorkay tel dao",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A6%A8%E0%A6%BF%E0%A6%9C%E0%A7%87%E0%A6%B0_%E0%A6%9A%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%AF%E0%A6%BC_%E0%A6%A4%E0%A7%87%E0%A6%B2_%E0%A6%A6%E0%A6%BE%E0%A6%93"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "पुन्हा भेटू",
+                      "meaning":  "We'll meet again. (Marathi, said at parting)",
+                      "lang":  "mr",
+                      "roman":  "punha bhetu",
+                      "source":  "https://en.wikivoyage.org/wiki/Marathi_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "घरोघरी मातीच्या चुली",
+                      "meaning":  "Every household has an earthen stove: homes are much the same everywhere. (Marathi)",
+                      "lang":  "mr",
+                      "roman":  "gharoghari maatichya chuli",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%A4%98%E0%A4%B0%E0%A5%8B%E0%A4%98%E0%A4%B0%E0%A5%80_%E0%A4%AE%E0%A4%BE%E0%A4%A4%E0%A5%80%E0%A4%9A%E0%A5%8D%E0%A4%AF%E0%A4%BE_%E0%A4%9A%E0%A5%81%E0%A4%B2%E0%A5%80"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "આવજો",
+                      "meaning":  "Goodbye, see you later. (Gujarati)",
+                      "lang":  "gu",
+                      "roman":  "aavjo",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%AA%86%E0%AA%B5%E0%AA%9C%E0%AB%8B"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "રાત ગઈ વાત ગઈ",
+                      "meaning":  "The night is gone, and so is the matter: let bygones be bygones. (Gujarati)",
+                      "lang":  "gu",
+                      "roman":  "raat gai vaat gai",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%AA%B0%E0%AA%BE%E0%AA%A4_%E0%AA%97%E0%AA%88_%E0%AA%B5%E0%AA%BE%E0%AA%A4_%E0%AA%97%E0%AA%88"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "സാരമില്ല",
+                      "meaning":  "It's OK, don't mind. (Malayalam, to comfort someone)",
+                      "lang":  "ml",
+                      "roman":  "saaramilla",
+                      "source":  "https://en.wikivoyage.org/wiki/Malayalam_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "സുഖമാണോ?",
+                      "meaning":  "How are you? (Malayalam, literally \"are you comfortable?\")",
+                      "lang":  "ml",
+                      "roman":  "sukhamaano?",
+                      "source":  "https://en.wikivoyage.org/wiki/Malayalam_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "പയ്യെത്തിന്നാൽ പനയും തിന്നാം",
+                      "meaning":  "If you eat slowly, you can even eat a palm tree: patience conquers anything. (Malayalam)",
+                      "lang":  "ml",
+                      "roman":  "payye thinnaal panayum thinnaam",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%B4%AA%E0%B4%AF%E0%B5%8D%E0%B4%AF%E0%B5%86%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B4%BF%E0%B4%A8%E0%B5%8D%E0%B4%A8%E0%B4%BE%E0%B5%BD_%E0%B4%AA%E0%B4%A8%E0%B4%AF%E0%B5%81%E0%B4%82_%E0%B4%A4%E0%B4%BF%E0%B4%A8%E0%B5%8D%E0%B4%A8%E0%B4%BE%E0%B4%82"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "മുറ്റത്തെ മുല്ലയ്ക്ക് മണമില്ല",
+                      "meaning":  "The jasmine in your own garden has no scent. (Malayalam)",
+                      "lang":  "ml",
+                      "roman":  "muttathe mullaykku manamilla",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%B4%AE%E0%B5%81%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B5%86_%E0%B4%AE%E0%B5%81%E0%B4%B2%E0%B5%8D%E0%B4%B2%E0%B4%AF%E0%B5%8D%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B5%8D_%E0%B4%AE%E0%B4%A3%E0%B4%AE%E0%B4%BF%E0%B4%B2%E0%B5%8D%E0%B4%B2"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "నమస్కారము",
+                      "meaning":  "Hello or goodbye. (Telugu)",
+                      "lang":  "te",
+                      "roman":  "namaskaaramu",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%B0%A8%E0%B0%AE%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B0%BE%E0%B0%B0%E0%B0%AE%E0%B1%81"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "ధన్యవాదాలు",
+                      "meaning":  "Thank you. (Telugu)",
+                      "lang":  "te",
+                      "roman":  "dhanyavaadaalu",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%B0%A7%E0%B0%A8%E0%B1%8D%E0%B0%AF%E0%B0%B5%E0%B0%BE%E0%B0%A6%E0%B0%BE%E0%B0%B2%E0%B1%81"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "ఏనుగ మీద దోమ వాలితే యెంత బరువు",
+                      "meaning":  "If a mosquito lands on an elephant, what does it weigh? (Telugu)",
+                      "lang":  "te",
+                      "roman":  "enuga meeda doma vaalithe yentha baruvu",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%B0%8F%E0%B0%A8%E0%B1%81%E0%B0%97_%E0%B0%AE%E0%B1%80%E0%B0%A6_%E0%B0%A6%E0%B1%8B%E0%B0%AE_%E0%B0%B5%E0%B0%BE%E0%B0%B2%E0%B0%BF%E0%B0%A4%E0%B1%87_%E0%B0%AF%E0%B1%86%E0%B0%82%E0%B0%A4_%E0%B0%AC%E0%B0%B0%E0%B1%81%E0%B0%B5%E0%B1%81"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "చీకటి కొన్నాళ్లు, వెన్నెల కొన్నాళ్లు",
+                      "meaning":  "Darkness for some days, moonlight for some days. (Telugu)",
+                      "lang":  "te",
+                      "roman":  "cheekati konnaallu, vennela konnaallu",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%B0%9A%E0%B1%80%E0%B0%95%E0%B0%9F%E0%B0%BF_%E0%B0%95%E0%B1%8A%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%BE%E0%B0%B3%E0%B1%8D%E0%B0%B2%E0%B1%81,_%E0%B0%B5%E0%B1%86%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B1%86%E0%B0%B2_%E0%B0%95%E0%B1%8A%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%BE%E0%B0%B3%E0%B1%8D%E0%B0%B2%E0%B1%81"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "ನಮಸ್ಕಾರ",
+                      "meaning":  "Hello or goodbye. (Kannada)",
+                      "lang":  "kn",
+                      "roman":  "namaskaara",
+                      "source":  "https://en.wiktionary.org/wiki/%E0%B2%A8%E0%B2%AE%E0%B2%B8%E0%B3%8D%E0%B2%95%E0%B2%BE%E0%B2%B0"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "ಪರವಾಗಿಲ್ಲ",
+                      "meaning":  "It's OK, it's alright. (Kannada)",
+                      "lang":  "kn",
+                      "roman":  "paravaagilla",
+                      "source":  "https://en.wikivoyage.org/wiki/Kannada_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ",
+                      "meaning":  "Hello or goodbye. (Punjabi, used by Sikhs)",
+                      "lang":  "pa",
+                      "roman":  "sat sri akaal",
+                      "source":  "https://en.wikivoyage.org/wiki/Punjabi_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "ভাল নে?",
+                      "meaning":  "Hello, how are things? (Assamese, informal)",
+                      "lang":  "as",
+                      "roman":  "bhaal ne?",
+                      "source":  "https://en.wikivoyage.org/wiki/Assamese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dev borem korum",
+                      "meaning":  "Thank you. (Konkani)",
+                      "lang":  "kok-Latn",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Konkani_phrasebook"
                   }
               ],
     "facts":  [
@@ -155,7 +1115,7 @@
                       "source":  "https://en.wikipedia.org/wiki/Indian_cuisine"
                   },
                   {
-                      "text":  "Britain\u0027s first Indian restaurant, the Hindoostanee Coffee House, opened in London in 1810.",
+                      "text":  "Britain's first Indian restaurant, the Hindoostanee Coffee House, opened in London in 1810.",
                       "source":  "https://en.wikipedia.org/wiki/Indian_cuisine"
                   },
                   {
@@ -175,8 +1135,184 @@
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_India"
                   },
                   {
-                      "text":  "The sage Yajnavalkya, from around the 8th century BCE, is counted among history\u0027s earliest recorded philosophers.",
+                      "text":  "The sage Yajnavalkya, from around the 8th century BCE, is counted among history's earliest recorded philosophers.",
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_India"
+                  },
+                  {
+                      "text":  "Gir National Park in Gujarat is the only area in Asia where Asiatic lions live.",
+                      "source":  "https://en.wikipedia.org/wiki/Gir_National_Park"
+                  },
+                  {
+                      "text":  "Badminton was once also known as Poona, after the Indian garrison town now called Pune, where it was particularly popular.",
+                      "source":  "https://en.wikipedia.org/wiki/Badminton"
+                  },
+                  {
+                      "text":  "The live stream of India's Chandrayaan-3 Moon landing had eight million concurrent viewers on YouTube.",
+                      "source":  "https://en.wikipedia.org/wiki/Chandrayaan-3"
+                  },
+                  {
+                      "text":  "Cherrapunji holds the Guinness record for the most rain in a single year: 26,471 mm between August 1860 and July 1861.",
+                      "source":  "https://en.wikipedia.org/wiki/Cherrapunji"
+                  },
+                  {
+                      "text":  "The longest known living root bridge, near the small Khasi town of Pynursla, is over 50 metres long.",
+                      "source":  "https://en.wikipedia.org/wiki/Living_root_bridge"
+                  },
+                  {
+                      "text":  "The people who deliver home-cooked lunches in Mumbai are called dabbawalas, literally \"one who carries a box\".",
+                      "source":  "https://en.wikipedia.org/wiki/Dabbawala"
+                  },
+                  {
+                      "text":  "The Darjeeling Himalayan Railway climbs from about 100 to about 2,200 metres above sea level, using six zigzags and three loops.",
+                      "source":  "https://en.wikipedia.org/wiki/Darjeeling_Himalayan_Railway"
+                  },
+                  {
+                      "text":  "In 2014, 29 chefs in Hyderabad made a dosa 16.68 metres long, earning the Guinness World Record for the longest dosa.",
+                      "source":  "https://en.wikipedia.org/wiki/Dosa_(food)"
+                  },
+                  {
+                      "text":  "At a Sikh langar, a kitchen run by volunteers serves free meals to all, whatever their religion or background, and everyone sits on the floor to eat together.",
+                      "source":  "https://en.wikipedia.org/wiki/Langar_(Sikhism)"
+                  },
+                  {
+                      "text":  "Jaipur's Hawa Mahal has 953 small windows arranged in a honeycomb-like pattern.",
+                      "source":  "https://en.wikipedia.org/wiki/Hawa_Mahal"
+                  },
+                  {
+                      "text":  "Jaipur is known as the Pink City because of the main colour of the buildings in its old city.",
+                      "source":  "https://en.wikipedia.org/wiki/Jaipur"
+                  },
+                  {
+                      "text":  "The Jantar Mantar in Jaipur has the world's largest gnomon sundial, which measures time in intervals of two seconds.",
+                      "source":  "https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur"
+                  },
+                  {
+                      "text":  "Tea gardens in Assam keep their own \"Tea Garden Time\", an hour ahead of the rest of India.",
+                      "source":  "https://en.wikipedia.org/wiki/Indian_Standard_Time"
+                  },
+                  {
+                      "text":  "The Nilgiri Mountain Railway in Tamil Nadu, nicknamed the Toy Train, was built in 1908 and is the only rack railway in India.",
+                      "source":  "https://en.wikipedia.org/wiki/Nilgiri_Mountain_Railway"
+                  },
+                  {
+                      "text":  "Keibul Lamjao in Manipur is the only floating national park in the world. It sits on Loktak Lake.",
+                      "source":  "https://en.wikipedia.org/wiki/Keibul_Lamjao_National_Park"
+                  },
+                  {
+                      "text":  "Kuttanad, in the Kerala backwaters, is India's lowest-lying region. Farming is carried out there 1.2 to 3 metres below sea level.",
+                      "source":  "https://en.wikipedia.org/wiki/Kerala_backwaters"
+                  },
+                  {
+                      "text":  "According to the People's Linguistic Survey of India, India has 780 languages, second only to Papua New Guinea.",
+                      "source":  "https://en.wikipedia.org/wiki/Languages_of_India"
+                  },
+                  {
+                      "text":  "Delhi's Lotus Temple takes the form of a half-open lotus made of 27 free-standing, marble-clad petals.",
+                      "source":  "https://en.wikipedia.org/wiki/Lotus_Temple"
+                  },
+                  {
+                      "text":  "India's Mars Orbiter Mission was designed to last six months, but completed four years in orbit around Mars in 2018.",
+                      "source":  "https://en.wikipedia.org/wiki/Mars_Orbiter_Mission"
+                  },
+                  {
+                      "text":  "The game of pachisi takes its name from a Hindi word meaning twenty-five, the highest score that can be thrown with the cowrie shells.",
+                      "source":  "https://en.wikipedia.org/wiki/Pachisi"
+                  },
+                  {
+                      "text":  "The pygmy hog is the world's smallest pig species. Its tail is only about 2.5 cm long.",
+                      "source":  "https://en.wikipedia.org/wiki/Pygmy_hog"
+                  },
+                  {
+                      "text":  "The word shampoo dates to 1762 and comes from a Hindi word.",
+                      "source":  "https://en.wikipedia.org/wiki/Shampoo"
+                  },
+                  {
+                      "text":  "Snakes and ladders began in ancient India as Moksha Patam, and reached the United Kingdom in the 1890s.",
+                      "source":  "https://en.wikipedia.org/wiki/Snakes_and_ladders"
+                  },
+                  {
+                      "text":  "The purplish-blue neelakurinji flower blooms only once in 12 years, and gave the Nilgiris, or \"blue mountains\", their name.",
+                      "source":  "https://en.wikipedia.org/wiki/Strobilanthes_kunthiana"
+                  },
+                  {
+                      "text":  "The tigers of the Sundarbans, in India and Bangladesh, are the only ones in the world that live in mangrove forests.",
+                      "source":  "https://en.wikipedia.org/wiki/Bengal_tiger"
+                  },
+                  {
+                      "text":  "The Great Banyan near Kolkata is one tree with 3,772 aerial roots reaching down to the ground.",
+                      "source":  "https://en.wikipedia.org/wiki/The_Great_Banyan"
+                  },
+                  {
+                      "text":  "The Valley of Flowers in the Himalayas opens only from June to October and is under heavy snow for the rest of the year.",
+                      "source":  "https://en.wikipedia.org/wiki/Valley_of_Flowers_National_Park"
+                  },
+                  {
+                      "text":  "India's Lonar Lake sits in the only impact crater on land anywhere in the world that formed entirely within basalt.",
+                      "source":  "https://en.wikipedia.org/wiki/Lonar_Lake"
+                  },
+                  {
+                      "text":  "The sweet called Mysore pak originated in the royal kitchens of the Kingdom of Mysore, in present-day Karnataka.",
+                      "source":  "https://en.wikipedia.org/wiki/Mysore_pak"
+                  },
+                  {
+                      "text":  "At Golconda Fort, a hand clap at a certain point below the entrance dome can be heard clearly at the fort's highest point, almost a kilometre away.",
+                      "source":  "https://en.wikipedia.org/wiki/Golconda"
+                  },
+                  {
+                      "text":  "The Panchatantra, a collection of ancient Indian stories, was printed in German in 1483, one of the earliest books from Gutenberg's press after the Bible.",
+                      "source":  "https://en.wikipedia.org/wiki/Panchatantra"
+                  },
+                  {
+                      "text":  "The earliest known text to treat zero as a number in its own right was written by the Indian mathematician Brahmagupta.",
+                      "source":  "https://en.wikipedia.org/wiki/Brahmagupta"
+                  },
+                  {
+                      "text":  "An Indian elephant's pregnancy lasts about 22 months.",
+                      "source":  "https://en.wikipedia.org/wiki/Indian_elephant"
+                  },
+                  {
+                      "text":  "The Indian rhinoceros is the second-largest living rhinoceros and the largest in Asia.",
+                      "source":  "https://en.wikipedia.org/wiki/Indian_rhinoceros"
+                  },
+                  {
+                      "text":  "In the Indian sport of mallakhamba, gymnasts perform aerial yoga postures on an upright pole, using wrestling grips.",
+                      "source":  "https://en.wikipedia.org/wiki/Mallakhamba"
+                  },
+                  {
+                      "text":  "In 2007 Guinness World Records certified India's ghost pepper as the world's hottest chilli, 170 times hotter than Tabasco sauce.",
+                      "source":  "https://en.wikipedia.org/wiki/Ghost_pepper"
+                  },
+                  {
+                      "text":  "The Alphonso mango is named after Afonso de Albuquerque, viceroy of Portuguese India from 1509 to 1515.",
+                      "source":  "https://en.wikipedia.org/wiki/Alphonso_mango"
+                  },
+                  {
+                      "text":  "Chess goes back to an Indian game called chaturanga, played about 1,500 years ago during the Gupta Empire.",
+                      "source":  "https://en.wikipedia.org/wiki/Chess_in_India"
+                  },
+                  {
+                      "text":  "The Tamil harvest festival Pongal is named after a dish of rice boiled with milk and jaggery. The word means \"boiling over\".",
+                      "source":  "https://en.wikipedia.org/wiki/Pongal_(festival)"
+                  },
+                  {
+                      "text":  "As of March 2025, India Post had 164,999 post offices, the widest postal network in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/India_Post"
+                  },
+                  {
+                      "text":  "The world's first official airmail flight took place in India on 18 February 1911. It covered 18 km in 27 minutes.",
+                      "source":  "https://en.wikipedia.org/wiki/India_Post"
+                  },
+                  {
+                      "text":  "Kolkata's Howrah Bridge has no nuts and bolts: the whole structure was riveted together.",
+                      "source":  "https://en.wikipedia.org/wiki/Howrah_Bridge"
+                  },
+                  {
+                      "text":  "Warli artists paint only in white, using a mix of rice flour and water with gum as a binder.",
+                      "source":  "https://en.wikipedia.org/wiki/Warli_painting"
+                  },
+                  {
+                      "text":  "The mango is the national fruit of India.",
+                      "source":  "https://en.wikipedia.org/wiki/Mango"
                   }
               ]
 }

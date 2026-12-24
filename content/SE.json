@@ -67,7 +67,7 @@
                   {
                       "type":  "phrase",
                       "original":  "Var så god",
-                      "meaning":  "You\u0027re welcome",
+                      "meaning":  "You're welcome",
                       "lang":  "sv",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Swedish_phrasebook"
@@ -91,7 +91,7 @@
                   {
                       "type":  "phrase",
                       "original":  "Jag förstår inte",
-                      "meaning":  "I don\u0027t understand",
+                      "meaning":  "I don't understand",
                       "lang":  "sv",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Swedish_phrasebook"
@@ -159,6 +159,990 @@
                       "lang":  "sv",
                       "roman":  "",
                       "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Alla goda ting är tre.",
+                      "meaning":  "All good things come in threes.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/alla_goda_ting_är_tre"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Alla vägar bär till Rom.",
+                      "meaning":  "All roads lead to Rome.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/alla_vägar_bär_till_Rom"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bara döda fiskar följer strömmen.",
+                      "meaning":  "Only dead fish follow the stream.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Borta bra men hemma bäst.",
+                      "meaning":  "Away is good but home is best.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bättre en fågel i handen än tio i skogen.",
+                      "meaning":  "Better one bird in the hand than ten in the forest.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bättre fly än illa fäkta.",
+                      "meaning":  "Better to back out of a fight than to risk a likely defeat.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bättre_fly_än_illa_fäkta"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Delad glädje är dubbel glädje.",
+                      "meaning":  "Shared joy is double joy.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/delad_glädje_är_dubbel_glädje"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Den dagen, den sorgen.",
+                      "meaning":  "That day, that sorrow: cross that bridge when you come to it.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Den som gapar efter mycket mister ofta hela stycket.",
+                      "meaning":  "Grasp all, lose all (literally, who gapes for much often loses the whole piece).",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/den_som_gapar_efter_mycket_mister_ofta_hela_stycket"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Den som lever får se.",
+                      "meaning":  "Time will tell.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/den_som_lever_får_se"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Den som vågar han vinner.",
+                      "meaning":  "Who dares, wins.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Det finns inget dåligt väder, bara dåliga kläder.",
+                      "meaning":  "There's no bad weather, only bad clothing.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/det_finns_inget_dåligt_väder,_bara_dåliga_kläder"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Det man inte har i huvudet får man ha i benen.",
+                      "meaning":  "What you don't have in your head, you need in your legs: a forgetful head makes tired feet.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Det man förlorar på gungorna tar man igen på karusellen.",
+                      "meaning":  "What you lose on the swings you win back on the merry-go-round.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Det som göms i snö kommer fram vid tö.",
+                      "meaning":  "What is hidden in snow is revealed in the thaw: secrets come out in the end.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Det är tanken som räknas.",
+                      "meaning":  "It's the thought that counts.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Du är vad du äter.",
+                      "meaning":  "You are what you eat.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/du_är_vad_du_äter"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Efter regn kommer solsken.",
+                      "meaning":  "After rain comes sunshine.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Egen härd är guld värd.",
+                      "meaning":  "Your own hearth is worth gold.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Eget beröm luktar illa.",
+                      "meaning":  "Self-praise stinks: don't blow your own horn.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "En bild säger mer än tusen ord.",
+                      "meaning":  "A picture says more than a thousand words.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ett gott skratt förlänger livet.",
+                      "meaning":  "A good laugh lengthens your life.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ett gott samvete är den bästa huvudkudden.",
+                      "meaning":  "A clear conscience is the best pillow.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ett_gott_samvete_är_den_bästa_huvudkudden"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Finns det hjärterum, finns det stjärterum.",
+                      "meaning":  "If there's room in the heart, there's room for the behind: said when squeezing in guests.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Förbjuden frukt smakar bäst.",
+                      "meaning":  "Forbidden fruit tastes best.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/förbjuden_frukt_smakar_bäst"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Först till kvarn får först mala.",
+                      "meaning":  "First to the mill grinds first: first come, first served.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gammal kärlek rostar aldrig.",
+                      "meaning":  "Old love never rusts.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gammal är äldst.",
+                      "meaning":  "Oldest is best: said jokingly when an older person beats a younger one.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Genvägar är ofta senvägar.",
+                      "meaning":  "Shortcuts are often long cuts.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gräset är alltid grönare på andra sidan.",
+                      "meaning":  "The grass is always greener on the other side.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gräset_är_alltid_grönare_på_andra_sidan"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gräv där du står.",
+                      "meaning":  "Dig where you stand.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gå inte över ån efter vatten.",
+                      "meaning":  "Don't cross the brook to fetch water.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Har man sagt A får man säga B.",
+                      "meaning":  "If you've said A, you have to say B: in for a penny, in for a pound.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/har_man_sagt_A_får_man_säga_B"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Högmod går före fall.",
+                      "meaning":  "Pride goes before a fall.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/högmod_går_före_fall"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "I de lugnaste vattnen går de fulaste fiskarna.",
+                      "meaning":  "The ugliest fish swim in the calmest waters.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "I nöden prövas vännen.",
+                      "meaning":  "A friend in need is a friend indeed.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/i_nöden_prövas_vännen"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Inget ont som inte har något gott med sig.",
+                      "meaning":  "Every cloud has a silver lining.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kommer tid, kommer råd.",
+                      "meaning":  "In time, a solution will turn up.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kommer_tid,_kommer_råd"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kärt barn har många namn.",
+                      "meaning":  "A beloved child has many names: well-liked things get many nicknames.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Lagom är bäst.",
+                      "meaning":  "Just the right amount is best.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/lagom_är_bäst"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Lika barn leka bäst.",
+                      "meaning":  "Children who are alike play best together.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Liten tuva stjälper ofta stort lass.",
+                      "meaning":  "Seemingly small things can have big consequences.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/liten_tuva_stjälper_ofta_stort_lass"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Man kan inte lära gamla hundar sitta.",
+                      "meaning":  "You can't teach old dogs to sit.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Man lär så länge man lever.",
+                      "meaning":  "You learn as long as you live.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Man tager vad man haver.",
+                      "meaning":  "You use what you have on hand.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/man_tager_vad_man_haver"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Man saknar inte kon förrän båset är tomt.",
+                      "meaning":  "You don't miss the cow until the stall is empty.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Morgonstund har guld i mund.",
+                      "meaning":  "The morning hour has gold in its mouth.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Många bäckar små gör en stor å.",
+                      "meaning":  "Many small streams make a big river.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/många_bäckar_små_gör_en_stor_å"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "När det regnar på prästen, så droppar det på klockaren.",
+                      "meaning":  "When it rains on the priest, it drips on the sacristan: one person's success rubs off on those around them.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "När katten är borta dansar råttorna på bordet.",
+                      "meaning":  "When the cat's away, the rats dance on the table.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nära skjuter ingen hare.",
+                      "meaning":  "Close doesn't shoot any hares: close, but no cigar.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Omväxling förnöjer.",
+                      "meaning":  "Variety is the spice of life.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/omväxling_förnöjer"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Pengar växer inte på träd.",
+                      "meaning":  "Money doesn't grow on trees.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pengar_växer_inte_på_träd"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Rom byggdes inte på en dag.",
+                      "meaning":  "Rome wasn't built in a day.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Rom_byggdes_inte_på_en_dag"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ropa inte hej förrän du är över bäcken.",
+                      "meaning":  "Don't celebrate until you've crossed the creek.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Sakta men säkert.",
+                      "meaning":  "Slowly but surely.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Själv är bästa dräng.",
+                      "meaning":  "You are your own best farmhand: if you want something done, do it yourself.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Skam den som ger sig.",
+                      "meaning":  "Shame on those who give up: keep trying.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/skam_den_som_ger_sig"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Skrattar bäst som skrattar sist.",
+                      "meaning":  "He who laughs last laughs best.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/skrattar_bäst_som_skrattar_sist"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Skynda långsamt.",
+                      "meaning":  "Hurry slowly.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Smakar det så kostar det.",
+                      "meaning":  "If it tastes good, it costs: you get what you pay for.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Små smulor är också bröd.",
+                      "meaning":  "Small crumbs are bread too.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Små grytor har också öron.",
+                      "meaning":  "Small pots have ears too: little ones hear more than you think.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Som man bäddar får man ligga.",
+                      "meaning":  "As you make your bed, so you must lie in it.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/som_man_bäddar_får_man_ligga"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Som man ropar i skogen får man svar.",
+                      "meaning":  "As you shout in the forest, so you are answered: how you treat others shapes how they treat you.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Spill inte krut på döda kråkor.",
+                      "meaning":  "Don't waste gunpowder on dead crows.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Sälj inte skinnet förrän björnen är skjuten.",
+                      "meaning":  "Don't sell the fur until the bear has been shot.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tala är silver, tiga är guld.",
+                      "meaning":  "Speech is silver, silence is gold.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tomma tunnor skramlar mest.",
+                      "meaning":  "Empty barrels rattle most.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Trägen vinner.",
+                      "meaning":  "Persistence pays off.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/trägen_vinner"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tålamod är en dygd.",
+                      "meaning":  "Patience is a virtue.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tålamod_är_en_dygd"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tänk efter före.",
+                      "meaning":  "Think before you act.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Var fågel sjunger efter sin egen näbb.",
+                      "meaning":  "Each bird sings according to its own beak: different strokes for different folks.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Väck inte den björn som sover.",
+                      "meaning":  "Don't wake a sleeping bear.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Världen är liten.",
+                      "meaning":  "It's a small world.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ärlighet varar längst.",
+                      "meaning":  "Honesty lasts longest.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Även en blind höna kan hitta ett korn.",
+                      "meaning":  "Even a blind hen can find a grain.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Även solen har sina fläckar.",
+                      "meaning":  "Even the sun has its spots.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Övning ger färdighet.",
+                      "meaning":  "Practice makes perfect.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/övning_ger_färdighet"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hejsan",
+                      "meaning":  "Hey, hi",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hejsan"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hallå där",
+                      "meaning":  "Hello there",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hallå_där"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Tjenare",
+                      "meaning":  "Hey (casual)",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tjenare"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Tjabba",
+                      "meaning":  "Hey, yo (casual)",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tjabba"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hej svejs",
+                      "meaning":  "A casual greeting, also used to say goodbye",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hej_svejs"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Morsning korsning",
+                      "meaning":  "A jokey, casual greeting",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/morsning_korsning"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "God dag",
+                      "meaning":  "Good day (formal)",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Swedish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Välkommen",
+                      "meaning":  "Welcome",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/välkommen"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Vi ses",
+                      "meaning":  "See you",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/vi_ses"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Vi hörs",
+                      "meaning":  "Talk to you soon",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/vi_hörs"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ha det bra",
+                      "meaning":  "Goodbye, take care (informal)",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ha_det_bra"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Tack och hej, leverpastej",
+                      "meaning":  "A jokey goodbye",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tack_och_hej_leverpastej"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Trevlig helg",
+                      "meaning":  "Have a nice weekend",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/trevlig_helg"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Trevlig resa",
+                      "meaning":  "Have a nice trip",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/trevlig_resa"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "God jul",
+                      "meaning":  "Merry Christmas",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/god_jul"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Gott nytt år",
+                      "meaning":  "Happy New Year",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gott_nytt_år"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Glad påsk",
+                      "meaning":  "Happy Easter",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/glad_påsk"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Grattis på födelsedagen",
+                      "meaning":  "Happy birthday",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/grattis_på_födelsedagen"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sov gott",
+                      "meaning":  "Sleep well",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sov_gott"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tusen tack",
+                      "meaning":  "Many thanks (literally, a thousand thanks)",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tusen_tack"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ingen orsak",
+                      "meaning":  "It's nothing (a reply to thanks)",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ingen_orsak"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Skål",
+                      "meaning":  "Cheers (as a toast)",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/skål"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Prosit",
+                      "meaning":  "Bless you (after a sneeze)",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/prosit"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Krya på dig",
+                      "meaning":  "Get well soon",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/krya_på_dig"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Lycka till",
+                      "meaning":  "Good luck",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/lycka_till"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Jag älskar dig",
+                      "meaning":  "I love you",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/jag_älskar_dig"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Eller hur?",
+                      "meaning":  "Right? (asking for agreement)",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/eller_hur"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sånt är livet",
+                      "meaning":  "That's life",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sånt_är_livet"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Upp med hakan",
+                      "meaning":  "Chin up",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/upp_med_hakan"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Peppar, peppar, ta i trä",
+                      "meaning":  "Knock on wood",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/peppar,_peppar,_ta_i_trä"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Det är ingen ko på isen",
+                      "meaning":  "There's no cow on the ice: no cause for concern",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hålla tummarna",
+                      "meaning":  "To keep your fingers crossed (literally, to hold the thumbs)",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hålla_tummarna"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mysig",
+                      "meaning":  "Cosy, pleasant",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mysig"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Fredagsmys",
+                      "meaning":  "A cosy, relaxed Friday with snacks, TV or board games",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/fredagsmys"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Smultronställe",
+                      "meaning":  "A wild strawberry spot: a pleasant place with personal, sentimental value",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/smultronställe"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mellan hägg och syren",
+                      "meaning":  "For a brief time in early summer (literally, between bird cherry and lilac)",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mellan_hägg_och_syren"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Klart som korvspad",
+                      "meaning":  "Perfectly obvious (literally, clear as sausage broth)",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/klart_som_korvspad"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Koka soppa på en spik",
+                      "meaning":  "To cook soup on a nail: to make a lot out of very little",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/koka_soppa_på_en_spik"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Vad skådar mitt norra öga?",
+                      "meaning":  "What does my north eye behold? Said on seeing something remarkable",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/vad_skådar_mitt_norra_öga"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Summan av kardemumman",
+                      "meaning":  "The sum of the cardamom: the final conclusion",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/summan_av_kardemumman"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Uppe med tuppen",
+                      "meaning":  "Up with the rooster: up early",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/uppe_med_tuppen"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ha is i magen",
+                      "meaning":  "To have ice in your stomach: to keep a cool head",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ha_is_i_magen"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Grädde på moset",
+                      "meaning":  "The icing on the cake (literally, cream on the mash)",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/grädde_på_moset"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Man ska inte bjuda bagarbarn på bullar.",
+                      "meaning":  "Don't offer cinnamon rolls to a baker's children.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
                   }
               ],
     "facts":  [
@@ -193,6 +1177,182 @@
                   {
                       "text":  "The royal court orchestra, Kungliga Hovkapellet, is considered one of the oldest orchestras in the world.",
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_Sweden"
+                  },
+                  {
+                      "text":  "Every Advent the town of Gävle puts up a giant straw goat. It has been burned down in most years since the first one in 1966.",
+                      "source":  "https://en.wikipedia.org/wiki/Gävle_goat"
+                  },
+                  {
+                      "text":  "Swedes hold crayfish parties in August because, for most of the 20th century, crayfish could legally be caught only in late summer.",
+                      "source":  "https://en.wikipedia.org/wiki/Crayfish_party"
+                  },
+                  {
+                      "text":  "The oldest version of the semla, a sweet Swedish bun, was just plain bread eaten in a bowl of warm milk.",
+                      "source":  "https://en.wikipedia.org/wiki/Semla"
+                  },
+                  {
+                      "text":  "The marzipan covering on a Swedish princess cake is usually green and often decorated with a pink marzipan rose.",
+                      "source":  "https://en.wikipedia.org/wiki/Princess_cake"
+                  },
+                  {
+                      "text":  "Sweden's surströmming is made with just enough salt to stop the raw herring rotting while still letting it ferment.",
+                      "source":  "https://en.wikipedia.org/wiki/Surströmming"
+                  },
+                  {
+                      "text":  "Sweden has the highest candy consumption in the world, mainly because pick-and-mix sweets are sold so widely.",
+                      "source":  "https://en.wikipedia.org/wiki/Bulk_confectionery"
+                  },
+                  {
+                      "text":  "The red and white polkagris candy stick was invented in 1859 by Amalia Eriksson in the small town of Gränna.",
+                      "source":  "https://en.wikipedia.org/wiki/Polkagris"
+                  },
+                  {
+                      "text":  "Around Christmas Swedes switch to julmust, a festive soft drink. It makes up about half of all the soft drinks they consume in December.",
+                      "source":  "https://en.wikipedia.org/wiki/Julmust"
+                  },
+                  {
+                      "text":  "Sweden banned coffee five times between 1756 and 1823, but the bans were largely ineffective.",
+                      "source":  "https://en.wikipedia.org/wiki/Coffee_in_Sweden"
+                  },
+                  {
+                      "text":  "Traditional Swedish crispbread is a flat round with a hole in the middle, so it could be stored on long poles near the ceiling.",
+                      "source":  "https://en.wikipedia.org/wiki/Crispbread"
+                  },
+                  {
+                      "text":  "The word smörgåsbord joins smörgås, an open sandwich, and bord, table.",
+                      "source":  "https://en.wikipedia.org/wiki/Smorgasbord"
+                  },
+                  {
+                      "text":  "Jansson's temptation, a casserole of potatoes, onions, pickled sprats and cream, is typically served late at night before guests leave a party.",
+                      "source":  "https://en.wikipedia.org/wiki/Jansson's_temptation"
+                  },
+                  {
+                      "text":  "Vasaloppet, held on the first Sunday of March, is the oldest cross-country ski race in the world and has the most participants.",
+                      "source":  "https://en.wikipedia.org/wiki/Vasaloppet"
+                  },
+                  {
+                      "text":  "When Sweden switched to driving on the right, the campaign logo for the big day appeared on milk cartons and even underwear.",
+                      "source":  "https://en.wikipedia.org/wiki/Dagen_H"
+                  },
+                  {
+                      "text":  "Pippi Longstocking was named by Astrid Lindgren's daughter Karin, who asked for a get-well story when she was home from school.",
+                      "source":  "https://en.wikipedia.org/wiki/Pippi_Longstocking"
+                  },
+                  {
+                      "text":  "The Stockholm Metro has been called the world's longest art gallery: more than 90 of its 100 stations are decorated.",
+                      "source":  "https://en.wikipedia.org/wiki/Stockholm_Metro"
+                  },
+                  {
+                      "text":  "Stockholm's huge globe-shaped arena plays the part of the Sun in the world's largest scale model of the Solar System.",
+                      "source":  "https://en.wikipedia.org/wiki/Avicii_Arena"
+                  },
+                  {
+                      "text":  "In Sweden's giant scale model of the Solar System, one metre stands for 20,000 km.",
+                      "source":  "https://en.wikipedia.org/wiki/Sweden_Solar_System"
+                  },
+                  {
+                      "text":  "The narrowest street in Stockholm, Mårten Trotzigs gränd, has 37 steps and shrinks to about 90 cm wide.",
+                      "source":  "https://en.wikipedia.org/wiki/Mårten_Trotzigs_Gränd"
+                  },
+                  {
+                      "text":  "The name of Stockholm's Skansen has become a generic word for open-air museums, particularly in Central and Eastern Europe.",
+                      "source":  "https://en.wikipedia.org/wiki/Skansen"
+                  },
+                  {
+                      "text":  "Balder, a wooden roller coaster at Liseberg in Gothenburg, was twice voted the best of its kind in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Liseberg"
+                  },
+                  {
+                      "text":  "The Göta Canal is jokingly called the \"divorce ditch\", because of the trouble inexperienced couples have steering through its many locks.",
+                      "source":  "https://en.wikipedia.org/wiki/Göta_Canal"
+                  },
+                  {
+                      "text":  "The world's largest Viking silver treasure was found in 1999 in a farm field on the island of Gotland.",
+                      "source":  "https://en.wikipedia.org/wiki/Gotland"
+                  },
+                  {
+                      "text":  "The Celsius scale is named after Swedish astronomer Anders Celsius, whose original 1742 version ran the other way round.",
+                      "source":  "https://en.wikipedia.org/wiki/Anders_Celsius"
+                  },
+                  {
+                      "text":  "The three-point car safety belt was invented by Swedish engineer Nils Bohlin while he worked at Volvo.",
+                      "source":  "https://en.wikipedia.org/wiki/Nils_Bohlin"
+                  },
+                  {
+                      "text":  "The world's first ice hotel, in the village of Jukkasjärvi, is rebuilt every year with snow and ice.",
+                      "source":  "https://en.wikipedia.org/wiki/Icehotel_(Jukkasjärvi)"
+                  },
+                  {
+                      "text":  "The Swedish warship Vasa sank about 1,300 metres into her first voyage in 1628. She was raised in 1961 after 333 years on the seabed.",
+                      "source":  "https://en.wikipedia.org/wiki/Vasa_(ship)"
+                  },
+                  {
+                      "text":  "The land on Sweden's High Coast has risen about 285 metres since the Ice Age glaciers melted, the highest known rebound on Earth.",
+                      "source":  "https://en.wikipedia.org/wiki/High_Coast"
+                  },
+                  {
+                      "text":  "Vänern is the largest lake in Sweden and in the European Union, and the third-largest in Europe.",
+                      "source":  "https://en.wikipedia.org/wiki/Vänern"
+                  },
+                  {
+                      "text":  "Sweden, Norway and Finland meet at the Three-Country Cairn, the northernmost point in the world where three countries' borders join.",
+                      "source":  "https://en.wikipedia.org/wiki/Three-Country_Cairn"
+                  },
+                  {
+                      "text":  "The islands of the Stockholm archipelago are still rising, by about three millimetres a year.",
+                      "source":  "https://en.wikipedia.org/wiki/Stockholm_Archipelago"
+                  },
+                  {
+                      "text":  "Swedish biologist Carl Linnaeus formalised the modern system of naming organisms and is known as the father of modern taxonomy.",
+                      "source":  "https://en.wikipedia.org/wiki/Carl_Linnaeus"
+                  },
+                  {
+                      "text":  "Falu red, a Swedish red pigment, is a by-product of the copper mine in Falun.",
+                      "source":  "https://en.wikipedia.org/wiki/Falun_red"
+                  },
+                  {
+                      "text":  "The copper mine in Falun ran for about a thousand years, from the 10th century to 1992, and is now a museum.",
+                      "source":  "https://en.wikipedia.org/wiki/Falun_Mine"
+                  },
+                  {
+                      "text":  "Swedish TV has shown the same Disney special every Christmas Eve since 1960, and around 40% of all Swedes watch it.",
+                      "source":  "https://en.wikipedia.org/wiki/From_All_of_Us_to_All_of_You"
+                  },
+                  {
+                      "text":  "A lake monster said to live in lake Storsjön was once declared an endangered species, so it, its offspring and its nest were protected by law.",
+                      "source":  "https://en.wikipedia.org/wiki/Storsjöodjuret"
+                  },
+                  {
+                      "text":  "The Rök runestone carries the longest known runic inscription in stone and is considered the first piece of written Swedish literature.",
+                      "source":  "https://en.wikipedia.org/wiki/Rök_runestone"
+                  },
+                  {
+                      "text":  "Four chemical elements are named after one Swedish village, Ytterby: yttrium, terbium, erbium and ytterbium.",
+                      "source":  "https://en.wikipedia.org/wiki/Ytterby"
+                  },
+                  {
+                      "text":  "Old Tjikko, an ancient Norway spruce in Dalarna, was named by the couple who discovered it after their late dog.",
+                      "source":  "https://en.wikipedia.org/wiki/Old_Tjikko"
+                  },
+                  {
+                      "text":  "Kubb, a lawn game played by throwing wooden batons at blocks, has been described as a mix of bowling and horseshoes.",
+                      "source":  "https://en.wikipedia.org/wiki/Kubb"
+                  },
+                  {
+                      "text":  "The nyckelharpa looks like a large fiddle, but its player changes the pitch with keys.",
+                      "source":  "https://en.wikipedia.org/wiki/Nyckelharpa"
+                  },
+                  {
+                      "text":  "Kulning is a high-pitched singing call developed centuries ago in Sweden and Norway to guide livestock in the wilderness.",
+                      "source":  "https://en.wikipedia.org/wiki/Kulning"
+                  },
+                  {
+                      "text":  "In 2016 a Swedish tourism campaign let people phone \"the Swedish Number\" and talk to a volunteer Swede.",
+                      "source":  "https://en.wikipedia.org/wiki/The_Swedish_Number"
+                  },
+                  {
+                      "text":  "Uppsala University, founded in 1477, is the oldest in the Nordic countries.",
+                      "source":  "https://en.wikipedia.org/wiki/Uppsala_University"
                   }
               ]
 }
