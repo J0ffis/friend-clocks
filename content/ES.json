@@ -159,6 +159,934 @@
                       "lang":  "es-ES",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A barriga llena, corazón contento.",
+                      "meaning":  "Full belly, happy heart.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_barriga_llena,_coraz%C3%B3n_contento"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A buen entendedor, pocas palabras bastan.",
+                      "meaning":  "A word to the wise is enough.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_buen_entendedor,_pocas_palabras_bastan"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A buen hambre no hay pan duro.",
+                      "meaning":  "To a good appetite no bread is stale: hunger is the best sauce.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_buen_hambre_no_hay_pan_duro"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A caballo regalado no le mires el diente.",
+                      "meaning":  "Don't look a gift horse in the mouth.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_caballo_regalado_no_le_mires_el_diente"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A falta de pan, buenas son tortas.",
+                      "meaning":  "If there's no bread, flat cakes will do.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_falta_de_pan,_buenas_son_tortas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A grandes males, grandes remedios.",
+                      "meaning":  "Desperate times call for desperate measures.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_grandes_males,_grandes_remedios"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A la tercera va la vencida.",
+                      "meaning":  "Third time's the charm.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_la_tercera_va_la_vencida"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A nadie le amarga un dulce.",
+                      "meaning":  "Nobody finds a sweet bitter: everyone likes a treat.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_nadie_le_amarga_un_dulce"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A palabras necias, oídos sordos.",
+                      "meaning":  "To foolish words, deaf ears.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_palabras_necias,_o%C3%ADdos_sordos"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A perro flaco, todo son pulgas.",
+                      "meaning":  "A thin dog is all fleas: troubles pile on the unlucky.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_perro_flaco,_todo_son_pulgas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A quien madruga, Dios le ayuda.",
+                      "meaning":  "God helps those who rise early.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_quien_madruga,_Dios_le_ayuda"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A río revuelto, ganancia de pescadores.",
+                      "meaning":  "Troubled waters are good for fishermen: some people profit from confusion.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_r%C3%ADo_revuelto,_ganancia_de_pescadores"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A todo cerdo le llega su San Martín.",
+                      "meaning":  "Every pig gets its St Martin's Day: everyone gets their comeuppance.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_todo_cerdo_le_llega_su_San_Mart%C3%ADn"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Agua pasada no mueve molino.",
+                      "meaning":  "Water that has passed doesn't turn the mill: let bygones be bygones.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/agua_pasada_no_mueve_molino"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Agua que no has de beber, déjala correr.",
+                      "meaning":  "If you won't drink the water, let it run: mind your own business.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/agua_que_no_has_de_beber,_d%C3%A9jala_correr"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Al hierro caliente batir de repente.",
+                      "meaning":  "Strike while the iron is hot.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/al_hierro_caliente_batir_de_repente"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Al que no habla, Dios no lo oye.",
+                      "meaning":  "God doesn't hear those who don't speak: speak up if you want something.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/al_que_no_habla,_Dios_no_lo_oye"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Allá donde fueres, haz lo que vieres.",
+                      "meaning":  "Wherever you go, do as you see others do.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/all%C3%A1_donde_fueres,_haz_lo_que_vieres"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Amor con amor se paga.",
+                      "meaning":  "Love is repaid with love.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/amor_con_amor_se_paga"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Aunque la mona se vista de seda, mona se queda.",
+                      "meaning":  "Dress a monkey in silk and it's still a monkey.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/aunque_la_mona_se_vista_de_seda,_mona_se_queda"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cada maestrillo tiene su librillo.",
+                      "meaning":  "Every teacher has their own little book: everyone has their own way of doing things.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cada_maestrillo_tiene_su_librillo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Consejos vendo y para mí no tengo.",
+                      "meaning":  "I sell advice but keep none for myself: do as I say, not as I do.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/consejos_vendo_y_para_m%C3%AD_no_tengo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cuando el gato no está, los ratones bailan.",
+                      "meaning":  "When the cat's away, the mice dance.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cuando_el_gato_no_est%C3%A1,_los_ratones_bailan"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cuando el río suena, agua lleva.",
+                      "meaning":  "If the river makes noise, it's carrying water: there's no smoke without fire.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cuando_el_r%C3%ADo_suena,_agua_lleva"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cuatro ojos ven más que dos.",
+                      "meaning":  "Four eyes see more than two.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cuatro_ojos_ven_m%C3%A1s_que_dos"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "De tal palo, tal astilla.",
+                      "meaning":  "A chip off the old block.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/de_tal_palo,_tal_astilla"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Del árbol caído todos hacen leña.",
+                      "meaning":  "Everyone makes firewood from a fallen tree: people take advantage when you're down.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/del_%C3%A1rbol_ca%C3%ADdo_todos_hacen_le%C3%B1a"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Del dicho al hecho hay mucho trecho.",
+                      "meaning":  "Easier said than done.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/del_dicho_al_hecho_hay_mucho_trecho"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Dime con quién andas, y te diré quién eres.",
+                      "meaning":  "Tell me who you go around with and I'll tell you who you are.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dime_con_qui%C3%A9n_andas,_y_te_dir%C3%A9_qui%C3%A9n_eres"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Donde hubo fuego, cenizas quedan.",
+                      "meaning":  "Where there was fire, ashes remain.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/donde_hubo_fuego,_cenizas_quedan"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "El hábito no hace al monje.",
+                      "meaning":  "The habit doesn't make the monk: don't judge by appearances.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/el_h%C3%A1bito_no_hace_al_monje"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "El ojo del amo engorda al caballo.",
+                      "meaning":  "The master's eye fattens the horse: keep a close watch on your business.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/el_ojo_del_amo_engorda_al_caballo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "El que la sigue la consigue.",
+                      "meaning":  "Keep at it and you'll get it.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/el_que_la_sigue_la_consigue"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "El tiempo es oro.",
+                      "meaning":  "Time is money. Literally, \"time is gold\".",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/el_tiempo_es_oro"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "En abril aguas mil.",
+                      "meaning":  "April brings plenty of rain.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/en_abril_aguas_mil"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "En boca cerrada no entran moscas.",
+                      "meaning":  "Flies don't get into a closed mouth: sometimes it's better to say nothing.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/en_boca_cerrada_no_entran_moscas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "En casa de herrero, cuchillo de palo.",
+                      "meaning":  "In the blacksmith's house, a wooden knife: experts neglect their own needs.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/en_casa_de_herrero,_cuchillo_de_palo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "En la variedad está el gusto.",
+                      "meaning":  "Variety is the spice of life.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/en_la_variedad_est%C3%A1_el_gusto"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Escoba nueva barre bien.",
+                      "meaning":  "A new broom sweeps clean.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/escoba_nueva_barre_bien"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gato escaldado del agua fría huye.",
+                      "meaning":  "A scalded cat runs from cold water: once bitten, twice shy.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gato_escaldado_del_agua_fr%C3%ADa_huye"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Genio y figura hasta la sepultura.",
+                      "meaning":  "People don't change, right to the grave.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/genio_y_figura_hasta_la_sepultura"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Hombre prevenido vale por dos.",
+                      "meaning":  "Forewarned is forearmed.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hombre_prevenido_vale_por_dos"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La avaricia rompe el saco.",
+                      "meaning":  "Greed breaks the sack: grasp all, lose all.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_avaricia_rompe_el_saco"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La cabra siempre tira al monte.",
+                      "meaning":  "The goat always heads for the hills: a leopard can't change its spots.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_cabra_siempre_tira_al_monte"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La esperanza es la última que muere.",
+                      "meaning":  "Hope is the last thing to die.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_esperanza_es_la_%C3%BAltima_que_muere"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La paciencia es la madre de la ciencia.",
+                      "meaning":  "Patience is the mother of knowledge.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_paciencia_es_la_madre_de_la_ciencia"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La unión hace la fuerza.",
+                      "meaning":  "Unity is strength.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_uni%C3%B3n_hace_la_fuerza"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Las apariencias engañan.",
+                      "meaning":  "Looks can be deceiving.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/las_apariencias_enga%C3%B1an"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Las mentiras tienen patas cortas.",
+                      "meaning":  "Lies have short legs: they don't get far.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/las_mentiras_tienen_patas_cortas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Las paredes oyen.",
+                      "meaning":  "Walls have ears.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/las_paredes_oyen"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Lo barato sale caro.",
+                      "meaning":  "Cheap things turn out expensive.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/lo_barato_sale_caro"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Lo bueno, si breve, dos veces bueno.",
+                      "meaning":  "A good thing is twice as good if it's short.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/lo_bueno,_si_breve,_dos_veces_bueno"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Lo que natura no da, Salamanca no presta.",
+                      "meaning":  "What nature doesn't give, Salamanca can't lend: talent can't be taught.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/lo_que_natura_no_da,_Salamanca_no_presta"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mañana será otro día.",
+                      "meaning":  "Tomorrow is another day.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ma%C3%B1ana_ser%C3%A1_otro_d%C3%ADa"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Más sabe el diablo por viejo que por diablo.",
+                      "meaning":  "The devil knows more from being old than from being the devil: wisdom comes with age.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%C3%A1s_sabe_el_diablo_por_viejo_que_por_diablo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Más vale malo conocido que bueno por conocer.",
+                      "meaning":  "Better the devil you know.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%C3%A1s_vale_malo_conocido_que_bueno_por_conocer"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Más vale pájaro en mano que ciento volando.",
+                      "meaning":  "A bird in the hand is worth a hundred flying.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%C3%A1s_vale_p%C3%A1jaro_en_mano_que_ciento_volando"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Más vale prevenir que curar.",
+                      "meaning":  "Prevention is better than cure.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%C3%A1s_vale_prevenir_que_curar"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Más vale solo que mal acompañado.",
+                      "meaning":  "Better alone than in bad company.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%C3%A1s_vale_solo_que_mal_acompa%C3%B1ado"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nadie da duros a pesetas.",
+                      "meaning":  "Nobody gives five pesetas for one: you don't get something for nothing.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nadie_da_duros_a_pesetas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No es oro todo lo que reluce.",
+                      "meaning":  "All that glitters is not gold.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/no_es_oro_todo_lo_que_reluce"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No hay mal que por bien no venga.",
+                      "meaning":  "Every cloud has a silver lining.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/no_hay_mal_que_por_bien_no_venga"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No hay rosa sin espina.",
+                      "meaning":  "Every rose has its thorn.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/no_hay_rosa_sin_espina"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No por mucho madrugar, amanece más temprano.",
+                      "meaning":  "Getting up early won't make the sun rise sooner: things happen in their own time.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/no_por_mucho_madrugar,_amanece_m%C3%A1s_temprano"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No se ganó Zamora en una hora.",
+                      "meaning":  "Zamora wasn't won in an hour: great things take time.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/no_se_gan%C3%B3_Zamora_en_una_hora"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No te acostarás sin saber una cosa más.",
+                      "meaning":  "You learn something new every day.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/no_te_acostar%C3%A1s_sin_saber_una_cosa_m%C3%A1s"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nunca llueve a gusto de todos.",
+                      "meaning":  "The rain never pleases everybody.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nunca_llueve_a_gusto_de_todos"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ojos que no ven, corazón que no siente.",
+                      "meaning":  "What the eyes don't see, the heart doesn't feel.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ojos_que_no_ven,_coraz%C3%B3n_que_no_siente"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Perro ladrador, poco mordedor.",
+                      "meaning":  "A dog that barks a lot seldom bites.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/perro_ladrador,_poco_mordedor"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Por la boca muere el pez.",
+                      "meaning":  "The fish dies by its mouth: careless words can hurt you.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/por_la_boca_muere_el_pez"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Querer es poder.",
+                      "meaning":  "Where there's a will, there's a way.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/querer_es_poder"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quien a buen árbol se arrima, buena sombra le cobija.",
+                      "meaning":  "Lean on a good tree and you get good shade: it helps to have good connections.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quien_a_buen_%C3%A1rbol_se_arrima,_buena_sombra_le_cobija"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quien algo quiere, algo le cuesta.",
+                      "meaning":  "No pain, no gain.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quien_algo_quiere,_algo_le_cuesta"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quien calla, otorga.",
+                      "meaning":  "Silence gives consent.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quien_calla,_otorga"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quien mucho abarca, poco aprieta.",
+                      "meaning":  "Take on too much and you'll hold on to little.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quien_mucho_abarca,_poco_aprieta"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quien va a Sevilla pierde su silla.",
+                      "meaning":  "Go to Seville and you lose your seat: leave your place and someone takes it.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quien_va_a_Sevilla_pierde_su_silla"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Rectificar es de sabios.",
+                      "meaning":  "It is wise to admit and correct your mistakes.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/rectificar_es_de_sabios"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Sobre gustos no hay nada escrito.",
+                      "meaning":  "There's no accounting for taste.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sobre_gustos_no_hay_nada_escrito"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Todos los caminos llevan a Roma.",
+                      "meaning":  "All roads lead to Rome.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/todos_los_caminos_llevan_a_Roma"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Un clavo saca otro clavo.",
+                      "meaning":  "One nail drives out another.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/un_clavo_saca_otro_clavo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Un grano no hace granero, pero ayuda al compañero.",
+                      "meaning":  "One grain doesn't fill a barn, but it helps the others: every little helps.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/un_grano_no_hace_granero,_pero_ayuda_al_compa%C3%B1ero"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Una golondrina no hace verano.",
+                      "meaning":  "One swallow doesn't make a summer.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/una_golondrina_no_hace_verano"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Buenas!",
+                      "meaning":  "Hi! Works at any time of day.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/buenas"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Muy buenas!",
+                      "meaning":  "Hello! Works at any time of day.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/muy_buenas"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¿Qué tal?",
+                      "meaning":  "How are you? What's up?",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/qu%C3%A9_tal"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¿Cómo andas?",
+                      "meaning":  "How's it going?",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c%C3%B3mo_andas"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¿Qué pasa, calabaza?",
+                      "meaning":  "What's up, buttercup? A joking rhyme; \"calabaza\" is a pumpkin.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/qu%C3%A9_pasa,_calabaza"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¿Diga?",
+                      "meaning":  "Hello? Used when answering the phone.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/diga"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Encantado / Encantada",
+                      "meaning":  "Nice to meet you, said by a man / a woman.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¿Cómo está usted?",
+                      "meaning":  "How are you? (formal)",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hasta mañana.",
+                      "meaning":  "See you tomorrow.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hasta_ma%C3%B1ana"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hasta la próxima.",
+                      "meaning":  "See you next time.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hasta_la_pr%C3%B3xima"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hasta la vista.",
+                      "meaning":  "Until next time.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hasta_la_vista"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Nos vemos!",
+                      "meaning":  "See you!",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nos_vemos"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Chao!",
+                      "meaning":  "Bye!",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chao"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Feliz cumpleaños!",
+                      "meaning":  "Happy birthday!",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/feliz_cumplea%C3%B1os"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Feliz año nuevo!",
+                      "meaning":  "Happy New Year!",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/feliz_a%C3%B1o_nuevo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Muy bien, gracias.",
+                      "meaning":  "Very well, thank you.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mucho gusto.",
+                      "meaning":  "It's a pleasure to meet you.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¿Cómo te llamas?",
+                      "meaning":  "What is your name?",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Disculpe.",
+                      "meaning":  "Excuse me, to get someone's attention.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Perdone.",
+                      "meaning":  "Excuse me, to apologize.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¿Hablas inglés?",
+                      "meaning":  "Do you speak English?",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "No entiendo.",
+                      "meaning":  "I don't understand.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¿Dónde están los aseos?",
+                      "meaning":  "Where are the toilets? (used in Spain)",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¡Socorro!",
+                      "meaning":  "Help!",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Déjame en paz.",
+                      "meaning":  "Leave me alone.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Es una emergencia.",
+                      "meaning":  "It's an emergency.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Estoy perdido/a.",
+                      "meaning":  "I'm lost.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Todo recto",
+                      "meaning":  "Straight ahead.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hoy",
+                      "meaning":  "Today.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mañana",
+                      "meaning":  "Tomorrow, or morning.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "La semana que viene",
+                      "meaning":  "Next week.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Un día es un día.",
+                      "meaning":  "Just this once! Said when making an exception to treat yourself.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/un_d%C3%ADa_es_un_d%C3%ADa"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Más se perdió en Cuba.",
+                      "meaning":  "It could be worse.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%C3%A1s_se_perdi%C3%B3_en_Cuba"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Un billete de ida y vuelta",
+                      "meaning":  "A return ticket.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
                   }
               ],
     "facts":  [
@@ -193,6 +1121,182 @@
                   {
                       "text":  "Locals appreciate visitors who try a few words such as \"buenos días\" and \"gracias\".",
                       "source":  "https://en.wikivoyage.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Spain is the world's largest producer of olive oil.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "In cities such as Granada, Almería and León, bars often serve a free tapa with your drink.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Spain"
+                  },
+                  {
+                      "text":  "Pamplona celebrates the festival of San Fermín every July.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Spain"
+                  },
+                  {
+                      "text":  "Don Quixote by Miguel de Cervantes came out in two volumes, ten years apart.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Spain"
+                  },
+                  {
+                      "text":  "The picaresque novel, about the life of a rogue, began with the Spanish book Lazarillo de Tormes.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Spain"
+                  },
+                  {
+                      "text":  "Flamenco comes from southern Spain and was developed mostly by Romani people.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Spain"
+                  },
+                  {
+                      "text":  "Luis Buñuel was the first Spanish filmmaker to win worldwide recognition.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Spain"
+                  },
+                  {
+                      "text":  "Sobremesa is the time spent chatting at the table after a meal.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Lunch in Spain usually starts around 2:00 or 2:30 in the afternoon.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "La merienda is a snack at about six in the evening, to bridge the gap between lunch and dinner.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Spaniards argue passionately over whether a Spanish omelette should contain onion.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Chocolate was first mixed with sugar in Spain, to soften its bitterness.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "The cookbook 1080 recetas de cocina has been one of Spain's best-selling books ever, behind only Don Quixote and the Bible.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Asturian cider is poured from high above the glass, usually from over the server's head.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Cabrales is a strong blue cheese from near the Picos de Europa mountains.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Fabada, a bean dish, is one of the best-known foods of Asturias.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Escabeche, a way of preserving food in vinegar, was introduced by the Moors.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "In some regions \"almuerzo\" means a mid-morning snack rather than lunch.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Paella's rice and saffron were probably popularized in the days of Al-Andalus.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Tortilla de patatas only became possible after potatoes arrived from the Americas.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Gazpacho is a cold vegetable soup eaten all over Spain.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "The Canary Islands serve fish with green mojo sauce, made from coriander or parsley.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Calçots and escalivada, a dish of roasted vegetables, are among Catalonia's best-known vegetable dishes.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Ensaïmada is a popular dessert in the Balearic Islands.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Churros, magdalenas and toast are all common breakfast foods in Spain.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "The ancient writer Strabo called Spain the \"land of the rabbits\".",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Teide, a volcano on Tenerife, is Spain's highest mountain.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Mulhacén, in the Sierra Nevada, is the highest peak on the Iberian Peninsula.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "The Spanish town of Llívia is completely surrounded by France.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Spain has eleven major islands, each with its own governing body.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Spain has about 7,600 species of vascular plants, the most of any European country.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Spain has more than 17 billion trees.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Spain was the second most visited country in the world in 2024, after France.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Spain's high-speed rail network is the longest in Europe and second only to China's.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Spain's men won the football World Cup in 2010 and 2026, and the women won theirs in 2023.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "The World Tourism Organization has its headquarters in Madrid.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "The oldest paintings in the Altamira cave were made over 35,000 years ago.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "The guitar originated in Spain.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Barcelona hosted the 1992 Summer Olympics, which boosted interest in sport across the country.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Spain has 50 UNESCO World Heritage Sites, the fifth most of any country.",
+                      "source":  "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Spain"
+                  },
+                  {
+                      "text":  "Spain's first World Heritage Sites included the Alhambra, Burgos Cathedral and Barcelona's Park Güell.",
+                      "source":  "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Spain"
+                  },
+                  {
+                      "text":  "Mainland Spain is mountainous, and its heart is a vast high plateau called the Meseta Central.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Aranese, a form of Occitan, is an official language in Catalonia.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Picasso, Dalí, Miró and Juan Gris were all Spanish painters.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
                   }
               ]
 }

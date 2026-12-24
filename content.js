@@ -1947,6 +1947,982 @@ const CONTENT = {
                       "lang":  "fr-CA",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Toute bonne chose a une fin.",
+                      "meaning":  "Every good thing comes to an end.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Le temps passe et ne revient plus.",
+                      "meaning":  "Time passes and never comes back.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quand on part en lion, on finit en mouton.",
+                      "meaning":  "Start like a lion and you finish like a sheep: don't use up all your energy at the start.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mieux vaut être tête de souris que queue de lion.",
+                      "meaning":  "Better to be the head of a mouse than the tail of a lion.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quand je me regarde, je me désole ; quand je me compare, je me console.",
+                      "meaning":  "When I look at myself I despair; when I compare myself, I feel better.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Une fois, c'est une erreur, deux fois, c'est une mauvaise habitude.",
+                      "meaning":  "Once is a mistake, twice is a bad habit.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "On n'attache pas son chien avec des saucisses.",
+                      "meaning":  "You don't tie up your dog with sausages.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "On ne peut pas empêcher un cœur d'aimer.",
+                      "meaning":  "You can't stop a heart from loving.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "On ne compare pas des pommes avec des oranges.",
+                      "meaning":  "You don't compare apples with oranges.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ce qui est bon pour pitou n'est pas bon pour minou.",
+                      "meaning":  "What's good for the dog isn't good for the cat: the same thing doesn't suit everyone.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "À force de taper sur le clou, on finit par l'enfoncer.",
+                      "meaning":  "Keep hitting the nail and it goes in: persistence pays off.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Avec une langue, on peut aller à Rome.",
+                      "meaning":  "With a tongue you can get to Rome: ask and you'll find your way.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il ne faut pas déshabiller Pierre pour habiller Jacques.",
+                      "meaning":  "Don't undress Pierre to dress Jacques: don't fix one problem by causing another.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "On n'engraisse pas les cochons à l'eau claire.",
+                      "meaning":  "You don't fatten pigs on clear water.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cœur content soupire souvent.",
+                      "meaning":  "A happy heart often sighs.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Que sert à l'homme de gagner l'univers s'il n'a pas de culotte pour passer l'hiver ?",
+                      "meaning":  "What use is winning the universe if you have no trousers to get through the winter?",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tout arrive plus vite à qui court après.",
+                      "meaning":  "Everything comes sooner to those who run after it.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mieux vaut manger un pain debout qu'un steak à genoux.",
+                      "meaning":  "Better to eat bread standing than steak on your knees: dignity is worth more than comfort.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La beauté n'apporte pas à dîner.",
+                      "meaning":  "Beauty doesn't put dinner on the table.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Si l'union fait la force, les coups font les bosses.",
+                      "meaning":  "If unity makes strength, blows make bumps.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "On ne trouve pas de colombe dans un nid de corbeaux.",
+                      "meaning":  "You won't find a dove in a nest of crows.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La vie, c'est comme une fleur qui perd ses pétales.",
+                      "meaning":  "Life is like a flower losing its petals.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "L'argent ne pousse pas dans les arbres.",
+                      "meaning":  "Money doesn't grow on trees.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/l'argent_ne_pousse_pas_dans_les_arbres"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bonjour/Hi!",
+                      "meaning":  "A bilingual hello heard in Montreal.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bonjour/hi"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bonne journée.",
+                      "meaning":  "Often used to say goodbye in Quebec. Literally, \"good day\".",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Babaille!",
+                      "meaning":  "Bye-bye!",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/babaille"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ça me fait plaisir.",
+                      "meaning":  "You're welcome. Literally, \"it's my pleasure\".",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Comment ça va ?",
+                      "meaning":  "How are you?",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "J'ai mon voyage!",
+                      "meaning":  "I'm fed up! Or, unbelievable!",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "C'est de valeur.",
+                      "meaning":  "What a pity.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Avoir les yeux dans la graisse de bines",
+                      "meaning":  "To be glassy-eyed, from love or tiredness.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Avoir l'estomac dans les talons",
+                      "meaning":  "To be extremely hungry. Literally, \"to have your stomach in your heels\".",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Il fait frette.",
+                      "meaning":  "It's cold.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chanter la pomme",
+                      "meaning":  "To flirt. Literally, \"to sing the apple\".",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Se faire passer un sapin",
+                      "meaning":  "To be cheated or lied to. Literally, \"to be passed a fir tree\".",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tirer le diable par la queue",
+                      "meaning":  "To have money troubles. Literally, \"to pull the devil by the tail\".",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Voyons donc!",
+                      "meaning":  "Oh, come on!",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "En masse",
+                      "meaning":  "A lot.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mets-en!",
+                      "meaning":  "Totally!",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Un chien chaud",
+                      "meaning":  "A hot dog.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Jaser",
+                      "meaning":  "To chat.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "C'est plate.",
+                      "meaning":  "It's boring, or that's a shame.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Magané",
+                      "meaning":  "Worn out, whether a thing or a tired person.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tuque",
+                      "meaning":  "A knitted winter hat.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dépanneur",
+                      "meaning":  "A corner store.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Poudrerie",
+                      "meaning":  "Blowing snow.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Banc de neige",
+                      "meaning":  "A snowbank.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Épluchette de blé d'Inde",
+                      "meaning":  "A get-together for husking and eating corn.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Traversier",
+                      "meaning":  "A ferry.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Débarbouillette",
+                      "meaning":  "A facecloth.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/d%C3%A9barbouillette"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Brunante",
+                      "meaning":  "Dusk.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ouaouaron",
+                      "meaning":  "A bullfrog.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Maringouin",
+                      "meaning":  "A mosquito.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Atoca",
+                      "meaning":  "A cranberry, or the cranberry jelly served with turkey.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tire d'érable",
+                      "meaning":  "Maple taffy.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French_lexicon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Prendre une marche",
+                      "meaning":  "To take a walk.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "C'est pas laid pantoute!",
+                      "meaning":  "This is nice! Literally, \"this isn't ugly at all\".",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Il fait pas chaud!",
+                      "meaning":  "It's chilly out! Literally, \"it isn't warm\".",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pas pire",
+                      "meaning":  "Not bad, said in answer to \"how are you?\"",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Courriel",
+                      "meaning":  "Email, from \"courrier électronique\".",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pourriel",
+                      "meaning":  "Spam email, a blend of \"poubelle\" (garbage) and \"courriel\".",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Clavardage",
+                      "meaning":  "Online chat, a blend of \"clavier\" (keyboard) and \"bavardage\" (chatter).",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/clavardage"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Baladodiffusion",
+                      "meaning":  "Podcasting.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/baladodiffusion"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Attacher sa tuque",
+                      "meaning":  "To brace yourself, to hold on to your hat.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/attacher_sa_tuque"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Arrangé avec le gars des vues",
+                      "meaning":  "Staged, too convenient to be a coincidence.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/arrang%C3%A9_avec_le_gars_des_vues"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Avoir le motton",
+                      "meaning":  "To be on the verge of tears.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/avoir_le_motton"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ayoye!",
+                      "meaning":  "Ouch! Or, wow!",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ayoye"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Câline de bine!",
+                      "meaning":  "Holy smokes!",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c%C3%A2line_de_bine"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Un cinq à sept",
+                      "meaning":  "An early evening get-together, like happy hour.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cinq_%C3%A0_sept"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Un cocktail météo",
+                      "meaning":  "A mix of snow, rain, freezing rain or sleet, one after another.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cocktail_m%C3%A9t%C3%A9o"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Divulgâcher",
+                      "meaning":  "To give away a spoiler.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/divulg%C3%A2cher"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "En gang",
+                      "meaning":  "With a group of friends.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/en_gang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Faque",
+                      "meaning":  "So, therefore.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/faque"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Goûter le ciel",
+                      "meaning":  "To taste like heaven.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/go%C3%BBter_le_ciel"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Il lance et compte!",
+                      "meaning":  "He shoots, he scores!",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/lance_et_compte"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Le jupon dépasse.",
+                      "meaning":  "The hidden motive is showing. Literally, \"the slip is showing\".",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/le_jupon_d%C3%A9passe"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Neiger à plein ciel",
+                      "meaning":  "To snow heavily.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/neiger_%C3%A0_plein_ciel"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pelleter par en avant",
+                      "meaning":  "To put off dealing with a problem. Literally, \"to shovel it ahead\".",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pelleter_par_en_avant"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Péter une coche",
+                      "meaning":  "To lose your temper.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/p%C3%A9ter_une_coche"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pierre, Jean, Jacques",
+                      "meaning":  "Tom, Dick and Harry.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Pierre,_Jean,_Jacques"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tsé",
+                      "meaning":  "You know.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ts%C3%A9"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pantoute",
+                      "meaning":  "Not at all.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pantoute"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Placoter",
+                      "meaning":  "To chat.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/placoter"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Fou comme un balai",
+                      "meaning":  "Very worked up with excitement or nerves. Literally, \"crazy as a broom\".",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/fou_comme_un_balai"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Courir la galipote",
+                      "meaning":  "To go gallivanting.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/courir_la_galipote"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Une montée de lait",
+                      "meaning":  "An outburst or tantrum.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mont%C3%A9e_de_lait"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Un chien de poche",
+                      "meaning":  "Someone who follows another person everywhere.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chien_de_poche"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Le fond du baril",
+                      "meaning":  "Rock bottom.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/le_fond_du_baril"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "La fée des dents",
+                      "meaning":  "The tooth fairy.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/f%C3%A9e_des_dents"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "La Sainte-Flanelle",
+                      "meaning":  "A nickname for the Montreal Canadiens hockey team.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Sainte-Flanelle"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cabane à sucre",
+                      "meaning":  "A sugar shack, where maple syrup is made.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cabane_%C3%A0_sucre"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Beurre de pinottes",
+                      "meaning":  "Peanut butter.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/beurre_de_pinottes"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Crème glacée",
+                      "meaning":  "Ice cream.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cr%C3%A8me_glac%C3%A9e"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Casse-croûte",
+                      "meaning":  "A snack bar.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/casse-cro%C3%BBte"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bar laitier",
+                      "meaning":  "An ice cream parlour.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bar_laitier"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Magasin à une piasse",
+                      "meaning":  "A dollar store.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/magasin_%C3%A0_une_piasse"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Télézard",
+                      "meaning":  "A couch potato.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/t%C3%A9l%C3%A9zard"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bibitte",
+                      "meaning":  "A bug or critter.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bibitte"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bazou",
+                      "meaning":  "An old clunker of a car.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bazou"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Minoune",
+                      "meaning":  "Another word for a beat-up old car.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/minoune"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gougoune",
+                      "meaning":  "A flip-flop.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gougoune"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Toutou",
+                      "meaning":  "A stuffed animal.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/toutou"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Suisse",
+                      "meaning":  "A chipmunk.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/suisse"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Rondelle",
+                      "meaning":  "A hockey puck.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/rondelle"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chandail",
+                      "meaning":  "A T-shirt or sweater.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chandail"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Matante",
+                      "meaning":  "Aunt.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/matante"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mononcle",
+                      "meaning":  "Uncle.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mononcle"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Jarnigoine",
+                      "meaning":  "Common sense and resourcefulness.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/jarnigoine"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Quétaine",
+                      "meaning":  "Tacky or out of fashion.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/qu%C3%A9taine"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Écrapoutir",
+                      "meaning":  "To squash.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A9crapoutir"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bouette",
+                      "meaning":  "Mud.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bouette"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Boucane",
+                      "meaning":  "Smoke.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/boucane"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Toune",
+                      "meaning":  "A tune or song.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/toune"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gratteux",
+                      "meaning":  "A scratch-off lottery ticket.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gratteux"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Coudonc!",
+                      "meaning":  "An expression of surprise or impatience.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/coudonc"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Envoye!",
+                      "meaning":  "Come on!",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/envoye"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pousse-mine",
+                      "meaning":  "A mechanical pencil.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pousse-mine"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Rôtie",
+                      "meaning":  "A slice of toast.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/r%C3%B4tie"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Heure avancée",
+                      "meaning":  "Daylight saving time.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/heure_avanc%C3%A9e"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Flyé",
+                      "meaning":  "Eccentric.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/fly%C3%A9"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "De même",
+                      "meaning":  "Like that.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/de_m%C3%AAme"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "La fin de semaine",
+                      "meaning":  "The weekend.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
                   }
               ],
     "facts":  [
@@ -1981,6 +2957,182 @@ const CONTENT = {
                   {
                       "text":  "O Canada was first written in French, in 1880.",
                       "source":  "https://en.wikivoyage.org/wiki/Canada"
+                  },
+                  {
+                      "text":  "The name Canada probably comes from \"kanata\", an Iroquoian word meaning village or settlement.",
+                      "source":  "https://en.wikipedia.org/wiki/Canada"
+                  },
+                  {
+                      "text":  "The national holiday on 1 July was called Dominion Day until 1982, when it became Canada Day.",
+                      "source":  "https://en.wikipedia.org/wiki/Canada"
+                  },
+                  {
+                      "text":  "Canada is the second-largest country in the world and has the longest coastline of all.",
+                      "source":  "https://en.wikipedia.org/wiki/Canada"
+                  },
+                  {
+                      "text":  "Canada has more than two million lakes, and 563 of them are larger than 100 square kilometres.",
+                      "source":  "https://en.wikipedia.org/wiki/Canada"
+                  },
+                  {
+                      "text":  "The border between Canada and the United States is the longest land border in the world, at 8,891 km.",
+                      "source":  "https://en.wikipedia.org/wiki/Canada"
+                  },
+                  {
+                      "text":  "Canada has a land border with Greenland. It is only 1,280 metres long and runs across tiny Hans Island.",
+                      "source":  "https://en.wikipedia.org/wiki/Canada"
+                  },
+                  {
+                      "text":  "Banff, established in 1885, was Canada's first national park.",
+                      "source":  "https://en.wikipedia.org/wiki/Canada"
+                  },
+                  {
+                      "text":  "Algonquin in Ontario, founded in 1893, is Canada's oldest provincial park.",
+                      "source":  "https://en.wikipedia.org/wiki/Canada"
+                  },
+                  {
+                      "text":  "Lake Superior National Marine Conservation Area is the largest freshwater protected area in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Canada"
+                  },
+                  {
+                      "text":  "Canadian science gave the world insulin and the modern alkaline battery.",
+                      "source":  "https://en.wikipedia.org/wiki/Canada"
+                  },
+                  {
+                      "text":  "Canada launched its first satellite, Alouette 1, in 1962.",
+                      "source":  "https://en.wikipedia.org/wiki/Canada"
+                  },
+                  {
+                      "text":  "Canada is known for its space robotics, including the Canadarms.",
+                      "source":  "https://en.wikipedia.org/wiki/Canada"
+                  },
+                  {
+                      "text":  "Canada's motto, \"A mari usque ad mare\", means \"from sea to sea\".",
+                      "source":  "https://en.wikipedia.org/wiki/Canada"
+                  },
+                  {
+                      "text":  "Canada has two official national sports, ice hockey and lacrosse.",
+                      "source":  "https://en.wikipedia.org/wiki/Canada"
+                  },
+                  {
+                      "text":  "The world's northernmost settlement is Alert, on Ellesmere Island, 817 km from the North Pole.",
+                      "source":  "https://en.wikipedia.org/wiki/Canada"
+                  },
+                  {
+                      "text":  "The maple leaf flag was adopted in 1965.",
+                      "source":  "https://en.wikipedia.org/wiki/Canada"
+                  },
+                  {
+                      "text":  "The Group of Seven painters are often considered the first distinctly Canadian art movement.",
+                      "source":  "https://en.wikipedia.org/wiki/Canada"
+                  },
+                  {
+                      "text":  "French is the mother tongue of about 19 percent of Canadians and English of about 54 percent.",
+                      "source":  "https://en.wikipedia.org/wiki/Canada"
+                  },
+                  {
+                      "text":  "The three northern territories cover over a third of Canada's area but hold only about 0.3 percent of its people.",
+                      "source":  "https://en.wikipedia.org/wiki/Provinces_and_territories_of_Canada"
+                  },
+                  {
+                      "text":  "Canada's official maple leaf tartan uses green, gold, red and brown, the colours of the leaves through the seasons.",
+                      "source":  "https://en.wikipedia.org/wiki/National_symbols_of_Canada"
+                  },
+                  {
+                      "text":  "The one-dollar coin shows a loon and the nickel shows a beaver.",
+                      "source":  "https://en.wikipedia.org/wiki/National_symbols_of_Canada"
+                  },
+                  {
+                      "text":  "French colonists first used the maple leaf as a symbol in the 1700s.",
+                      "source":  "https://en.wikipedia.org/wiki/National_symbols_of_Canada"
+                  },
+                  {
+                      "text":  "The dollar coin is called a loonie after the bird on its back. The two-dollar coin became the toonie.",
+                      "source":  "https://en.wikipedia.org/wiki/Canadian_English"
+                  },
+                  {
+                      "text":  "A \"double-double\" is a coffee with two creams and two sugars.",
+                      "source":  "https://en.wikipedia.org/wiki/Canadian_English"
+                  },
+                  {
+                      "text":  "In many provinces \"hydro\" means electricity, because so much of it comes from water power.",
+                      "source":  "https://en.wikipedia.org/wiki/Canadian_English"
+                  },
+                  {
+                      "text":  "Vinarterta, a layered prune cake with cardamom, is a Christmas favourite in Manitoba.",
+                      "source":  "https://en.wikipedia.org/wiki/Canadian_cuisine"
+                  },
+                  {
+                      "text":  "Jewish immigrants of the late 1800s gave Canada Montreal-style bagels and smoked meat.",
+                      "source":  "https://en.wikipedia.org/wiki/Canadian_cuisine"
+                  },
+                  {
+                      "text":  "The Caesar cocktail, made with clam and tomato juice, was invented in Calgary in 1969.",
+                      "source":  "https://en.wikipedia.org/wiki/Canadian_cuisine"
+                  },
+                  {
+                      "text":  "Nanaimo bars have three layers: a crumb base, custard icing and chocolate on top. They are named after a town in British Columbia.",
+                      "source":  "https://en.wikipedia.org/wiki/Canadian_cuisine"
+                  },
+                  {
+                      "text":  "Halifax's own version of the doner kebab, the donair, comes with a sweet sauce of condensed milk, sugar, garlic and vinegar.",
+                      "source":  "https://en.wikipedia.org/wiki/Canadian_cuisine"
+                  },
+                  {
+                      "text":  "Sushi pizza was invented in Toronto.",
+                      "source":  "https://en.wikipedia.org/wiki/Canadian_cuisine"
+                  },
+                  {
+                      "text":  "In Thunder Bay, a Persian is a pastry somewhere between a cinnamon bun and a doughnut, topped with strawberry icing.",
+                      "source":  "https://en.wikipedia.org/wiki/Canadian_cuisine"
+                  },
+                  {
+                      "text":  "Schmoo torte, layered with whipped cream, caramel and nuts, is a Winnipeg creation.",
+                      "source":  "https://en.wikipedia.org/wiki/Canadian_cuisine"
+                  },
+                  {
+                      "text":  "Early maple syrup was made by freezing the sap again and again and removing the ice.",
+                      "source":  "https://en.wikipedia.org/wiki/Canadian_cuisine"
+                  },
+                  {
+                      "text":  "The first public film screening in North America took place in Montreal on 27 June 1896.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Quebec"
+                  },
+                  {
+                      "text":  "Quebec is the world's biggest producer of maple syrup.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Quebec"
+                  },
+                  {
+                      "text":  "In spring, Quebecers visit a cabane à sucre, or sugar shack, for a traditional meal.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Quebec"
+                  },
+                  {
+                      "text":  "On April Fools' Day, French tradition is to stick a paper fish on someone's back without them noticing.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Quebec"
+                  },
+                  {
+                      "text":  "The snowy owl has been Quebec's official bird since 1987.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Quebec"
+                  },
+                  {
+                      "text":  "Quebec City is the only fortified city in North America north of Mexico.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Quebec"
+                  },
+                  {
+                      "text":  "The Réveillon is a big late-night feast held in Quebec on Christmas Eve and New Year's Eve.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Quebec"
+                  },
+                  {
+                      "text":  "Quebec folk music makes use of the fiddle, spoons, jaw harp, harmonica and accordion.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Quebec"
+                  },
+                  {
+                      "text":  "Ti-Jean is the hero of many old Quebec folk tales, an ordinary country fellow adapted from European stories.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Quebec"
+                  },
+                  {
+                      "text":  "Most stop signs in Quebec say \"arrêt\" rather than \"stop\".",
+                      "source":  "https://en.wikipedia.org/wiki/Quebec_French"
                   }
               ]
 },
@@ -2916,6 +4068,934 @@ const CONTENT = {
                       "lang":  "es-ES",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A barriga llena, corazón contento.",
+                      "meaning":  "Full belly, happy heart.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_barriga_llena,_coraz%C3%B3n_contento"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A buen entendedor, pocas palabras bastan.",
+                      "meaning":  "A word to the wise is enough.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_buen_entendedor,_pocas_palabras_bastan"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A buen hambre no hay pan duro.",
+                      "meaning":  "To a good appetite no bread is stale: hunger is the best sauce.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_buen_hambre_no_hay_pan_duro"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A caballo regalado no le mires el diente.",
+                      "meaning":  "Don't look a gift horse in the mouth.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_caballo_regalado_no_le_mires_el_diente"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A falta de pan, buenas son tortas.",
+                      "meaning":  "If there's no bread, flat cakes will do.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_falta_de_pan,_buenas_son_tortas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A grandes males, grandes remedios.",
+                      "meaning":  "Desperate times call for desperate measures.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_grandes_males,_grandes_remedios"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A la tercera va la vencida.",
+                      "meaning":  "Third time's the charm.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_la_tercera_va_la_vencida"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A nadie le amarga un dulce.",
+                      "meaning":  "Nobody finds a sweet bitter: everyone likes a treat.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_nadie_le_amarga_un_dulce"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A palabras necias, oídos sordos.",
+                      "meaning":  "To foolish words, deaf ears.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_palabras_necias,_o%C3%ADdos_sordos"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A perro flaco, todo son pulgas.",
+                      "meaning":  "A thin dog is all fleas: troubles pile on the unlucky.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_perro_flaco,_todo_son_pulgas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A quien madruga, Dios le ayuda.",
+                      "meaning":  "God helps those who rise early.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_quien_madruga,_Dios_le_ayuda"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A río revuelto, ganancia de pescadores.",
+                      "meaning":  "Troubled waters are good for fishermen: some people profit from confusion.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_r%C3%ADo_revuelto,_ganancia_de_pescadores"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A todo cerdo le llega su San Martín.",
+                      "meaning":  "Every pig gets its St Martin's Day: everyone gets their comeuppance.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_todo_cerdo_le_llega_su_San_Mart%C3%ADn"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Agua pasada no mueve molino.",
+                      "meaning":  "Water that has passed doesn't turn the mill: let bygones be bygones.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/agua_pasada_no_mueve_molino"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Agua que no has de beber, déjala correr.",
+                      "meaning":  "If you won't drink the water, let it run: mind your own business.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/agua_que_no_has_de_beber,_d%C3%A9jala_correr"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Al hierro caliente batir de repente.",
+                      "meaning":  "Strike while the iron is hot.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/al_hierro_caliente_batir_de_repente"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Al que no habla, Dios no lo oye.",
+                      "meaning":  "God doesn't hear those who don't speak: speak up if you want something.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/al_que_no_habla,_Dios_no_lo_oye"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Allá donde fueres, haz lo que vieres.",
+                      "meaning":  "Wherever you go, do as you see others do.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/all%C3%A1_donde_fueres,_haz_lo_que_vieres"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Amor con amor se paga.",
+                      "meaning":  "Love is repaid with love.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/amor_con_amor_se_paga"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Aunque la mona se vista de seda, mona se queda.",
+                      "meaning":  "Dress a monkey in silk and it's still a monkey.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/aunque_la_mona_se_vista_de_seda,_mona_se_queda"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cada maestrillo tiene su librillo.",
+                      "meaning":  "Every teacher has their own little book: everyone has their own way of doing things.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cada_maestrillo_tiene_su_librillo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Consejos vendo y para mí no tengo.",
+                      "meaning":  "I sell advice but keep none for myself: do as I say, not as I do.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/consejos_vendo_y_para_m%C3%AD_no_tengo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cuando el gato no está, los ratones bailan.",
+                      "meaning":  "When the cat's away, the mice dance.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cuando_el_gato_no_est%C3%A1,_los_ratones_bailan"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cuando el río suena, agua lleva.",
+                      "meaning":  "If the river makes noise, it's carrying water: there's no smoke without fire.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cuando_el_r%C3%ADo_suena,_agua_lleva"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cuatro ojos ven más que dos.",
+                      "meaning":  "Four eyes see more than two.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cuatro_ojos_ven_m%C3%A1s_que_dos"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "De tal palo, tal astilla.",
+                      "meaning":  "A chip off the old block.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/de_tal_palo,_tal_astilla"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Del árbol caído todos hacen leña.",
+                      "meaning":  "Everyone makes firewood from a fallen tree: people take advantage when you're down.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/del_%C3%A1rbol_ca%C3%ADdo_todos_hacen_le%C3%B1a"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Del dicho al hecho hay mucho trecho.",
+                      "meaning":  "Easier said than done.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/del_dicho_al_hecho_hay_mucho_trecho"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Dime con quién andas, y te diré quién eres.",
+                      "meaning":  "Tell me who you go around with and I'll tell you who you are.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dime_con_qui%C3%A9n_andas,_y_te_dir%C3%A9_qui%C3%A9n_eres"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Donde hubo fuego, cenizas quedan.",
+                      "meaning":  "Where there was fire, ashes remain.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/donde_hubo_fuego,_cenizas_quedan"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "El hábito no hace al monje.",
+                      "meaning":  "The habit doesn't make the monk: don't judge by appearances.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/el_h%C3%A1bito_no_hace_al_monje"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "El ojo del amo engorda al caballo.",
+                      "meaning":  "The master's eye fattens the horse: keep a close watch on your business.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/el_ojo_del_amo_engorda_al_caballo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "El que la sigue la consigue.",
+                      "meaning":  "Keep at it and you'll get it.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/el_que_la_sigue_la_consigue"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "El tiempo es oro.",
+                      "meaning":  "Time is money. Literally, \"time is gold\".",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/el_tiempo_es_oro"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "En abril aguas mil.",
+                      "meaning":  "April brings plenty of rain.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/en_abril_aguas_mil"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "En boca cerrada no entran moscas.",
+                      "meaning":  "Flies don't get into a closed mouth: sometimes it's better to say nothing.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/en_boca_cerrada_no_entran_moscas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "En casa de herrero, cuchillo de palo.",
+                      "meaning":  "In the blacksmith's house, a wooden knife: experts neglect their own needs.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/en_casa_de_herrero,_cuchillo_de_palo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "En la variedad está el gusto.",
+                      "meaning":  "Variety is the spice of life.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/en_la_variedad_est%C3%A1_el_gusto"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Escoba nueva barre bien.",
+                      "meaning":  "A new broom sweeps clean.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/escoba_nueva_barre_bien"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gato escaldado del agua fría huye.",
+                      "meaning":  "A scalded cat runs from cold water: once bitten, twice shy.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gato_escaldado_del_agua_fr%C3%ADa_huye"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Genio y figura hasta la sepultura.",
+                      "meaning":  "People don't change, right to the grave.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/genio_y_figura_hasta_la_sepultura"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Hombre prevenido vale por dos.",
+                      "meaning":  "Forewarned is forearmed.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hombre_prevenido_vale_por_dos"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La avaricia rompe el saco.",
+                      "meaning":  "Greed breaks the sack: grasp all, lose all.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_avaricia_rompe_el_saco"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La cabra siempre tira al monte.",
+                      "meaning":  "The goat always heads for the hills: a leopard can't change its spots.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_cabra_siempre_tira_al_monte"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La esperanza es la última que muere.",
+                      "meaning":  "Hope is the last thing to die.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_esperanza_es_la_%C3%BAltima_que_muere"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La paciencia es la madre de la ciencia.",
+                      "meaning":  "Patience is the mother of knowledge.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_paciencia_es_la_madre_de_la_ciencia"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La unión hace la fuerza.",
+                      "meaning":  "Unity is strength.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_uni%C3%B3n_hace_la_fuerza"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Las apariencias engañan.",
+                      "meaning":  "Looks can be deceiving.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/las_apariencias_enga%C3%B1an"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Las mentiras tienen patas cortas.",
+                      "meaning":  "Lies have short legs: they don't get far.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/las_mentiras_tienen_patas_cortas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Las paredes oyen.",
+                      "meaning":  "Walls have ears.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/las_paredes_oyen"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Lo barato sale caro.",
+                      "meaning":  "Cheap things turn out expensive.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/lo_barato_sale_caro"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Lo bueno, si breve, dos veces bueno.",
+                      "meaning":  "A good thing is twice as good if it's short.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/lo_bueno,_si_breve,_dos_veces_bueno"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Lo que natura no da, Salamanca no presta.",
+                      "meaning":  "What nature doesn't give, Salamanca can't lend: talent can't be taught.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/lo_que_natura_no_da,_Salamanca_no_presta"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mañana será otro día.",
+                      "meaning":  "Tomorrow is another day.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ma%C3%B1ana_ser%C3%A1_otro_d%C3%ADa"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Más sabe el diablo por viejo que por diablo.",
+                      "meaning":  "The devil knows more from being old than from being the devil: wisdom comes with age.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%C3%A1s_sabe_el_diablo_por_viejo_que_por_diablo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Más vale malo conocido que bueno por conocer.",
+                      "meaning":  "Better the devil you know.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%C3%A1s_vale_malo_conocido_que_bueno_por_conocer"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Más vale pájaro en mano que ciento volando.",
+                      "meaning":  "A bird in the hand is worth a hundred flying.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%C3%A1s_vale_p%C3%A1jaro_en_mano_que_ciento_volando"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Más vale prevenir que curar.",
+                      "meaning":  "Prevention is better than cure.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%C3%A1s_vale_prevenir_que_curar"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Más vale solo que mal acompañado.",
+                      "meaning":  "Better alone than in bad company.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%C3%A1s_vale_solo_que_mal_acompa%C3%B1ado"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nadie da duros a pesetas.",
+                      "meaning":  "Nobody gives five pesetas for one: you don't get something for nothing.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nadie_da_duros_a_pesetas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No es oro todo lo que reluce.",
+                      "meaning":  "All that glitters is not gold.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/no_es_oro_todo_lo_que_reluce"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No hay mal que por bien no venga.",
+                      "meaning":  "Every cloud has a silver lining.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/no_hay_mal_que_por_bien_no_venga"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No hay rosa sin espina.",
+                      "meaning":  "Every rose has its thorn.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/no_hay_rosa_sin_espina"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No por mucho madrugar, amanece más temprano.",
+                      "meaning":  "Getting up early won't make the sun rise sooner: things happen in their own time.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/no_por_mucho_madrugar,_amanece_m%C3%A1s_temprano"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No se ganó Zamora en una hora.",
+                      "meaning":  "Zamora wasn't won in an hour: great things take time.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/no_se_gan%C3%B3_Zamora_en_una_hora"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No te acostarás sin saber una cosa más.",
+                      "meaning":  "You learn something new every day.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/no_te_acostar%C3%A1s_sin_saber_una_cosa_m%C3%A1s"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nunca llueve a gusto de todos.",
+                      "meaning":  "The rain never pleases everybody.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nunca_llueve_a_gusto_de_todos"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ojos que no ven, corazón que no siente.",
+                      "meaning":  "What the eyes don't see, the heart doesn't feel.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ojos_que_no_ven,_coraz%C3%B3n_que_no_siente"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Perro ladrador, poco mordedor.",
+                      "meaning":  "A dog that barks a lot seldom bites.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/perro_ladrador,_poco_mordedor"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Por la boca muere el pez.",
+                      "meaning":  "The fish dies by its mouth: careless words can hurt you.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/por_la_boca_muere_el_pez"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Querer es poder.",
+                      "meaning":  "Where there's a will, there's a way.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/querer_es_poder"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quien a buen árbol se arrima, buena sombra le cobija.",
+                      "meaning":  "Lean on a good tree and you get good shade: it helps to have good connections.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quien_a_buen_%C3%A1rbol_se_arrima,_buena_sombra_le_cobija"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quien algo quiere, algo le cuesta.",
+                      "meaning":  "No pain, no gain.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quien_algo_quiere,_algo_le_cuesta"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quien calla, otorga.",
+                      "meaning":  "Silence gives consent.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quien_calla,_otorga"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quien mucho abarca, poco aprieta.",
+                      "meaning":  "Take on too much and you'll hold on to little.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quien_mucho_abarca,_poco_aprieta"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quien va a Sevilla pierde su silla.",
+                      "meaning":  "Go to Seville and you lose your seat: leave your place and someone takes it.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quien_va_a_Sevilla_pierde_su_silla"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Rectificar es de sabios.",
+                      "meaning":  "It is wise to admit and correct your mistakes.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/rectificar_es_de_sabios"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Sobre gustos no hay nada escrito.",
+                      "meaning":  "There's no accounting for taste.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sobre_gustos_no_hay_nada_escrito"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Todos los caminos llevan a Roma.",
+                      "meaning":  "All roads lead to Rome.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/todos_los_caminos_llevan_a_Roma"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Un clavo saca otro clavo.",
+                      "meaning":  "One nail drives out another.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/un_clavo_saca_otro_clavo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Un grano no hace granero, pero ayuda al compañero.",
+                      "meaning":  "One grain doesn't fill a barn, but it helps the others: every little helps.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/un_grano_no_hace_granero,_pero_ayuda_al_compa%C3%B1ero"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Una golondrina no hace verano.",
+                      "meaning":  "One swallow doesn't make a summer.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/una_golondrina_no_hace_verano"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Buenas!",
+                      "meaning":  "Hi! Works at any time of day.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/buenas"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Muy buenas!",
+                      "meaning":  "Hello! Works at any time of day.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/muy_buenas"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¿Qué tal?",
+                      "meaning":  "How are you? What's up?",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/qu%C3%A9_tal"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¿Cómo andas?",
+                      "meaning":  "How's it going?",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c%C3%B3mo_andas"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¿Qué pasa, calabaza?",
+                      "meaning":  "What's up, buttercup? A joking rhyme; \"calabaza\" is a pumpkin.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/qu%C3%A9_pasa,_calabaza"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¿Diga?",
+                      "meaning":  "Hello? Used when answering the phone.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/diga"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Encantado / Encantada",
+                      "meaning":  "Nice to meet you, said by a man / a woman.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¿Cómo está usted?",
+                      "meaning":  "How are you? (formal)",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hasta mañana.",
+                      "meaning":  "See you tomorrow.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hasta_ma%C3%B1ana"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hasta la próxima.",
+                      "meaning":  "See you next time.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hasta_la_pr%C3%B3xima"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hasta la vista.",
+                      "meaning":  "Until next time.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hasta_la_vista"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Nos vemos!",
+                      "meaning":  "See you!",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nos_vemos"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Chao!",
+                      "meaning":  "Bye!",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chao"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Feliz cumpleaños!",
+                      "meaning":  "Happy birthday!",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/feliz_cumplea%C3%B1os"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Feliz año nuevo!",
+                      "meaning":  "Happy New Year!",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/feliz_a%C3%B1o_nuevo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Muy bien, gracias.",
+                      "meaning":  "Very well, thank you.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mucho gusto.",
+                      "meaning":  "It's a pleasure to meet you.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¿Cómo te llamas?",
+                      "meaning":  "What is your name?",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Disculpe.",
+                      "meaning":  "Excuse me, to get someone's attention.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Perdone.",
+                      "meaning":  "Excuse me, to apologize.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¿Hablas inglés?",
+                      "meaning":  "Do you speak English?",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "No entiendo.",
+                      "meaning":  "I don't understand.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¿Dónde están los aseos?",
+                      "meaning":  "Where are the toilets? (used in Spain)",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¡Socorro!",
+                      "meaning":  "Help!",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Déjame en paz.",
+                      "meaning":  "Leave me alone.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Es una emergencia.",
+                      "meaning":  "It's an emergency.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Estoy perdido/a.",
+                      "meaning":  "I'm lost.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Todo recto",
+                      "meaning":  "Straight ahead.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hoy",
+                      "meaning":  "Today.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mañana",
+                      "meaning":  "Tomorrow, or morning.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "La semana que viene",
+                      "meaning":  "Next week.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Un día es un día.",
+                      "meaning":  "Just this once! Said when making an exception to treat yourself.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/un_d%C3%ADa_es_un_d%C3%ADa"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Más se perdió en Cuba.",
+                      "meaning":  "It could be worse.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%C3%A1s_se_perdi%C3%B3_en_Cuba"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Un billete de ida y vuelta",
+                      "meaning":  "A return ticket.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
                   }
               ],
     "facts":  [
@@ -2950,6 +5030,182 @@ const CONTENT = {
                   {
                       "text":  "Locals appreciate visitors who try a few words such as \"buenos días\" and \"gracias\".",
                       "source":  "https://en.wikivoyage.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Spain is the world's largest producer of olive oil.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "In cities such as Granada, Almería and León, bars often serve a free tapa with your drink.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Spain"
+                  },
+                  {
+                      "text":  "Pamplona celebrates the festival of San Fermín every July.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Spain"
+                  },
+                  {
+                      "text":  "Don Quixote by Miguel de Cervantes came out in two volumes, ten years apart.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Spain"
+                  },
+                  {
+                      "text":  "The picaresque novel, about the life of a rogue, began with the Spanish book Lazarillo de Tormes.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Spain"
+                  },
+                  {
+                      "text":  "Flamenco comes from southern Spain and was developed mostly by Romani people.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Spain"
+                  },
+                  {
+                      "text":  "Luis Buñuel was the first Spanish filmmaker to win worldwide recognition.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Spain"
+                  },
+                  {
+                      "text":  "Sobremesa is the time spent chatting at the table after a meal.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Lunch in Spain usually starts around 2:00 or 2:30 in the afternoon.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "La merienda is a snack at about six in the evening, to bridge the gap between lunch and dinner.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Spaniards argue passionately over whether a Spanish omelette should contain onion.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Chocolate was first mixed with sugar in Spain, to soften its bitterness.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "The cookbook 1080 recetas de cocina has been one of Spain's best-selling books ever, behind only Don Quixote and the Bible.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Asturian cider is poured from high above the glass, usually from over the server's head.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Cabrales is a strong blue cheese from near the Picos de Europa mountains.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Fabada, a bean dish, is one of the best-known foods of Asturias.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Escabeche, a way of preserving food in vinegar, was introduced by the Moors.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "In some regions \"almuerzo\" means a mid-morning snack rather than lunch.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Paella's rice and saffron were probably popularized in the days of Al-Andalus.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Tortilla de patatas only became possible after potatoes arrived from the Americas.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Gazpacho is a cold vegetable soup eaten all over Spain.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "The Canary Islands serve fish with green mojo sauce, made from coriander or parsley.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Calçots and escalivada, a dish of roasted vegetables, are among Catalonia's best-known vegetable dishes.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Ensaïmada is a popular dessert in the Balearic Islands.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "Churros, magdalenas and toast are all common breakfast foods in Spain.",
+                      "source":  "https://en.wikipedia.org/wiki/Spanish_cuisine"
+                  },
+                  {
+                      "text":  "The ancient writer Strabo called Spain the \"land of the rabbits\".",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Teide, a volcano on Tenerife, is Spain's highest mountain.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Mulhacén, in the Sierra Nevada, is the highest peak on the Iberian Peninsula.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "The Spanish town of Llívia is completely surrounded by France.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Spain has eleven major islands, each with its own governing body.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Spain has about 7,600 species of vascular plants, the most of any European country.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Spain has more than 17 billion trees.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Spain was the second most visited country in the world in 2024, after France.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Spain's high-speed rail network is the longest in Europe and second only to China's.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Spain's men won the football World Cup in 2010 and 2026, and the women won theirs in 2023.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "The World Tourism Organization has its headquarters in Madrid.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "The oldest paintings in the Altamira cave were made over 35,000 years ago.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "The guitar originated in Spain.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Barcelona hosted the 1992 Summer Olympics, which boosted interest in sport across the country.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Spain has 50 UNESCO World Heritage Sites, the fifth most of any country.",
+                      "source":  "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Spain"
+                  },
+                  {
+                      "text":  "Spain's first World Heritage Sites included the Alhambra, Burgos Cathedral and Barcelona's Park Güell.",
+                      "source":  "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Spain"
+                  },
+                  {
+                      "text":  "Mainland Spain is mountainous, and its heart is a vast high plateau called the Meseta Central.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Aranese, a form of Occitan, is an official language in Catalonia.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Picasso, Dalí, Miró and Juan Gris were all Spanish painters.",
+                      "source":  "https://en.wikipedia.org/wiki/Spain"
                   }
               ]
 },
@@ -4528,6 +6784,950 @@ const CONTENT = {
                       "lang":  "fr-FR",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "À bon chat, bon rat.",
+                      "meaning":  "To a good cat, a good rat: opponents who are well matched.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_bon_chat,_bon_rat"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "À chaque jour suffit sa peine.",
+                      "meaning":  "Each day has enough trouble of its own.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_chaque_jour_suffit_sa_peine"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "À cheval donné on ne regarde pas les dents.",
+                      "meaning":  "Don't look a gift horse in the mouth.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_cheval_donn%C3%A9_on_ne_regarde_pas_les_dents"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "À cœur vaillant rien d'impossible.",
+                      "meaning":  "To a brave heart nothing is impossible.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_c%C5%93ur_vaillant_rien_d'impossible"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "À la guerre comme à la guerre.",
+                      "meaning":  "You have to make do with what you have.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_la_guerre_comme_%C3%A0_la_guerre"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "À quelque chose malheur est bon.",
+                      "meaning":  "Every cloud has a silver lining.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_quelque_chose_malheur_est_bon"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "À Rome, fais comme les Romains.",
+                      "meaning":  "When in Rome, do as the Romans do.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_Rome,_fais_comme_les_Romains"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Après l'effort, le réconfort.",
+                      "meaning":  "After effort comes comfort.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/apr%C3%A8s_l'effort,_le_r%C3%A9confort"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Au royaume des aveugles, les borgnes sont rois.",
+                      "meaning":  "In the land of the blind, the one-eyed man is king.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/au_royaume_des_aveugles,_les_borgnes_sont_rois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Autres temps, autres mœurs.",
+                      "meaning":  "Other times, other customs.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/autres_temps,_autres_m%C5%93urs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Aux grands maux, les grands remèdes.",
+                      "meaning":  "Desperate times call for desperate measures.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/aux_grands_maux_les_grands_rem%C3%A8des"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Avec des si on mettrait Paris en bouteille.",
+                      "meaning":  "With enough \"ifs\" you could put Paris in a bottle: wishing changes nothing.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/avec_des_si_on_mettrait_Paris_en_bouteille"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bien mal acquis ne profite jamais.",
+                      "meaning":  "Ill-gotten gains never prosper.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bien_mal_acquis_ne_profite_jamais"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ce n'est pas à un vieux singe qu'on apprend à faire des grimaces.",
+                      "meaning":  "You can't teach an old monkey to pull faces: experience knows best.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ce_n'est_pas_%C3%A0_un_vieux_singe_qu'on_apprend_%C3%A0_faire_des_grimaces"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "C'est au fruit que l'on connaît l'arbre.",
+                      "meaning":  "You know the tree by its fruit.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c'est_au_fruit_que_l'on_conna%C3%AEt_l'arbre"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "C'est dans le besoin qu'on reconnaît ses vrais amis.",
+                      "meaning":  "A friend in need is a friend indeed.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c'est_dans_le_besoin_qu'on_reconna%C3%AEt_ses_vrais_amis"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "C'est dans les vieux pots qu'on fait la meilleure soupe.",
+                      "meaning":  "The best soup is made in old pots: tried and tested ways are best.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c'est_dans_les_vieux_pots_qu'on_fait_la_meilleure_soupe"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "C'est l'intention qui compte.",
+                      "meaning":  "It's the thought that counts.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c'est_l'intention_qui_compte"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chacun son métier, les vaches seront bien gardées.",
+                      "meaning":  "If everyone sticks to their own trade, the cows will be well looked after.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chacun_son_m%C3%A9tier,_les_vaches_seront_bien_gard%C3%A9es"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chaque chose en son temps.",
+                      "meaning":  "Everything in its own time.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chaque_chose_en_son_temps"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Charbonnier est maître chez soi.",
+                      "meaning":  "Even a charcoal burner is master in his own home.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/charbonnier_est_ma%C3%AEtre_chez_soi"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Charité bien ordonnée commence par soi-même.",
+                      "meaning":  "Charity begins at home.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/charit%C3%A9_bien_ordonn%C3%A9e_commence_par_soi-m%C3%AAme"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chassez le naturel, il revient au galop.",
+                      "meaning":  "Chase away your nature and it gallops back: a leopard can't change its spots.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chassez_le_naturel,_il_revient_au_galop"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chien qui aboie ne mord pas.",
+                      "meaning":  "A barking dog doesn't bite.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chien_qui_aboie_ne_mord_pas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Choisir, c'est renoncer.",
+                      "meaning":  "To choose is to give something up.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/choisir_c'est_renoncer"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chose promise, chose due.",
+                      "meaning":  "A promise is a promise.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chose_promise,_chose_due"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Comme on fait son lit, on se couche.",
+                      "meaning":  "As you make your bed, so you must lie in it.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/comme_on_fait_son_lit_on_se_couche"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Comparaison n'est pas raison.",
+                      "meaning":  "Comparisons don't prove anything.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/comparaison_n'est_pas_raison"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Demain est un autre jour.",
+                      "meaning":  "Tomorrow is another day.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/demain_est_un_autre_jour"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Des goûts et des couleurs, on ne discute pas.",
+                      "meaning":  "There's no accounting for taste.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/des_go%C3%BBts_et_des_couleurs,_on_ne_discute_pas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "En avril ne te découvre pas d'un fil, en mai fais ce qu'il te plaît.",
+                      "meaning":  "In April don't take off a thread; in May do as you please.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/en_avril_ne_te_d%C3%A9couvre_pas_d'un_fil,_en_mai_fais_ce_qu'il_te_pla%C3%AEt"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Entre deux maux, il faut choisir le moindre.",
+                      "meaning":  "Choose the lesser of two evils.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/entre_deux_maux,_il_faut_choisir_le_moindre"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Faute avouée est à moitié pardonnée.",
+                      "meaning":  "A fault confessed is half forgiven.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/faute_avou%C3%A9e_est_%C3%A0_moiti%C3%A9_pardonn%C3%A9e"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Faute de grives on mange des merles.",
+                      "meaning":  "For lack of thrushes you eat blackbirds: beggars can't be choosers.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/faute_de_grives_on_mange_des_merles"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il faut de tout pour faire un monde.",
+                      "meaning":  "It takes all sorts to make a world.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_faut_de_tout_pour_faire_un_monde"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il faut se méfier de l'eau qui dort.",
+                      "meaning":  "Beware of still water: still waters run deep.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_faut_se_m%C3%A9fier_de_l'eau_qui_dort"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il ne faut pas dire, fontaine, je ne boirai pas de ton eau.",
+                      "meaning":  "Never say never. Literally, don't tell the fountain you won't drink its water.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_ne_faut_pas_dire,_fontaine,_je_ne_boirai_pas_de_ton_eau"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il n'y a que le premier pas qui coûte.",
+                      "meaning":  "The first step is the hardest.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_n'y_a_que_le_premier_pas_qui_co%C3%BBte"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il n'y a pas de sot métier.",
+                      "meaning":  "No honest job is beneath anyone.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_n'y_a_pas_de_sot_m%C3%A9tier"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il y a loin de la coupe aux lèvres.",
+                      "meaning":  "There's many a slip between cup and lip.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_y_a_loin_de_la_coupe_aux_l%C3%A8vres"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il y a un temps pour tout.",
+                      "meaning":  "There is a time for everything.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_y_a_un_temps_pour_tout"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Impossible n'est pas français.",
+                      "meaning":  "\"Impossible\" isn't French: nothing is impossible.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/impossible_n'est_pas_fran%C3%A7ais"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Jamais deux sans trois.",
+                      "meaning":  "Things always come in threes.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/jamais_deux_sans_trois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La faim fait sortir le loup du bois.",
+                      "meaning":  "Hunger drives the wolf out of the woods.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_faim_fait_sortir_le_loup_du_bois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La fortune sourit aux audacieux.",
+                      "meaning":  "Fortune favours the bold.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_fortune_sourit_aux_audacieux"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La nuit porte conseil.",
+                      "meaning":  "Sleep on it.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_nuit_porte_conseil"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La nuit, tous les chats sont gris.",
+                      "meaning":  "At night all cats are grey.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_nuit,_tous_les_chats_sont_gris"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La parole est d'argent, le silence est d'or.",
+                      "meaning":  "Speech is silver, silence is golden.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_parole_est_d'argent,_le_silence_est_d'or"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La vérité sort de la bouche des enfants.",
+                      "meaning":  "Truth comes out of the mouths of children.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_v%C3%A9rit%C3%A9_sort_de_la_bouche_des_enfants"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "L'argent ne fait pas le bonheur.",
+                      "meaning":  "Money can't buy happiness.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/l'argent_ne_fait_pas_le_bonheur"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "L'avenir appartient à ceux qui se lèvent tôt.",
+                      "meaning":  "The future belongs to those who get up early.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/l'avenir_appartient_%C3%A0_ceux_qui_se_l%C3%A8vent_t%C3%B4t"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Le mieux est l'ennemi du bien.",
+                      "meaning":  "The better is the enemy of the good.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/le_mieux_est_l'ennemi_du_bien"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Les bons comptes font les bons amis.",
+                      "meaning":  "Debts paid keep friends friendly.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/les_bons_comptes_font_les_bons_amis"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Les chiens ne font pas des chats.",
+                      "meaning":  "Dogs don't have kittens: the apple doesn't fall far from the tree.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/les_chiens_ne_font_pas_des_chats"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Les cordonniers sont toujours les plus mal chaussés.",
+                      "meaning":  "Shoemakers are always the worst shod.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/les_cordonniers_sont_toujours_les_plus_mal_chauss%C3%A9s"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Les murs ont des oreilles.",
+                      "meaning":  "Walls have ears.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/les_murs_ont_des_oreilles"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Les petits ruisseaux font les grandes rivières.",
+                      "meaning":  "Small streams make big rivers: little things add up.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/les_petits_ruisseaux_font_les_grandes_rivi%C3%A8res"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "L'habit ne fait pas le moine.",
+                      "meaning":  "The robe doesn't make the monk: don't judge by appearances.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/l'habit_ne_fait_pas_le_moine"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "L'union fait la force.",
+                      "meaning":  "There is strength in numbers.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/l'union_fait_la_force"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mariage pluvieux, mariage heureux.",
+                      "meaning":  "Rain on a wedding day brings good luck.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mariage_pluvieux,_mariage_heureux"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mieux vaut prévenir que guérir.",
+                      "meaning":  "Prevention is better than cure.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mieux_vaut_pr%C3%A9venir_que_gu%C3%A9rir"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Noël au balcon, Pâques au tison.",
+                      "meaning":  "A warm Christmas means a cold Easter.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/No%C3%ABl_au_balcon,_P%C3%A2ques_au_tison"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "On ne fait pas d'omelette sans casser des œufs.",
+                      "meaning":  "You can't make an omelette without breaking eggs.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/on_ne_fait_pas_d'omelette_sans_casser_des_%C5%93ufs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Paris ne s'est pas fait en un jour.",
+                      "meaning":  "Rome wasn't built in a day.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Paris_ne_s'est_pas_fait_en_un_jour"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Pas de nouvelles, bonnes nouvelles.",
+                      "meaning":  "No news is good news.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pas_de_nouvelles,_bonnes_nouvelles"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Petit à petit, l'oiseau fait son nid.",
+                      "meaning":  "Little by little the bird builds its nest.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/petit_%C3%A0_petit,_l'oiseau_fait_son_nid"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Pierre qui roule n'amasse pas mousse.",
+                      "meaning":  "A rolling stone gathers no moss.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pierre_qui_roule_n'amasse_pas_mousse"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Plus on est de fous, plus on rit.",
+                      "meaning":  "The more the merrier.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/plus_on_est_de_fous,_plus_on_rit"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quand le chat n'est pas là, les souris dansent.",
+                      "meaning":  "When the cat's away, the mice dance.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quand_le_chat_n'est_pas_l%C3%A0,_les_souris_dansent"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Qui va à la chasse perd sa place.",
+                      "meaning":  "Leave your seat and you lose it.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/qui_va_%C3%A0_la_chasse_perd_sa_place"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Qui vivra verra.",
+                      "meaning":  "Time will tell.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/qui_vivra_verra"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Rira bien qui rira le dernier.",
+                      "meaning":  "He who laughs last laughs best.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/rira_bien_qui_rira_le_dernier"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tous les chemins mènent à Rome.",
+                      "meaning":  "All roads lead to Rome.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tous_les_chemins_m%C3%A8nent_%C3%A0_Rome"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tout ce qui brille n'est pas or.",
+                      "meaning":  "All that glitters is not gold.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tout_ce_qui_brille_n'est_pas_or"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Un tiens vaut mieux que deux tu l'auras.",
+                      "meaning":  "One thing in hand is better than two promised.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/un_tiens_vaut_mieux_que_deux_tu_l'auras"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Une hirondelle ne fait pas le printemps.",
+                      "meaning":  "One swallow doesn't make a spring.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/une_hirondelle_ne_fait_pas_le_printemps"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Coucou !",
+                      "meaning":  "Hey there! Used with friends and family.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/coucou"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Allô ?",
+                      "meaning":  "Hello? Used when answering the phone.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/all%C3%B4"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Rebonjour !",
+                      "meaning":  "Hello again!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/rebonjour"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ça gaze ?",
+                      "meaning":  "How's things? (informal)",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A7a_gaze"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Comment ça va ?",
+                      "meaning":  "How are you?",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bienvenue !",
+                      "meaning":  "Welcome!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bienvenue"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "À bientôt !",
+                      "meaning":  "See you soon!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_bient%C3%B4t"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "À plus tard.",
+                      "meaning":  "See you later.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_plus_tard"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "À plus !",
+                      "meaning":  "See you! (informal)",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_plus"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "À la revoyure !",
+                      "meaning":  "See you! (informal)",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_la_revoyure"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "À un de ces quatre !",
+                      "meaning":  "See you one of these days! (informal)",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_un_de_ces_quatre"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bonne journée !",
+                      "meaning":  "Have a nice day!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bonne_journ%C3%A9e"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bonne soirée !",
+                      "meaning":  "Have a good evening!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bonne_soir%C3%A9e"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bonne après-midi !",
+                      "meaning":  "Have a good afternoon!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bonne_apr%C3%A8s-midi"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bon vent !",
+                      "meaning":  "Safe journey! It can also mean \"good riddance\".",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bon_vent"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bon voyage !",
+                      "meaning":  "Have a good trip!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bon_voyage"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bonne année !",
+                      "meaning":  "Happy New Year!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bonne_ann%C3%A9e"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Joyeux Noël !",
+                      "meaning":  "Merry Christmas!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/joyeux_No%C3%ABl"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Joyeux anniversaire !",
+                      "meaning":  "Happy birthday!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bonnes vacances !",
+                      "meaning":  "Enjoy your holiday!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bonnes fêtes !",
+                      "meaning":  "Happy holidays!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Faites de beaux rêves.",
+                      "meaning":  "Sweet dreams.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Le devoir m'appelle.",
+                      "meaning":  "Duty calls, I have to go.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/le_devoir_m'appelle"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bien, merci.",
+                      "meaning":  "Fine, thank you.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Comment vous appelez-vous ?",
+                      "meaning":  "What is your name? (formal)",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "S'il te plaît.",
+                      "meaning":  "Please. (informal)",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Je suis désolé(e).",
+                      "meaning":  "I'm sorry.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Parlez-vous anglais ?",
+                      "meaning":  "Do you speak English?",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Attention !",
+                      "meaning":  "Look out!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Au secours !",
+                      "meaning":  "Help!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Où sont les toilettes ?",
+                      "meaning":  "Where is the toilet?",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Qu'est-ce que c'est ?",
+                      "meaning":  "What is it?",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Quelle heure est-il ?",
+                      "meaning":  "What time is it?",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Comment ça s'écrit ?",
+                      "meaning":  "How is that spelt?",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "C'est urgent !",
+                      "meaning":  "It's an emergency!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Je me suis perdu(e).",
+                      "meaning":  "I'm lost.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Laissez-moi tranquille !",
+                      "meaning":  "Leave me alone!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "La rentrée",
+                      "meaning":  "The start of the school year.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bon marché",
+                      "meaning":  "Cheap.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Aujourd'hui",
+                      "meaning":  "Today.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Le week-end",
+                      "meaning":  "The weekend.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "La semaine prochaine",
+                      "meaning":  "Next week.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
                   }
               ],
     "facts":  [
@@ -4562,6 +7762,182 @@ const CONTENT = {
                   {
                       "text":  "The Assumption, in mid-August, is a public holiday.",
                       "source":  "https://en.wikivoyage.org/wiki/France"
+                  },
+                  {
+                      "text":  "Mont Blanc, in the Alps, is the highest point in Western Europe, at about 4,810 metres.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Metropolitan France is the largest country in the European Union by area.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Thanks to its overseas territories, France has the second-largest maritime economic zone in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The Louvre is the most visited art museum in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The Musée de l'Orangerie in Paris is home to eight huge Water Lilies murals by Claude Monet.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "France is the world's top tourist destination, with 102 million foreign visitors in 2025.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The Académie française has watched over the French language since 1635, but its advice has no legal force.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "France was one of the first countries to create an environment ministry, in 1971.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Gothic architecture was born in the Paris region. It was originally called Opus Francigenum, \"French work\".",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "French kings were crowned in the Gothic cathedral of Reims.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The name France comes from the Latin Francia, the realm of the Franks.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "French forests hold more than 140 species of trees.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Over 200 French gardens carry the official \"Remarkable Gardens\" label.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "An association called Les Plus Beaux Villages de France promotes the country's prettiest villages.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Disneyland Paris is the most popular theme park in Europe.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The Nouvelle Vague, or New Wave, a film movement of the late 1950s and 1960s, began in France.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The Canal du Midi links up with the Garonne river to join the Mediterranean to the Atlantic.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Corsica is the largest of metropolitan France's coastal islands.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The brothers Auguste and Louis Lumière are credited with creating cinema in 1895.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Cannes hosts one of the world's most important film festivals.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Reviving the Olympic Games was the idea of a Frenchman, Baron Pierre de Coubertin.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Paris hosted the second modern Olympic Games in 1900.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Chamonix, in the French Alps, hosted a Winter Olympics in 1924.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The 24 Hours of Le Mans car race has been held since 1923.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Pétanque is among the popular sports in France, along with football, judo, tennis and rugby.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Before his famous tower, Gustave Eiffel was known for bridges such as the Garabit viaduct.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Through French Guiana, France shares borders with Brazil and Suriname in South America.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The Michelin Guide, which awards stars to restaurants, is a French publication.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The caves of the Dordogne, including Lascaux, are famous for their prehistoric paintings.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The French countryside at its most traditional is called \"la France profonde\", or \"deep France\".",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_France"
+                  },
+                  {
+                      "text":  "France's first modern Minister of Culture, appointed in 1959, was the novelist André Malraux.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_France"
+                  },
+                  {
+                      "text":  "French school pupils are expected to learn at least two foreign languages.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_France"
+                  },
+                  {
+                      "text":  "UNESCO added French gastronomy to its list of intangible cultural heritage in 2010.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "At medieval banquets, a roast peacock or swan might be served sewn back into its own feathers.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "Cassoulet depends on haricot beans, which only reached Europe from the Americas.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "Normandy is known for its apples, used in cooking, cider and Calvados brandy.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "A traditional French breakfast is quick: bread with butter and jam or honey, and a hot drink.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "An apéritif is a drink before a meal. The word means that it opens the appetite.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "Pastis is the favourite apéritif in the south of France.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "Roquefort cheese is made from unpasteurized ewe's milk.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "Brittany's galettes are made from buckwheat, which grows widely there.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "In Provence, Christmas dinner traditionally ends with thirteen desserts.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "Cheese or dessert is usually the third course of a French meal, after a starter and a main dish.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "The Cahors area is known for its dark \"black wine\", truffles and mushrooms.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
                   }
               ]
 },
@@ -7482,6 +10858,966 @@ const CONTENT = {
                       "lang":  "ga",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Níl aon tinteán mar do thinteán féin.",
+                      "meaning":  "There's no hearth like your own hearth: there's no place like home.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/n%C3%ADl_aon_tinte%C3%A1n_mar_do_thinte%C3%A1n_f%C3%A9in"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cad é a dhéanfadh mac an chait ach luch a mharú?",
+                      "meaning":  "What would the cat's son do but kill a mouse? Like father, like son.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cad_%C3%A9_a_dh%C3%A9anfadh_mac_an_chait_ach_luch_a_mhar%C3%BA"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Is maith an t-anlann an t-ocras.",
+                      "meaning":  "Hunger is a good sauce.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/is_maith_an_t-anlann_an_t-ocras"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Aithníonn ciaróg ciaróg eile.",
+                      "meaning":  "It takes one to know one.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/aithn%C3%ADonn_ciar%C3%B3g_ciar%C3%B3g_eile"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "An rud a fhaightear go bog caitear go bog é.",
+                      "meaning":  "Easy come, easy go.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/an_rud_a_fhaightear_go_bog_caitear_go_bog_%C3%A9"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gach díograis go deireadh.",
+                      "meaning":  "Blood is thicker than water.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gach_d%C3%ADograis_go_deireadh"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Folaíonn grá gráin.",
+                      "meaning":  "Love is blind.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/fola%C3%ADonn_gr%C3%A1_gr%C3%A1in"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bíonn cluasa ar an gcoill.",
+                      "meaning":  "The forest has ears: someone may be listening.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/b%C3%ADonn_cluasa_ar_an_gcoill"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "An té atá saor caitheadh sé an chéad chloch.",
+                      "meaning":  "People who live in glass houses shouldn't throw stones.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/an_t%C3%A9_at%C3%A1_saor_caitheadh_s%C3%A9_an_ch%C3%A9ad_chloch"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Is bách iad lucht aon cheirde.",
+                      "meaning":  "People of the same craft are fond of each other: birds of a feather flock together.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/is_b%C3%A1ch_iad_lucht_aon_cheirde"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Is treise dúchas ná oiliúint.",
+                      "meaning":  "Instinct is stronger than upbringing.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/is_treise_d%C3%BAchas_n%C3%A1_oili%C3%BAint"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Seachnaíonn súil ní nach bhfeiceann.",
+                      "meaning":  "Out of sight, out of mind.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/seachna%C3%ADonn_s%C3%BAil_n%C3%AD_nach_bhfeiceann"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Buail an t-iarann te.",
+                      "meaning":  "Strike while the iron is hot.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/buail_an_t-iarann_te"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Eochair uaisle éadach.",
+                      "meaning":  "Fine feathers make fine birds.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/eochair_uaisle_%C3%A9adach"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Níor eitigh páipéar bán dúch riamh.",
+                      "meaning":  "Blank paper never refused ink: the young are easily influenced.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/n%C3%ADor_eitigh_p%C3%A1ip%C3%A9ar_b%C3%A1n_d%C3%BAch_riamh"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Is fearr Gaeilge bhriste ná Béarla cliste.",
+                      "meaning":  "Broken Irish is better than clever English.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/is_fearr_Gaeilge_bhriste_n%C3%A1_B%C3%A9arla_cliste"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ní breac é go raibh sé ar an bport.",
+                      "meaning":  "It's not a trout until it's on the bank: don't count your chickens before they're hatched.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/n%C3%AD_breac_%C3%A9_go_raibh_s%C3%A9_ar_an_bport"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Is fearr beagán den ghaol ná mórán den charthanas.",
+                      "meaning":  "Blood is thicker than water.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/is_fearr_beag%C3%A1n_den_ghaol_n%C3%A1_m%C3%B3r%C3%A1n_den_charthanas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Is fearr an tsláinte ná na táinte.",
+                      "meaning":  "Health is better than wealth.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/is_fearr_an_tsl%C3%A1inte_n%C3%A1_na_t%C3%A1inte"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bailíonn brobh beart.",
+                      "meaning":  "Every little helps.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bail%C3%ADonn_brobh_beart"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Is é cosaint na pingine a chruachas na puint.",
+                      "meaning":  "Take care of the pennies and the pounds will take care of themselves.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/is_%C3%A9_cosaint_na_pingine_a_chruachas_na_puint"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Faigheann an cat cead amharc ar an rí is ní fhaigheann an rí cead é a chaitheamh.",
+                      "meaning":  "A cat may look at a king.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/faigheann_an_cat_cead_amharc_ar_an_r%C3%AD_is_n%C3%AD_fhaigheann_an_r%C3%AD_cead_%C3%A9_a_chaitheamh"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Is fearr glas ná amhras.",
+                      "meaning":  "A lock is better than a doubt: better safe than sorry.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/is_fearr_glas_n%C3%A1_amhras"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cuireann an fear díomhaoin cathú ar an diabhal.",
+                      "meaning":  "Idle hands are the devil's workshop.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cuireann_an_fear_d%C3%ADomhaoin_cath%C3%BA_ar_an_diabhal"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Capall na hoibre an bia.",
+                      "meaning":  "Food is the workhorse: you need to eat well to work well.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/capall_na_hoibre_an_bia"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Is geal leis an bhfiach dubh a ghearrcach féin.",
+                      "meaning":  "The raven thinks its own chick is bright: beauty is in the eye of the beholder.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/is_geal_leis_an_bhfiach_dubh_a_ghearrcach_f%C3%A9in"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nochtann grá gnaoi.",
+                      "meaning":  "Love is blind.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nochtann_gr%C3%A1_gnaoi"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ní fheiceann leannán locht.",
+                      "meaning":  "A lover sees no fault.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/n%C3%AD_fheiceann_leann%C3%A1n_locht"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "An cleas a bhíos ag an deaid, bíonn sé ag an mac.",
+                      "meaning":  "The trick the father has, the son has too.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Irish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ba mhinic droch-éadach ar tháilliúr 's droch-bhróg ar ghréasaidh.",
+                      "meaning":  "A tailor often had bad clothes and a cobbler bad shoes.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Irish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ní bhíonn airgead amadáin i bhfad ina phóca.",
+                      "meaning":  "A fool's money is not long in his pocket.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Irish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Na h-éisg bheaga a bheathuigheas na h-éisg mhóra.",
+                      "meaning":  "The little fish feed the big fish.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Irish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Más ionúin an chráin is ionúin an t-ál.",
+                      "meaning":  "Love me, love my dog: accept everything about me.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%C3%A1s_ion%C3%BAin_an_chr%C3%A1in_is_ion%C3%BAin_an_t-%C3%A1l"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Dia is Muire dhuit",
+                      "meaning":  "The reply to \"Dia dhuit\". Literally, \"God and Mary to you\".",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Dia's_Muire_dhuit"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Dia dhaoibh",
+                      "meaning":  "Hello, said to more than one person.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Dia_dhaoibh"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Haigh!",
+                      "meaning":  "Hi!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/haigh"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Haló!",
+                      "meaning":  "Hello!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hal%C3%B3"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Céad míle fáilte!",
+                      "meaning":  "A common Irish welcome. Literally, \"a hundred thousand welcomes\".",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c%C3%A9ad_m%C3%ADle_f%C3%A1ilte"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Fáilte!",
+                      "meaning":  "Welcome!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/f%C3%A1ilte"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Tá fáilte romhat.",
+                      "meaning":  "You're welcome.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/t%C3%A1_f%C3%A1ilte_romhat"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Aon scéal?",
+                      "meaning":  "How's it going? Any news?",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/aon_sc%C3%A9al"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Cad é mar atá tú?",
+                      "meaning":  "How are you? (Ulster)",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cad_%C3%A9_mar_at%C3%A1_t%C3%BA"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Cén chaoi a bhfuil tú?",
+                      "meaning":  "How are you? (Connacht)",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c%C3%A9n_chaoi_a_bhfuil_t%C3%BA"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Cad é scéal agat?",
+                      "meaning":  "How are things?",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cad_%C3%A9_sc%C3%A9al_agat"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Feicfidh mé thú.",
+                      "meaning":  "See you later.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/feicfidh_m%C3%A9_th%C3%BA"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Slán abhaile.",
+                      "meaning":  "Safe home, said to someone heading home.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sl%C3%A1n_abhaile"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Slán agat.",
+                      "meaning":  "Goodbye, said by the person leaving.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sl%C3%A1n_agat"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Slán leat.",
+                      "meaning":  "Goodbye, said by the person staying.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sl%C3%A1n_leat"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Slán codlata agat.",
+                      "meaning":  "Good night, sleep well.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sl%C3%A1n_codlata_agat"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Oíche mhaith agat.",
+                      "meaning":  "Good night, said to one person.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/o%C3%ADche_mhaith_agat"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Lá breithe sona dhuit!",
+                      "meaning":  "Happy birthday!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/l%C3%A1_breithe_sona_dhuit"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Go maire tú an lá!",
+                      "meaning":  "Happy birthday!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/go_maire_t%C3%BA_an_l%C3%A1"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Go n-éirí an bóthar leat.",
+                      "meaning":  "Bon voyage.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/go_n-%C3%A9ir%C3%AD_an_b%C3%B3thar_leat"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Beir bua agus beannacht",
+                      "meaning":  "Best wishes.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/beir_bua_agus_beannacht"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "A chara",
+                      "meaning":  "Dear, the usual opening of a letter to one person.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_chara"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Is mise le meas",
+                      "meaning":  "Yours truly, at the end of a letter.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/is_mise_le_meas"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ádh mór!",
+                      "meaning":  "Good luck!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A1dh_m%C3%B3r"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Maith thú!",
+                      "meaning":  "Well done!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/maith_th%C3%BA"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Comhghairdeas!",
+                      "meaning":  "Congratulations!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/comhghairdeas"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sláinte!",
+                      "meaning":  "Cheers! Literally, \"health\".",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sl%C3%A1inte"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sin an saol.",
+                      "meaning":  "That's life.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sin_an_saol"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sin é.",
+                      "meaning":  "That's it, that's that.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sin_%C3%A9"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ná habair é.",
+                      "meaning":  "Don't mention it.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/n%C3%A1_habair_%C3%A9"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Fadhb dá laghad.",
+                      "meaning":  "No problem.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/fadhb_d%C3%A1_laghad"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Maith go leor.",
+                      "meaning":  "Fair enough, all right.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/maith_go_leor"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ceart go leor.",
+                      "meaning":  "All right, OK.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ceart_go_leor"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Seo duit.",
+                      "meaning":  "Here you go.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/seo_duit"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Scaoil leat.",
+                      "meaning":  "Fire away, go ahead.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/scaoil_leat"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Nach cuma?",
+                      "meaning":  "So what?",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nach_cuma"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "B'fhéidir.",
+                      "meaning":  "Maybe.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/b'fh%C3%A9idir"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Go raibh maith agaibh.",
+                      "meaning":  "Thank you, said to more than one person.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/go_raibh_maith_agaibh"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tá grá agam dhuit.",
+                      "meaning":  "I love you.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/t%C3%A1_gr%C3%A1_agam_dhuit"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mo ghrá thú.",
+                      "meaning":  "I love you.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mo_ghr%C3%A1_th%C3%BA"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Grá mo chroí",
+                      "meaning":  "My love, my darling.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gr%C3%A1_mo_chro%C3%AD"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tá ocras orm.",
+                      "meaning":  "I'm hungry.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/t%C3%A1_ocras_orm"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cárb as thú?",
+                      "meaning":  "Where are you from?",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c%C3%A1rb_as_th%C3%BA"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cén t-ainm atá ort?",
+                      "meaning":  "What is your name? (Connacht)",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c%C3%A9n_t-ainm_at%C3%A1_ort"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ó mo chroí amach",
+                      "meaning":  "From the bottom of my heart.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%B3_mo_chro%C3%AD_amach"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ar bís",
+                      "meaning":  "In suspense, or dying to do something.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ar_b%C3%ADs"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dhá éan a mharú leis an urchar amháin",
+                      "meaning":  "To kill two birds with one stone.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dh%C3%A1_%C3%A9an_a_mhar%C3%BA_leis_an_urchar_amh%C3%A1in"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Amach as na muineacha is isteach sna driseacha",
+                      "meaning":  "Out of the thickets and into the brambles: out of the frying pan into the fire.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/amach_as_na_muineacha_is_isteach_sna_driseacha"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "An lámh a bheith in uachtar agat",
+                      "meaning":  "To have the upper hand.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/an_l%C3%A1mh_a_bheith_in_uachtar_agat"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "An t-asal a dhíol leis an adhastar",
+                      "meaning":  "To sell the donkey along with the halter: to throw the baby out with the bathwater.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/an_t-asal_a_dh%C3%ADol_leis_an_adhastar"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ar ala na huaire",
+                      "meaning":  "On the spur of the moment.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ar_ala_na_huaire"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Do phíobán a fhliuchadh",
+                      "meaning":  "To wet your whistle.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/do_ph%C3%ADob%C3%A1n_a_fhliuchadh"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Slis den seanmhaide",
+                      "meaning":  "A chip off the old block.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/slis_den_seanmhaide"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Scamall a naoi",
+                      "meaning":  "Cloud nine.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/scamall_a_naoi"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Oiread na fríde",
+                      "meaning":  "The tiniest bit.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/oiread_na_fr%C3%ADde"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Láithreach baill",
+                      "meaning":  "On the spot, instantly.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/l%C3%A1ithreach_baill"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Idir cleith agus ursain",
+                      "meaning":  "By the skin of your teeth.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/idir_cleith_agus_ursain"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "I ndeireadh na dála",
+                      "meaning":  "When all is said and done.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/i_ndeireadh_na_d%C3%A1la"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Déanta na fírinne",
+                      "meaning":  "To tell the truth, as a matter of fact.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/d%C3%A9anta_na_f%C3%ADrinne"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mar dhea",
+                      "meaning":  "Used to show doubt about a claim, like \"as if!\"",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mar_dhea"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mustar gan ghustal",
+                      "meaning":  "All show and no go.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mustar_gan_ghustal"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Agus araile",
+                      "meaning":  "And so on, et cetera.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/agus_araile"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A thiarcais!",
+                      "meaning":  "My goodness!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_thiarcais"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "M'anam!",
+                      "meaning":  "Wow!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m'anam"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tháinig sé de mhitheas.",
+                      "meaning":  "It was about time.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/th%C3%A1inig_s%C3%A9_de_mhitheas"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sula fada",
+                      "meaning":  "Before long.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sula_fada"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gabháil cheoil",
+                      "meaning":  "Singing.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gabh%C3%A1il_cheoil"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hurá!",
+                      "meaning":  "Hurrah!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hur%C3%A1"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "An bhfuil Béarla agat?",
+                      "meaning":  "Do you speak English?",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Níl Gaeilge agam.",
+                      "meaning":  "I can't speak Irish.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ní thuigim.",
+                      "meaning":  "I don't understand.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cá bhfuil an leithreas?",
+                      "meaning":  "Where is the toilet?",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Fóir dom!",
+                      "meaning":  "Help!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Táim caillte.",
+                      "meaning":  "I'm lost.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cé mhéad é seo?",
+                      "meaning":  "How much is this?",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tá sé sin ró-dhaor.",
+                      "meaning":  "That's too expensive.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cas ar chlé.",
+                      "meaning":  "Turn left.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cas ar dheis.",
+                      "meaning":  "Turn right.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Díreach ar aghaidh",
+                      "meaning":  "Straight ahead.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Is feoilséantóir mé.",
+                      "meaning":  "I'm a vegetarian.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pionta, le do thoil.",
+                      "meaning":  "A pint, please.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bord do bheirt, le do thoil.",
+                      "meaning":  "A table for two, please.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ceann amháin eile, le do thoil.",
+                      "meaning":  "One more, please.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Táim críochnaithe.",
+                      "meaning":  "I'm finished.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Uisce beatha",
+                      "meaning":  "Whiskey. Literally, \"water of life\".",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Inniu",
+                      "meaning":  "Today.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Lár na cathrach",
+                      "meaning":  "The city centre.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
                   }
               ],
     "facts":  [
@@ -7516,6 +11852,182 @@ const CONTENT = {
                   {
                       "text":  "\"Craic\" covers high-spirited fun and friendly teasing.",
                       "source":  "https://en.wikivoyage.org/wiki/Ireland"
+                  },
+                  {
+                      "text":  "On 26 December, St Stephen's Day, \"Wrenboys\" go from door to door with a pretend wren and a rhyme.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "In Ireland a Christmas nativity scene is called a crib.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "The Irish names for May, August and November (Bealtaine, Lúnasa and Samhain) come from pre-Christian festivals.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "Traditional Irish Halloween lanterns were carved from hollowed-out turnips.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "Legend says the hero Fionn mac Cumhaill built the Giant's Causeway as stepping stones to Scotland.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "In folklore, leprechauns are shoemakers. Catch one and it can grant you three wishes in exchange for its freedom.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "Four Irish writers have won the Nobel Prize in Literature: W. B. Yeats, George Bernard Shaw, Samuel Beckett and Seamus Heaney.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "Dublin is the birthplace of three Nobel literature laureates, more than any other city.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "Fleadh Cheoil na hÉireann, held every year, is the largest festival of Irish music in the country.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "Gaelic football draws about 34 percent of all sports attendances in Ireland, ahead of hurling at 23 percent.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "Irish has the third-oldest literature in Europe, after Greek and Latin.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "The island of Ireland has two sign languages of its own, Irish Sign Language and Northern Irish Sign Language.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "Ancient cooking sites called fulacht fia are found around Ireland. People heated stones and dropped them into pits of water.",
+                      "source":  "https://en.wikipedia.org/wiki/Irish_cuisine"
+                  },
+                  {
+                      "text":  "Barmbrack is a currant cake with a golden ring hidden inside.",
+                      "source":  "https://en.wikipedia.org/wiki/Irish_cuisine"
+                  },
+                  {
+                      "text":  "Dubliners still order fish and chips as a \"one and one\", after a phrase used by an Italian chip shop owner's wife.",
+                      "source":  "https://en.wikipedia.org/wiki/Irish_cuisine"
+                  },
+                  {
+                      "text":  "Dublin's first fish and chips were sold in the 1880s by Giuseppe Cervi, an Italian immigrant.",
+                      "source":  "https://en.wikipedia.org/wiki/Irish_cuisine"
+                  },
+                  {
+                      "text":  "Colcannon is mashed potato mixed with kale or cabbage and butter.",
+                      "source":  "https://en.wikipedia.org/wiki/Irish_cuisine"
+                  },
+                  {
+                      "text":  "Champ is mashed potato with scallions, butter and milk.",
+                      "source":  "https://en.wikipedia.org/wiki/Irish_cuisine"
+                  },
+                  {
+                      "text":  "In Ireland, coleslaw is a popular side dish with lasagne.",
+                      "source":  "https://en.wikipedia.org/wiki/Irish_cuisine"
+                  },
+                  {
+                      "text":  "Grass grows for about ten months of the year in Ireland, which helps explain its good dairy produce.",
+                      "source":  "https://en.wikipedia.org/wiki/Irish_cuisine"
+                  },
+                  {
+                      "text":  "Potatoes reached Ireland in the second half of the 16th century, at first as a garden crop.",
+                      "source":  "https://en.wikipedia.org/wiki/Irish_cuisine"
+                  },
+                  {
+                      "text":  "Ireland's highest mountain is Carrauntoohil in the southwest, at about 1,039 metres.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "The River Shannon, at 386 km, is the longest river in Ireland.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "Only about 10 percent of Ireland is woodland, and most of that is planted conifers.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "Ireland's highest recorded temperature, 33.3 °C, was measured at Kilkenny Castle in 1887.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "The coldest temperature recorded in Ireland was -19.1 °C, at Markree Castle in Sligo.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "Ireland has taken part in the Eurovision Song Contest since 1965.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "Riverdance began as an interval act at the 1994 Eurovision Song Contest.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "In Irish stepdance the feet move fast while the body and arms stay almost still.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "James Joyce's Ulysses, published in 1922, retells the Odyssey in Dublin.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "Irish set dancing uses four couples in a square, while céilí dances take from 2 to 16 people.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "The Wexford Opera Festival, held each autumn, specializes in lesser-known operas.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "The names Ireland and Éire both come from Old Irish Ériu, traced back to a word meaning \"fertile soil\".",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "The harp appears on Irish coins, official documents and the president's seal.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "U2, formed in 1976, are Ireland's best-selling musical act.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "Ireland's nickname, the Emerald Isle, comes from the lush greenery its mild, rainy climate produces.",
+                      "source":  "https://en.wikipedia.org/wiki/Ireland"
+                  },
+                  {
+                      "text":  "There are no snakes in Ireland. The common lizard is the only reptile native to the island.",
+                      "source":  "https://en.wikipedia.org/wiki/Ireland"
+                  },
+                  {
+                      "text":  "About 400 bird species have been recorded in Ireland.",
+                      "source":  "https://en.wikipedia.org/wiki/Ireland"
+                  },
+                  {
+                      "text":  "Palm trees can grow in Ireland thanks to its mild climate.",
+                      "source":  "https://en.wikipedia.org/wiki/Ireland"
+                  },
+                  {
+                      "text":  "Ireland is the third-largest island in Europe and the twentieth largest in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Ireland"
+                  },
+                  {
+                      "text":  "The Irish elk, brown bear and wolf once lived in Ireland but have died out there.",
+                      "source":  "https://en.wikipedia.org/wiki/Ireland"
+                  },
+                  {
+                      "text":  "Gaelic games include football, hurling, handball and rounders.",
+                      "source":  "https://en.wikipedia.org/wiki/Gaelic_games"
+                  },
+                  {
+                      "text":  "Saint Patrick's Day has been an official public holiday in Ireland since 1903.",
+                      "source":  "https://en.wikipedia.org/wiki/Saint_Patrick's_Day"
+                  },
+                  {
+                      "text":  "Blue was once linked with Saint Patrick, because the Order of St Patrick chose it as its colour in 1783.",
+                      "source":  "https://en.wikipedia.org/wiki/Saint_Patrick's_Day"
                   }
               ]
 },
@@ -11191,6 +15703,910 @@ const CONTENT = {
                       "lang":  "es-MX",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A darle que es mole de olla.",
+                      "meaning":  "Let's get to it! Said when starting a task with energy.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.culturagenial.com/es/dichos-mexicanos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A falta de pan, tortillas.",
+                      "meaning":  "If there's no bread, tortillas will do: make the best of what you have.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.culturagenial.com/es/dichos-mexicanos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "El que es perico donde quiera es verde.",
+                      "meaning":  "A parrot is green wherever it goes: talent shows anywhere.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.culturagenial.com/es/dichos-mexicanos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ni tanto que queme al santo, ni tanto que no lo alumbre.",
+                      "meaning":  "Not so close that it burns the saint, nor so far that it doesn't light him: find the right balance.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.culturagenial.com/es/dichos-mexicanos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "El que nace para tamal, del cielo le caen las hojas.",
+                      "meaning":  "If you're born to be a tamal, the husks fall from heaven: what is meant for you will come.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.culturagenial.com/es/dichos-mexicanos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Al nopal sólo se le arriman cuando tiene tunas.",
+                      "meaning":  "People only go near the cactus when it has fruit: some only visit when they want something.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.culturagenial.com/es/dichos-mexicanos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A falta de amor, unos tacos al pastor.",
+                      "meaning":  "If you lack love, have some tacos al pastor.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.culturagenial.com/es/dichos-mexicanos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Este arroz ya se coció.",
+                      "meaning":  "This rice is cooked: it's settled now.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.culturagenial.com/es/dichos-mexicanos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Al que obra mal se le pudre el tamal.",
+                      "meaning":  "The wrongdoer's tamal goes rotten: bad deeds catch up with you.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.culturagenial.com/es/dichos-mexicanos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "El comal le dijo a la olla.",
+                      "meaning":  "The griddle said to the pot: criticizing others for a fault you share.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.culturagenial.com/es/dichos-mexicanos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Guajolote que se sale del corral termina en mole.",
+                      "meaning":  "The turkey that leaves the pen ends up in mole: be careful about straying.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.culturagenial.com/es/dichos-mexicanos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Olla que mucho hierve, sabor que pierde.",
+                      "meaning":  "A pot that boils too long loses its flavor: too much of anything spoils it.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.culturagenial.com/es/dichos-mexicanos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A ver a un velorio y a divertirse a un fandango.",
+                      "meaning":  "Go to a wake to watch and to a party to have fun: every occasion has its proper behavior.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.culturagenial.com/es/dichos-mexicanos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Según el sapo la pedrada.",
+                      "meaning":  "Match the stone to the toad: fit your response to the situation.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.culturagenial.com/es/dichos-mexicanos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Contigo la milpa es rancho y el atole champurrado.",
+                      "meaning":  "With you, a cornfield is a ranch and plain atole is chocolate: everything is better with you.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.culturagenial.com/es/dichos-mexicanos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Salió más caro el caldo que las albóndigas.",
+                      "meaning":  "The broth cost more than the meatballs: the extras cost more than the thing itself.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.culturagenial.com/es/dichos-mexicanos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No hay que buscarle ruido al chicharrón.",
+                      "meaning":  "Don't go looking for the crunch in the pork rind: don't stir up trouble.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.culturagenial.com/es/dichos-mexicanos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No se puede chiflar y comer pinole al mismo tiempo.",
+                      "meaning":  "You can't whistle and eat pinole at once: do one thing at a time.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.culturagenial.com/es/dichos-mexicanos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No hay que dejar el sarape en casa, aunque esté el sol como brasa.",
+                      "meaning":  "Don't leave your sarape at home, even if the sun is blazing: be prepared.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.culturagenial.com/es/dichos-mexicanos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A acocote nuevo, tlachiquero viejo.",
+                      "meaning":  "For a new tool, an old hand: experience matters more than equipment.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.culturagenial.com/es/dichos-mexicanos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "El que con lobos anda, a aullar se enseña.",
+                      "meaning":  "Run with wolves and you learn to howl: we pick up habits from the company we keep.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.guiainfantil.com/articulos/educacion/aprendizaje/refranes-populares-mexicanos-para-ninos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Árbol que nace torcido, jamás su tronco endereza.",
+                      "meaning":  "A tree that grows crooked never straightens its trunk: character is hard to change.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.guiainfantil.com/articulos/educacion/aprendizaje/refranes-populares-mexicanos-para-ninos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Para uno que madruga hay otro que no se duerme.",
+                      "meaning":  "For everyone who gets up early there's someone who never went to sleep: there's always someone sharper.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.guiainfantil.com/articulos/educacion/aprendizaje/refranes-populares-mexicanos-para-ninos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "El que a buen árbol se arrima, buena sombra le cobija.",
+                      "meaning":  "Lean on a good tree and you get good shade: good company does you good.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.guiainfantil.com/articulos/educacion/aprendizaje/refranes-populares-mexicanos-para-ninos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Hay que medir el agua a los camotes.",
+                      "meaning":  "Measure the water for the sweet potatoes: do things with care.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.guiainfantil.com/articulos/educacion/aprendizaje/refranes-populares-mexicanos-para-ninos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A cada guajolote le toca su navidad.",
+                      "meaning":  "Every turkey gets its Christmas: everyone faces the consequences in the end.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.guiainfantil.com/articulos/educacion/aprendizaje/refranes-populares-mexicanos-para-ninos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nada sabe su violín y todos los sones toca.",
+                      "meaning":  "The fiddle knows nothing, yet it plays every tune: modest people can surprise you.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.guiainfantil.com/articulos/educacion/aprendizaje/refranes-populares-mexicanos-para-ninos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Si quieres conocer a Inés, vive con ella un mes.",
+                      "meaning":  "If you want to know Inés, live with her for a month: it takes time to know someone.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://www.guiainfantil.com/articulos/educacion/aprendizaje/refranes-populares-mexicanos-para-ninos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ahora es cuando, chile verde, le has de dar sabor al caldo.",
+                      "meaning":  "Now's the time, green chile, to flavor the broth: it's your turn to shine.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ahora_es_cuando,_chile_verde,_le_has_de_dar_sabor_al_caldo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Camarón que se duerme se lo lleva la corriente.",
+                      "meaning":  "The shrimp that falls asleep gets carried off by the current: you snooze, you lose.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/camar%C3%B3n_que_se_duerme_se_lo_lleva_la_corriente"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Perro que ladra no muerde.",
+                      "meaning":  "A barking dog doesn't bite.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/perro_que_ladra_no_muerde"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nunca falta un roto para un descosido.",
+                      "meaning":  "There's a match for everyone.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nunca_falta_un_roto_para_un_descosido"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Lo que el agua trae, el agua lleva.",
+                      "meaning":  "What the water brings, the water takes: easy come, easy go.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/lo_que_el_agua_trae,_el_agua_lleva"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tanto nadar para morir en la orilla.",
+                      "meaning":  "So much swimming only to die at the shore: all that effort for nothing.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tanto_nadar_para_morir_en_la_orilla"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Barriga llena, corazón contento.",
+                      "meaning":  "Full belly, happy heart.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_barriga_llena,_coraz%C3%B3n_contento"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quien tiene boca, se equivoca.",
+                      "meaning":  "Anyone with a mouth makes mistakes.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quien_tiene_boca,_se_equivoca"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cada quien tiene su manera de matar pulgas.",
+                      "meaning":  "Everyone has their own way of killing fleas: there's more than one way to do it.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cada_quien_tiene_su_manera_de_matar_pulgas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Donde hubo fuego, cenizas quedan.",
+                      "meaning":  "Where there was fire, ashes remain.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/donde_hubo_fuego,_cenizas_quedan"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Más vale pájaro en mano que ver ciento volando.",
+                      "meaning":  "A bird in the hand is worth more than watching a hundred fly.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%C3%A1s_vale_p%C3%A1jaro_en_mano_que_ver_ciento_volando"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ojos que no ven, corazón que no siente.",
+                      "meaning":  "What the eyes don't see, the heart doesn't feel.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ojos_que_no_ven,_coraz%C3%B3n_que_no_siente"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "De tal palo, tal astilla.",
+                      "meaning":  "A chip off the old block.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/de_tal_palo,_tal_astilla"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Más sabe el diablo por viejo que por diablo.",
+                      "meaning":  "The devil knows more from being old than from being the devil: wisdom comes with age.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%C3%A1s_sabe_el_diablo_por_viejo_que_por_diablo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cuando el río suena, agua lleva.",
+                      "meaning":  "If the river makes noise, it's carrying water: there's no smoke without fire.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cuando_el_r%C3%ADo_suena,_agua_lleva"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¿Qué onda?",
+                      "meaning":  "What's up?",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/qu%C3%A9_onda"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¿Quihubo?",
+                      "meaning":  "What's up? What's new?",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quihubo"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Quiúbole!",
+                      "meaning":  "What's up?",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/qui%C3%BAbole"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¿Qué tal?",
+                      "meaning":  "How are you?",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/qu%C3%A9_tal"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Buenas!",
+                      "meaning":  "Hi! Works at any time of day.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/buenas"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¿Bueno?",
+                      "meaning":  "Hello? Used when answering the phone in Mexico.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bueno"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Buenas noches",
+                      "meaning":  "Good evening or good night.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ahí nos vidrios.",
+                      "meaning":  "See you later. A joking twist on \"ahí nos vemos\".",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ah%C3%AD_nos_vidrios"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Nos vemos.",
+                      "meaning":  "See you later.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nos_vemos"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hasta mañana.",
+                      "meaning":  "See you tomorrow.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hasta_ma%C3%B1ana"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Adiós",
+                      "meaning":  "Goodbye.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/adi%C3%B3s"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Vaya con Dios.",
+                      "meaning":  "Farewell, go with God.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/vaya_con_Dios"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Feliz cumpleaños!",
+                      "meaning":  "Happy birthday!",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/feliz_cumplea%C3%B1os"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¿Mande?",
+                      "meaning":  "Pardon? A polite way to ask someone to repeat.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_Spanish"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¡Órale!",
+                      "meaning":  "Wow! Or, okay!",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_Spanish"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¡Híjole!",
+                      "meaning":  "An exclamation of surprise or frustration.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_Spanish"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¿Cómo la ves?",
+                      "meaning":  "What do you think about it?",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_Spanish"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¡Pásale!",
+                      "meaning":  "Come on in!",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_Spanish"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Popote",
+                      "meaning":  "A drinking straw.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_Spanish"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tianguis",
+                      "meaning":  "A street market.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_Spanish"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Camión",
+                      "meaning":  "A bus.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_Spanish"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Papalote",
+                      "meaning":  "A kite.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_Spanish"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tecolote",
+                      "meaning":  "An owl.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tecolote"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A todo dar",
+                      "meaning":  "Really great.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_todo_dar"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¿A poco?",
+                      "meaning":  "Really? Seriously?",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_poco"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¿Águila o sol?",
+                      "meaning":  "Heads or tails? Literally, \"eagle or sun\".",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A1guila_o_sol"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A vuelta de rueda",
+                      "meaning":  "Very slowly, said of traffic.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_vuelta_de_rueda"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Caerle el veinte",
+                      "meaning":  "To finally dawn on someone. Literally, \"for the twenty to drop\".",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/caerle_el_veinte"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dar atole con el dedo",
+                      "meaning":  "To string someone along. Literally, \"to feed atole with a finger\".",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dar_atole_con_el_dedo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Darle vuelo a la hilacha",
+                      "meaning":  "To let loose and go wild.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/darle_vuelo_a_la_hilacha"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "De pura uva",
+                      "meaning":  "Top-class.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/de_pura_uva"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "De un brinco",
+                      "meaning":  "In one go. Literally, \"in one jump\".",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/de_un_brinco"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dormir a pata ancha",
+                      "meaning":  "To sleep like a log.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dormir_a_pata_ancha"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dos que tres",
+                      "meaning":  "So-so.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dos_que_tres"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Echar porras",
+                      "meaning":  "To cheer someone on.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/echar_porras"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "En fachas",
+                      "meaning":  "Badly dressed.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/en_fachas"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Está pariendo la venada.",
+                      "meaning":  "Said when it rains while the sun is shining. Literally, \"the doe is giving birth\".",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/est%C3%A1_pariendo_la_venada"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ganarse los frijoles",
+                      "meaning":  "To earn a living. Literally, \"to earn your beans\".",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ganarse_los_frijoles"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hacer el fuchi",
+                      "meaning":  "To turn your nose up at something.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hacer_el_fuchi"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hacer piojito",
+                      "meaning":  "To gently stroke or scratch someone's scalp.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hacer_piojito"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hacerse bola",
+                      "meaning":  "To get confused.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hacerse_bola"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Irse de pinta",
+                      "meaning":  "To play hooky.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/irse_de_pinta"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Írsele la onda",
+                      "meaning":  "To lose track of what you were doing.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%ADrsele_la_onda"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "La neta",
+                      "meaning":  "Honestly, to tell the truth.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_neta"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Medir el agua a los tamales",
+                      "meaning":  "To weigh up the situation. Literally, \"to measure the water for the tamales\".",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/medir_el_agua_a_los_tamales"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "El mero mero",
+                      "meaning":  "The big boss.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mero_mero"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mita y mita",
+                      "meaning":  "Half and half.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mita_y_mita"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Aplanar calles",
+                      "meaning":  "To wander the streets. Literally, \"to flatten streets\".",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/aplanar_calles"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ni modo.",
+                      "meaning":  "Oh well, it is what it is.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ni_modo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¡No manches!",
+                      "meaning":  "No way! Are you kidding me?",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/no_manches"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Primero Dios",
+                      "meaning":  "Hopefully, God willing.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/primero_Dios"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sacar de onda",
+                      "meaning":  "To confuse someone.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sacar_de_onda"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sepa la bola.",
+                      "meaning":  "Who knows?",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sepa_la_bola"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Un sueño guajiro",
+                      "meaning":  "A pipe dream.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sue%C3%B1o_guajiro"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Taco de ojo",
+                      "meaning":  "A sight for sore eyes. Literally, \"a taco for the eye\".",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/taco_de_ojo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Traer sueño",
+                      "meaning":  "To be sleepy.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/traer_sue%C3%B1o"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Patín del diablo",
+                      "meaning":  "A scooter. Literally, \"the devil's skate\".",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pat%C3%ADn_del_diablo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Comida corrida",
+                      "meaning":  "A set-price lunch of several courses.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/comida_corrida"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mucho muy",
+                      "meaning":  "Very, very.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mucho_muy"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Fútbol llanero",
+                      "meaning":  "Casual, amateur football.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/f%C3%BAtbol_llanero"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Simón.",
+                      "meaning":  "Yes, for sure.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sim%C3%B3n"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Nel.",
+                      "meaning":  "Nope.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nel"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¡Vientos!",
+                      "meaning":  "Well done!",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/vientos"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Un rai",
+                      "meaning":  "A lift, a ride.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/rai"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Vocho",
+                      "meaning":  "A Volkswagen Beetle.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Vocho"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Rascuache",
+                      "meaning":  "Shabby or tacky.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/rascuache"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pipirisnáis",
+                      "meaning":  "Fancy and expensive.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pipirisn%C3%A1is"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Nomasito",
+                      "meaning":  "Only, just.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nomasito"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Rola",
+                      "meaning":  "A song.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/rola"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Prepa",
+                      "meaning":  "High school.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/prepa"
                   }
               ],
     "facts":  [
@@ -11225,6 +16641,182 @@ const CONTENT = {
                   {
                       "text":  "Indigenous heritage lives on in Mexican Spanish loanwords and traditional dress.",
                       "source":  "https://en.wikivoyage.org/wiki/Mexico"
+                  },
+                  {
+                      "text":  "Mexico has the largest number of Spanish speakers in the world, more than double any other country.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_Spanish"
+                  },
+                  {
+                      "text":  "The words for tomato, chocolate and coyote came into Spanish from Mexico's Nahuatl language.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_Spanish"
+                  },
+                  {
+                      "text":  "In Mexico \"camión\" means bus, not just truck.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_Spanish"
+                  },
+                  {
+                      "text":  "The run of parties from mid-December to early January is jokingly called the Guadalupe-Reyes Marathon.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Mexico"
+                  },
+                  {
+                      "text":  "Families share a rosca de reyes, or kings' cake, to celebrate Three Kings' Day.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Mexico"
+                  },
+                  {
+                      "text":  "Children take turns hitting a papier-mâché piñata blindfolded until the sweets fall out.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Mexico"
+                  },
+                  {
+                      "text":  "The Jarabe Tapatío is known abroad as the Mexican hat dance.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Mexico"
+                  },
+                  {
+                      "text":  "Architect Luis Barragán's home is a World Heritage Site.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Mexico"
+                  },
+                  {
+                      "text":  "The Golden Age of Mexican cinema ran from about 1935 to 1959.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Mexico"
+                  },
+                  {
+                      "text":  "Mexico's first film is considered to be Don Juan Tenorio, made in 1898.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Mexico"
+                  },
+                  {
+                      "text":  "The Academy of San Carlos, founded in 1788, was the first major art academy in the Americas.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Mexico"
+                  },
+                  {
+                      "text":  "Mexico's traditional national sport is charrería, a set of horse-riding events.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Mexico"
+                  },
+                  {
+                      "text":  "Mexico has its own national horse breed, the Azteca.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Mexico"
+                  },
+                  {
+                      "text":  "Mexico has produced more than 110 boxing world champions.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Mexico"
+                  },
+                  {
+                      "text":  "Mexico celebrates its independence from Spain on 16 September.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Mexico"
+                  },
+                  {
+                      "text":  "UNESCO recognized traditional Mexican cuisine as part of the world's cultural heritage in 2010.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_cuisine"
+                  },
+                  {
+                      "text":  "Edible insects such as grasshoppers and ant larvae have been eaten in Mexico for thousands of years.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_cuisine"
+                  },
+                  {
+                      "text":  "Huitlacoche, a fungus that grows on corn, is a traditional Mexican ingredient.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_cuisine"
+                  },
+                  {
+                      "text":  "A talent for cooking is called \"sazón\", which literally means seasoning.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_cuisine"
+                  },
+                  {
+                      "text":  "Salsas were traditionally ground in a mortar called a molcajete, and many people say they taste better that way.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_cuisine"
+                  },
+                  {
+                      "text":  "Tamales are wrapped in corn husks in the highlands and in banana leaves in the tropics.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_cuisine"
+                  },
+                  {
+                      "text":  "Tamales are linked with certain celebrations, such as Candlemas.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_cuisine"
+                  },
+                  {
+                      "text":  "Pozole, a hominy soup, comes in white, green or red, depending on the chile sauce.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_cuisine"
+                  },
+                  {
+                      "text":  "The Sonoran hot dog was invented in the late 1980s.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_cuisine"
+                  },
+                  {
+                      "text":  "In Mexico City, tortas are usually made with a flat roll called a telera. Puebla prefers the cemita.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_cuisine"
+                  },
+                  {
+                      "text":  "Mole takes so long to make that it is mostly kept for special occasions.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_cuisine"
+                  },
+                  {
+                      "text":  "The most popular cake in Mexico is tres leches, \"three milks\".",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_cuisine"
+                  },
+                  {
+                      "text":  "Chocolate originated in Mexico and was prized by the Aztecs.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_cuisine"
+                  },
+                  {
+                      "text":  "Some traditional dishes, such as cochinita pibil, are cooked underground.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_cuisine"
+                  },
+                  {
+                      "text":  "Tortillas are mostly made of maize, but in the north they are often made of wheat.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexican_cuisine"
+                  },
+                  {
+                      "text":  "Mexico is the thirteenth-largest country in the world by land area.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexico"
+                  },
+                  {
+                      "text":  "Mexico's highest peaks are volcanoes, led by Pico de Orizaba at about 5,700 metres.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexico"
+                  },
+                  {
+                      "text":  "The Chicxulub crater in Yucatán was made by the impact linked to the extinction of the dinosaurs.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexico"
+                  },
+                  {
+                      "text":  "Mexico has more reptile species than any other country, 707 of them.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexico"
+                  },
+                  {
+                      "text":  "Maize, tomatoes and beans were first domesticated in Mexico.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexico"
+                  },
+                  {
+                      "text":  "Mexico is the first country to host or co-host the men's football World Cup three times: 1970, 1986 and 2026.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexico"
+                  },
+                  {
+                      "text":  "Mexico hosted the Summer Olympics in 1968.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexico"
+                  },
+                  {
+                      "text":  "Mexico gives legal standing to 68 indigenous languages alongside Spanish.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexico"
+                  },
+                  {
+                      "text":  "Mexico has more UNESCO World Heritage Sites than any other country in the Americas.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexico"
+                  },
+                  {
+                      "text":  "The ancient pyramid city of Teotihuacan has been a World Heritage Site since 1987.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexico"
+                  },
+                  {
+                      "text":  "Diego Rivera, David Alfaro Siqueiros and José Clemente Orozco were the \"Big Three\" of Mexican mural painting.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexico"
+                  },
+                  {
+                      "text":  "Lucha libre, Mexico's freestyle professional wrestling, draws big crowds.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexico"
+                  },
+                  {
+                      "text":  "Mexico takes its name from its capital, not the other way round.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexico"
+                  },
+                  {
+                      "text":  "Mexico is the northernmost country in Latin America.",
+                      "source":  "https://en.wikipedia.org/wiki/Mexico"
                   }
               ]
 },
@@ -13727,6 +19319,926 @@ const CONTENT = {
                       "lang":  "en-US",
                       "roman":  "",
                       "source":  "https://www.babbel.com/en/magazine/21-totally-useful-american-english-words-and-phrases"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Howdy!",
+                      "meaning":  "An informal hello, heard in some regions.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/howdy"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "How do you do?",
+                      "meaning":  "A formal, slightly old-fashioned greeting when you are introduced.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/how_do_you_do"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "What's cooking?",
+                      "meaning":  "What's happening? How are things?",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/what's_cooking"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "What's shaking?",
+                      "meaning":  "What's up? What's going on?",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/what's_shaking"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "What's new?",
+                      "meaning":  "A casual way to ask what has happened to you lately.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/what's_new"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "What's happening?",
+                      "meaning":  "An informal hello.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/what's_happening"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Long time no see.",
+                      "meaning":  "It's been a while since we last met.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/long_time_no_see"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hey there!",
+                      "meaning":  "An informal hello.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hey_there"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Good morning.",
+                      "meaning":  "A greeting for the first part of the day.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/good_morning"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Good afternoon.",
+                      "meaning":  "A rather formal hello or goodbye in the afternoon.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/good_afternoon"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Good evening.",
+                      "meaning":  "A fairly formal hello in the evening.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/good_evening"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Nice to meet you.",
+                      "meaning":  "Said when you are first introduced to someone.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nice_to_meet_you"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Rise and shine!",
+                      "meaning":  "A cheerful good morning to someone waking up.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/rise_and_shine"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "See you later, alligator!",
+                      "meaning":  "A playful goodbye.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/see_you_later,_alligator"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "In a while, crocodile!",
+                      "meaning":  "The playful reply to \"See you later, alligator!\"",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/in_a_while,_crocodile"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Later, gator!",
+                      "meaning":  "Goodbye, see you later.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/later,_gator"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Catch you later.",
+                      "meaning":  "An informal goodbye.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/catch_you_later"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "So long!",
+                      "meaning":  "Goodbye.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/so_long"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Happy trails!",
+                      "meaning":  "Best wishes to someone setting off.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/happy_trails"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Have a nice day.",
+                      "meaning":  "A polite goodbye in the daytime.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/have_a_nice_day"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Don't be a stranger.",
+                      "meaning":  "Keep in touch.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/don't_be_a_stranger"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sleep tight.",
+                      "meaning":  "Sleep well, usually said to family at bedtime.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sleep_tight"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To shoot the breeze",
+                      "meaning":  "To chat idly.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/shoot_the_breeze"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "The whole nine yards",
+                      "meaning":  "Everything, all the way.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/the_whole_nine_yards"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Monday-morning quarterback",
+                      "meaning":  "Someone who criticizes with the benefit of hindsight.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Monday-morning_quarterback"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A ballpark figure",
+                      "meaning":  "A rough but reasonable estimate.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ballpark_figure"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To touch base",
+                      "meaning":  "To make brief contact with someone.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/touch_base"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To step up to the plate",
+                      "meaning":  "To take action or accept responsibility.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/step_up_to_the_plate"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To take a rain check",
+                      "meaning":  "To put off accepting an offer until another time.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/take_a_rain_check"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To drop the ball",
+                      "meaning":  "To make a mistake or fail in your duty.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/drop_the_ball"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A slam dunk",
+                      "meaning":  "Something sure to be easy.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/slam_dunk"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To play hardball",
+                      "meaning":  "To use every means possible to get what you want.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/play_hardball"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To hit the road",
+                      "meaning":  "To set off or leave.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hit_the_road"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To hit the hay",
+                      "meaning":  "To go to bed.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hit_the_hay"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To hit the books",
+                      "meaning":  "To study hard.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hit_the_books"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A piece of cake",
+                      "meaning":  "Something very easy.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/piece_of_cake"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Easy as pie",
+                      "meaning":  "Very easy.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/easy_as_pie"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To bring home the bacon",
+                      "meaning":  "To earn the money a household lives on.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bring_home_the_bacon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To spill the beans",
+                      "meaning":  "To reveal a secret.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/spill_the_beans"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To cut to the chase",
+                      "meaning":  "To get to the point.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cut_to_the_chase"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To go whole hog",
+                      "meaning":  "To do something as completely as possible.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/go_whole_hog"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To pass the buck",
+                      "meaning":  "To shift responsibility or blame onto someone else.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pass_the_buck"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "The buck stops here.",
+                      "meaning":  "I take responsibility and won't pass it on.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/the_buck_stops_here"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "My bad.",
+                      "meaning":  "My fault, sorry.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/my_bad"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "You bet!",
+                      "meaning":  "Certainly! Also a casual reply to \"thank you\".",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/you_bet"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "You got it!",
+                      "meaning":  "Sure, no problem.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/you_got_it"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "No sweat.",
+                      "meaning":  "No problem.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/no_sweat"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Way to go!",
+                      "meaning":  "Well done!",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/way_to_go"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Heads up!",
+                      "meaning":  "Pay attention, watch out!",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/heads_up"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Knock on wood.",
+                      "meaning":  "Said, often while touching wood, to ward off bad luck after a hopeful remark.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/knock_on_wood"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To bark up the wrong tree",
+                      "meaning":  "To follow a false lead or a mistaken idea.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bark_up_the_wrong_tree"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "John Hancock",
+                      "meaning":  "A person's signature.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/John_Hancock"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To paint the town red",
+                      "meaning":  "To go out and celebrate wildly.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/paint_the_town_red"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "My two cents",
+                      "meaning":  "My opinion.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/two_cents"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A dime a dozen",
+                      "meaning":  "So common as to be worth almost nothing.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_dime_a_dozen"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Not my first rodeo",
+                      "meaning":  "I've been in this situation before.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/not_one's_first_rodeo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "All hat and no cattle",
+                      "meaning":  "Big talk with nothing behind it.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/all_hat_and_no_cattle"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To get out of Dodge",
+                      "meaning":  "To leave a difficult place in a hurry.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/get_out_of_Dodge"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To hit pay dirt",
+                      "meaning":  "To strike it rich or get lucky.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hit_pay_dirt"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To play possum",
+                      "meaning":  "To pretend to be asleep or dead.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/play_possum"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To eat crow",
+                      "meaning":  "To admit, with embarrassment, that you were wrong.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/eat_crow"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To talk turkey",
+                      "meaning":  "To talk plainly and seriously.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/talk_turkey"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To take the cake",
+                      "meaning":  "To rank first, to beat everything else.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/take_the_cake"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "That's the way the cookie crumbles.",
+                      "meaning":  "That's life.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/that's_the_way_the_cookie_crumbles"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Wake up and smell the coffee.",
+                      "meaning":  "Face reality and stop fooling yourself.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/wake_up_and_smell_the_coffee"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "From soup to nuts",
+                      "meaning":  "From start to finish.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/from_soup_to_nuts"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Small potatoes",
+                      "meaning":  "Something of little importance.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/small_potatoes"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To go Dutch",
+                      "meaning":  "To each pay your own share.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/go_Dutch"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To wing it",
+                      "meaning":  "To improvise with little preparation.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/wing_it"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To call it a day",
+                      "meaning":  "To stop working on something.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/call_it_a_day"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To play hooky",
+                      "meaning":  "To skip school or work without permission.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/play_hooky"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A happy camper",
+                      "meaning":  "Someone who is thoroughly content.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/happy_camper"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Elbow grease",
+                      "meaning":  "Hard physical effort, like scrubbing.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/elbow_grease"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A night owl",
+                      "meaning":  "Someone who stays up late.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/night_owl"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Potluck",
+                      "meaning":  "A shared meal made up of whatever the guests bring.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/potluck"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "When the going gets tough, the tough get going.",
+                      "meaning":  "Strong people work harder when things get hard.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Good fences make good neighbors.",
+                      "meaning":  "Clear boundaries keep relations friendly.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Paddle your own canoe.",
+                      "meaning":  "Rely on yourself.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "If it ain't broke, don't fix it.",
+                      "meaning":  "Don't try to improve something that already works well.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "What goes around comes around.",
+                      "meaning":  "How you treat others comes back to you.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Haste makes waste.",
+                      "meaning":  "Rushing leads to mistakes.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Two heads are better than one.",
+                      "meaning":  "Two people solve a problem better than one.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "An apple a day keeps the doctor away.",
+                      "meaning":  "Small healthy habits keep you well.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Don't bite off more than you can chew.",
+                      "meaning":  "Don't take on more than you can manage.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Don't bite the hand that feeds you.",
+                      "meaning":  "Don't turn on those who support you.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "The early bird gets the worm.",
+                      "meaning":  "Those who act or arrive first get the chance.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A rising tide lifts all boats.",
+                      "meaning":  "When things improve overall, everyone benefits.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Don't put all your eggs in one basket.",
+                      "meaning":  "Spread your risks.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "If at first you don't succeed, try, try again.",
+                      "meaning":  "Don't let failure stop you.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "You can lead a horse to water but you can't make it drink.",
+                      "meaning":  "You can offer someone a chance but you can't make them take it.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "The squeaky wheel gets the grease.",
+                      "meaning":  "Those who complain loudest get the attention.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "The grass is always greener on the other side.",
+                      "meaning":  "Other people's lot always looks better than your own.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Don't change horses in midstream.",
+                      "meaning":  "Don't switch plans or leaders halfway through.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Don't put the cart before the horse.",
+                      "meaning":  "Do things in the right order.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Every cloud has a silver lining.",
+                      "meaning":  "There is something good in every bad situation.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A penny saved is a penny earned.",
+                      "meaning":  "Saving money is as good as making it.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Look before you leap.",
+                      "meaning":  "Think about the risks before you act.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Measure twice, cut once.",
+                      "meaning":  "Check carefully before doing something you can't undo.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "There's no such thing as a free lunch.",
+                      "meaning":  "Everything has a cost somewhere.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Good things come in small packages.",
+                      "meaning":  "Small things can be very valuable.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A watched pot never boils.",
+                      "meaning":  "Time drags when you wait for something.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "An ounce of prevention is worth a pound of cure.",
+                      "meaning":  "Preventing trouble is easier than fixing it.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Rome wasn't built in a day.",
+                      "meaning":  "Great things take time.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "If the shoe fits, wear it.",
+                      "meaning":  "If the remark applies to you, accept it.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A rolling stone gathers no moss.",
+                      "meaning":  "Someone always on the move doesn't settle or collect ties.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "It takes two to tango.",
+                      "meaning":  "Both sides share responsibility.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "One good turn deserves another.",
+                      "meaning":  "Repay kindness with kindness.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "It takes a village to raise a child.",
+                      "meaning":  "Bringing up a child needs a whole community.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Learn to walk before you run.",
+                      "meaning":  "Master the basics first.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Waste not, want not.",
+                      "meaning":  "If you don't waste things, you won't go without.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Many hands make light work.",
+                      "meaning":  "A job is easier when people share it.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Where there is a will, there is a way.",
+                      "meaning":  "If you want something enough, you will find a way.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A stitch in time saves nine.",
+                      "meaning":  "Fixing a small problem now prevents a bigger one.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Don't make a mountain out of a molehill.",
+                      "meaning":  "Don't treat a small problem as a big one.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Slow and steady wins the race.",
+                      "meaning":  "Patient effort beats rushing.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
                   }
               ],
     "facts":  [
@@ -13761,6 +20273,182 @@ const CONTENT = {
                   {
                       "text":  "The US mostly uses customary units, and its fluid ounce is slightly bigger than the British imperial one.",
                       "source":  "https://en.wikivoyage.org/wiki/United_States_of_America"
+                  },
+                  {
+                      "text":  "Denali in Alaska, at 20,310 feet, is the highest peak in the country and in all of North America.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The National Park Service looks after 64 national parks, along with hundreds of other protected sites.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The US has the longest road network in the world, about 4 million miles of it.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The world's busiest airport by passenger numbers is Hartsfield–Jackson in Atlanta, Georgia.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Most of the world's tornadoes happen in the United States, mainly in the area nicknamed Tornado Alley.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "A supervolcano lies beneath Yellowstone National Park. Its caldera is the largest volcanic feature on the continent.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The name America comes from the explorer Amerigo Vespucci. German mapmakers first used it as a place name in 1507.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The phrase \"United States of America\" is documented from January 1776, six months before the Declaration of Independence.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Independence was formally declared on 2 July 1776, two days before the Declaration of Independence.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "In 1969, NASA's Apollo 11 mission made the first crewed landing on the Moon.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Jazz grew out of blues and ragtime in the early 20th century.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Country music took shape in the 1920s, bluegrass in the 1940s and rock and roll in the 1950s.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "New York's Metropolitan Museum of Art is the largest art museum in the country and the fourth largest in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Basketball, volleyball, skateboarding and snowboarding were all invented in the United States.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Drive-in restaurants appeared in the 1920s, and by the 1940s drive-throughs had begun to replace them.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Hawaiian is officially recognized in Hawaii, and Alaska recognizes twenty Native languages.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The United States is one of the world's 17 megadiverse countries.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "About 784 bird species and 428 mammal species live in the United States.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Mark Twain was the first major American writer born in the West.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The US had about 850 vehicles for every 1,000 residents in 2022.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The Grand Canyon in Arizona was carved by the Colorado River.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Wine is produced in all fifty states, but about 84 percent of it comes from California.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Hawaii has six active volcanoes, including Kilauea and Mauna Loa.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The Tony Awards honor the best of live Broadway theater each year in Manhattan.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Before Hollywood, the American film industry was centered on the New York City area.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The first Olympic Games held in the United States were the 1904 Summer Olympics.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The Jazz Singer, released in 1927, was the world's first musical film with synchronized sound.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_States"
+                  },
+                  {
+                      "text":  "Baseball is still called \"the national pastime\", although it is no longer the most popular sport.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_States"
+                  },
+                  {
+                      "text":  "Surfing and Hawaiian shirts entered mainstream American culture from Hawaii.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_States"
+                  },
+                  {
+                      "text":  "Blue jeans are often seen as one of America's main contributions to world fashion.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_States"
+                  },
+                  {
+                      "text":  "Fall, faucet, diaper and candy are words often recognized as Americanisms.",
+                      "source":  "https://en.wikipedia.org/wiki/American_English"
+                  },
+                  {
+                      "text":  "The words raccoon, squash and moose came into English from Algonquian languages.",
+                      "source":  "https://en.wikipedia.org/wiki/American_English"
+                  },
+                  {
+                      "text":  "Noah Webster published An American Dictionary of the English Language in 1828. It helped set American spelling.",
+                      "source":  "https://en.wikipedia.org/wiki/American_English"
+                  },
+                  {
+                      "text":  "A fizzy drink is \"soda\" to many Americans, \"pop\" around the Great Lakes and often just \"coke\" in the South.",
+                      "source":  "https://en.wikipedia.org/wiki/American_English"
+                  },
+                  {
+                      "text":  "The chocolate chip cookie was invented in Massachusetts in the 1930s.",
+                      "source":  "https://en.wikipedia.org/wiki/American_cuisine"
+                  },
+                  {
+                      "text":  "Fortune cookies were invented in California in the early 1900s. In Asia they are known as an American-style food.",
+                      "source":  "https://en.wikipedia.org/wiki/American_cuisine"
+                  },
+                  {
+                      "text":  "Key lime pie is made with condensed milk, partly because fresh milk spoiled in the Florida Keys before refrigeration.",
+                      "source":  "https://en.wikipedia.org/wiki/American_cuisine"
+                  },
+                  {
+                      "text":  "Cincinnati chili, created by Macedonian immigrants, is served over spaghetti and topped with cheddar cheese.",
+                      "source":  "https://en.wikipedia.org/wiki/American_cuisine"
+                  },
+                  {
+                      "text":  "Alaskan king crab can weigh as much as 10 kilograms.",
+                      "source":  "https://en.wikipedia.org/wiki/American_cuisine"
+                  },
+                  {
+                      "text":  "Maple syrup, cranberries and blueberries are three foods native to New England.",
+                      "source":  "https://en.wikipedia.org/wiki/American_cuisine"
+                  },
+                  {
+                      "text":  "Yellowstone was the first national park in the United States.",
+                      "source":  "https://en.wikipedia.org/wiki/National_Park_Service"
+                  },
+                  {
+                      "text":  "The National Park Service was created on 25 August 1916.",
+                      "source":  "https://en.wikipedia.org/wiki/National_Park_Service"
+                  },
+                  {
+                      "text":  "Thanksgiving falls on the fourth Thursday of November, a date used across the whole country since 1941.",
+                      "source":  "https://en.wikipedia.org/wiki/Thanksgiving_(United_States)"
+                  },
+                  {
+                      "text":  "New York City has held the Macy's Thanksgiving Day Parade since 1924. Santa Claus traditionally rides on the final float.",
+                      "source":  "https://en.wikipedia.org/wiki/Thanksgiving_(United_States)"
                   }
               ]
 },

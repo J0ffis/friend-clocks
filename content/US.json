@@ -159,6 +159,926 @@
                       "lang":  "en-US",
                       "roman":  "",
                       "source":  "https://www.babbel.com/en/magazine/21-totally-useful-american-english-words-and-phrases"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Howdy!",
+                      "meaning":  "An informal hello, heard in some regions.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/howdy"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "How do you do?",
+                      "meaning":  "A formal, slightly old-fashioned greeting when you are introduced.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/how_do_you_do"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "What's cooking?",
+                      "meaning":  "What's happening? How are things?",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/what's_cooking"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "What's shaking?",
+                      "meaning":  "What's up? What's going on?",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/what's_shaking"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "What's new?",
+                      "meaning":  "A casual way to ask what has happened to you lately.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/what's_new"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "What's happening?",
+                      "meaning":  "An informal hello.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/what's_happening"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Long time no see.",
+                      "meaning":  "It's been a while since we last met.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/long_time_no_see"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hey there!",
+                      "meaning":  "An informal hello.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hey_there"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Good morning.",
+                      "meaning":  "A greeting for the first part of the day.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/good_morning"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Good afternoon.",
+                      "meaning":  "A rather formal hello or goodbye in the afternoon.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/good_afternoon"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Good evening.",
+                      "meaning":  "A fairly formal hello in the evening.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/good_evening"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Nice to meet you.",
+                      "meaning":  "Said when you are first introduced to someone.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nice_to_meet_you"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Rise and shine!",
+                      "meaning":  "A cheerful good morning to someone waking up.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/rise_and_shine"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "See you later, alligator!",
+                      "meaning":  "A playful goodbye.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/see_you_later,_alligator"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "In a while, crocodile!",
+                      "meaning":  "The playful reply to \"See you later, alligator!\"",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/in_a_while,_crocodile"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Later, gator!",
+                      "meaning":  "Goodbye, see you later.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/later,_gator"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Catch you later.",
+                      "meaning":  "An informal goodbye.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/catch_you_later"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "So long!",
+                      "meaning":  "Goodbye.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/so_long"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Happy trails!",
+                      "meaning":  "Best wishes to someone setting off.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/happy_trails"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Have a nice day.",
+                      "meaning":  "A polite goodbye in the daytime.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/have_a_nice_day"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Don't be a stranger.",
+                      "meaning":  "Keep in touch.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/don't_be_a_stranger"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sleep tight.",
+                      "meaning":  "Sleep well, usually said to family at bedtime.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sleep_tight"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To shoot the breeze",
+                      "meaning":  "To chat idly.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/shoot_the_breeze"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "The whole nine yards",
+                      "meaning":  "Everything, all the way.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/the_whole_nine_yards"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Monday-morning quarterback",
+                      "meaning":  "Someone who criticizes with the benefit of hindsight.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Monday-morning_quarterback"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A ballpark figure",
+                      "meaning":  "A rough but reasonable estimate.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ballpark_figure"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To touch base",
+                      "meaning":  "To make brief contact with someone.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/touch_base"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To step up to the plate",
+                      "meaning":  "To take action or accept responsibility.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/step_up_to_the_plate"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To take a rain check",
+                      "meaning":  "To put off accepting an offer until another time.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/take_a_rain_check"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To drop the ball",
+                      "meaning":  "To make a mistake or fail in your duty.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/drop_the_ball"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A slam dunk",
+                      "meaning":  "Something sure to be easy.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/slam_dunk"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To play hardball",
+                      "meaning":  "To use every means possible to get what you want.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/play_hardball"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To hit the road",
+                      "meaning":  "To set off or leave.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hit_the_road"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To hit the hay",
+                      "meaning":  "To go to bed.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hit_the_hay"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To hit the books",
+                      "meaning":  "To study hard.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hit_the_books"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A piece of cake",
+                      "meaning":  "Something very easy.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/piece_of_cake"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Easy as pie",
+                      "meaning":  "Very easy.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/easy_as_pie"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To bring home the bacon",
+                      "meaning":  "To earn the money a household lives on.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bring_home_the_bacon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To spill the beans",
+                      "meaning":  "To reveal a secret.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/spill_the_beans"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To cut to the chase",
+                      "meaning":  "To get to the point.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cut_to_the_chase"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To go whole hog",
+                      "meaning":  "To do something as completely as possible.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/go_whole_hog"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To pass the buck",
+                      "meaning":  "To shift responsibility or blame onto someone else.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pass_the_buck"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "The buck stops here.",
+                      "meaning":  "I take responsibility and won't pass it on.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/the_buck_stops_here"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "My bad.",
+                      "meaning":  "My fault, sorry.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/my_bad"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "You bet!",
+                      "meaning":  "Certainly! Also a casual reply to \"thank you\".",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/you_bet"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "You got it!",
+                      "meaning":  "Sure, no problem.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/you_got_it"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "No sweat.",
+                      "meaning":  "No problem.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/no_sweat"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Way to go!",
+                      "meaning":  "Well done!",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/way_to_go"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Heads up!",
+                      "meaning":  "Pay attention, watch out!",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/heads_up"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Knock on wood.",
+                      "meaning":  "Said, often while touching wood, to ward off bad luck after a hopeful remark.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/knock_on_wood"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To bark up the wrong tree",
+                      "meaning":  "To follow a false lead or a mistaken idea.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bark_up_the_wrong_tree"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "John Hancock",
+                      "meaning":  "A person's signature.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/John_Hancock"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To paint the town red",
+                      "meaning":  "To go out and celebrate wildly.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/paint_the_town_red"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "My two cents",
+                      "meaning":  "My opinion.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/two_cents"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A dime a dozen",
+                      "meaning":  "So common as to be worth almost nothing.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_dime_a_dozen"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Not my first rodeo",
+                      "meaning":  "I've been in this situation before.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/not_one's_first_rodeo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "All hat and no cattle",
+                      "meaning":  "Big talk with nothing behind it.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/all_hat_and_no_cattle"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To get out of Dodge",
+                      "meaning":  "To leave a difficult place in a hurry.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/get_out_of_Dodge"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To hit pay dirt",
+                      "meaning":  "To strike it rich or get lucky.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hit_pay_dirt"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To play possum",
+                      "meaning":  "To pretend to be asleep or dead.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/play_possum"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To eat crow",
+                      "meaning":  "To admit, with embarrassment, that you were wrong.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/eat_crow"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To talk turkey",
+                      "meaning":  "To talk plainly and seriously.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/talk_turkey"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To take the cake",
+                      "meaning":  "To rank first, to beat everything else.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/take_the_cake"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "That's the way the cookie crumbles.",
+                      "meaning":  "That's life.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/that's_the_way_the_cookie_crumbles"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Wake up and smell the coffee.",
+                      "meaning":  "Face reality and stop fooling yourself.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/wake_up_and_smell_the_coffee"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "From soup to nuts",
+                      "meaning":  "From start to finish.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/from_soup_to_nuts"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Small potatoes",
+                      "meaning":  "Something of little importance.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/small_potatoes"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To go Dutch",
+                      "meaning":  "To each pay your own share.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/go_Dutch"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To wing it",
+                      "meaning":  "To improvise with little preparation.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/wing_it"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To call it a day",
+                      "meaning":  "To stop working on something.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/call_it_a_day"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To play hooky",
+                      "meaning":  "To skip school or work without permission.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/play_hooky"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A happy camper",
+                      "meaning":  "Someone who is thoroughly content.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/happy_camper"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Elbow grease",
+                      "meaning":  "Hard physical effort, like scrubbing.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/elbow_grease"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A night owl",
+                      "meaning":  "Someone who stays up late.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/night_owl"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Potluck",
+                      "meaning":  "A shared meal made up of whatever the guests bring.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/potluck"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "When the going gets tough, the tough get going.",
+                      "meaning":  "Strong people work harder when things get hard.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Good fences make good neighbors.",
+                      "meaning":  "Clear boundaries keep relations friendly.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Paddle your own canoe.",
+                      "meaning":  "Rely on yourself.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "If it ain't broke, don't fix it.",
+                      "meaning":  "Don't try to improve something that already works well.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "What goes around comes around.",
+                      "meaning":  "How you treat others comes back to you.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Haste makes waste.",
+                      "meaning":  "Rushing leads to mistakes.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Two heads are better than one.",
+                      "meaning":  "Two people solve a problem better than one.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "An apple a day keeps the doctor away.",
+                      "meaning":  "Small healthy habits keep you well.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Don't bite off more than you can chew.",
+                      "meaning":  "Don't take on more than you can manage.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Don't bite the hand that feeds you.",
+                      "meaning":  "Don't turn on those who support you.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "The early bird gets the worm.",
+                      "meaning":  "Those who act or arrive first get the chance.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A rising tide lifts all boats.",
+                      "meaning":  "When things improve overall, everyone benefits.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Don't put all your eggs in one basket.",
+                      "meaning":  "Spread your risks.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "If at first you don't succeed, try, try again.",
+                      "meaning":  "Don't let failure stop you.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "You can lead a horse to water but you can't make it drink.",
+                      "meaning":  "You can offer someone a chance but you can't make them take it.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "The squeaky wheel gets the grease.",
+                      "meaning":  "Those who complain loudest get the attention.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "The grass is always greener on the other side.",
+                      "meaning":  "Other people's lot always looks better than your own.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Don't change horses in midstream.",
+                      "meaning":  "Don't switch plans or leaders halfway through.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Don't put the cart before the horse.",
+                      "meaning":  "Do things in the right order.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Every cloud has a silver lining.",
+                      "meaning":  "There is something good in every bad situation.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A penny saved is a penny earned.",
+                      "meaning":  "Saving money is as good as making it.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Look before you leap.",
+                      "meaning":  "Think about the risks before you act.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Measure twice, cut once.",
+                      "meaning":  "Check carefully before doing something you can't undo.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "There's no such thing as a free lunch.",
+                      "meaning":  "Everything has a cost somewhere.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Good things come in small packages.",
+                      "meaning":  "Small things can be very valuable.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A watched pot never boils.",
+                      "meaning":  "Time drags when you wait for something.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "An ounce of prevention is worth a pound of cure.",
+                      "meaning":  "Preventing trouble is easier than fixing it.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Rome wasn't built in a day.",
+                      "meaning":  "Great things take time.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "If the shoe fits, wear it.",
+                      "meaning":  "If the remark applies to you, accept it.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A rolling stone gathers no moss.",
+                      "meaning":  "Someone always on the move doesn't settle or collect ties.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "It takes two to tango.",
+                      "meaning":  "Both sides share responsibility.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "One good turn deserves another.",
+                      "meaning":  "Repay kindness with kindness.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "It takes a village to raise a child.",
+                      "meaning":  "Bringing up a child needs a whole community.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Learn to walk before you run.",
+                      "meaning":  "Master the basics first.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Waste not, want not.",
+                      "meaning":  "If you don't waste things, you won't go without.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Many hands make light work.",
+                      "meaning":  "A job is easier when people share it.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Where there is a will, there is a way.",
+                      "meaning":  "If you want something enough, you will find a way.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A stitch in time saves nine.",
+                      "meaning":  "Fixing a small problem now prevents a bigger one.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Don't make a mountain out of a molehill.",
+                      "meaning":  "Don't treat a small problem as a big one.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Slow and steady wins the race.",
+                      "meaning":  "Patient effort beats rushing.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
                   }
               ],
     "facts":  [
@@ -193,6 +1113,182 @@
                   {
                       "text":  "The US mostly uses customary units, and its fluid ounce is slightly bigger than the British imperial one.",
                       "source":  "https://en.wikivoyage.org/wiki/United_States_of_America"
+                  },
+                  {
+                      "text":  "Denali in Alaska, at 20,310 feet, is the highest peak in the country and in all of North America.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The National Park Service looks after 64 national parks, along with hundreds of other protected sites.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The US has the longest road network in the world, about 4 million miles of it.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The world's busiest airport by passenger numbers is Hartsfield–Jackson in Atlanta, Georgia.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Most of the world's tornadoes happen in the United States, mainly in the area nicknamed Tornado Alley.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "A supervolcano lies beneath Yellowstone National Park. Its caldera is the largest volcanic feature on the continent.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The name America comes from the explorer Amerigo Vespucci. German mapmakers first used it as a place name in 1507.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The phrase \"United States of America\" is documented from January 1776, six months before the Declaration of Independence.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Independence was formally declared on 2 July 1776, two days before the Declaration of Independence.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "In 1969, NASA's Apollo 11 mission made the first crewed landing on the Moon.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Jazz grew out of blues and ragtime in the early 20th century.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Country music took shape in the 1920s, bluegrass in the 1940s and rock and roll in the 1950s.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "New York's Metropolitan Museum of Art is the largest art museum in the country and the fourth largest in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Basketball, volleyball, skateboarding and snowboarding were all invented in the United States.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Drive-in restaurants appeared in the 1920s, and by the 1940s drive-throughs had begun to replace them.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Hawaiian is officially recognized in Hawaii, and Alaska recognizes twenty Native languages.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The United States is one of the world's 17 megadiverse countries.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "About 784 bird species and 428 mammal species live in the United States.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Mark Twain was the first major American writer born in the West.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The US had about 850 vehicles for every 1,000 residents in 2022.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The Grand Canyon in Arizona was carved by the Colorado River.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Wine is produced in all fifty states, but about 84 percent of it comes from California.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Hawaii has six active volcanoes, including Kilauea and Mauna Loa.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The Tony Awards honor the best of live Broadway theater each year in Manhattan.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "Before Hollywood, the American film industry was centered on the New York City area.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The first Olympic Games held in the United States were the 1904 Summer Olympics.",
+                      "source":  "https://en.wikipedia.org/wiki/United_States"
+                  },
+                  {
+                      "text":  "The Jazz Singer, released in 1927, was the world's first musical film with synchronized sound.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_States"
+                  },
+                  {
+                      "text":  "Baseball is still called \"the national pastime\", although it is no longer the most popular sport.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_States"
+                  },
+                  {
+                      "text":  "Surfing and Hawaiian shirts entered mainstream American culture from Hawaii.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_States"
+                  },
+                  {
+                      "text":  "Blue jeans are often seen as one of America's main contributions to world fashion.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_States"
+                  },
+                  {
+                      "text":  "Fall, faucet, diaper and candy are words often recognized as Americanisms.",
+                      "source":  "https://en.wikipedia.org/wiki/American_English"
+                  },
+                  {
+                      "text":  "The words raccoon, squash and moose came into English from Algonquian languages.",
+                      "source":  "https://en.wikipedia.org/wiki/American_English"
+                  },
+                  {
+                      "text":  "Noah Webster published An American Dictionary of the English Language in 1828. It helped set American spelling.",
+                      "source":  "https://en.wikipedia.org/wiki/American_English"
+                  },
+                  {
+                      "text":  "A fizzy drink is \"soda\" to many Americans, \"pop\" around the Great Lakes and often just \"coke\" in the South.",
+                      "source":  "https://en.wikipedia.org/wiki/American_English"
+                  },
+                  {
+                      "text":  "The chocolate chip cookie was invented in Massachusetts in the 1930s.",
+                      "source":  "https://en.wikipedia.org/wiki/American_cuisine"
+                  },
+                  {
+                      "text":  "Fortune cookies were invented in California in the early 1900s. In Asia they are known as an American-style food.",
+                      "source":  "https://en.wikipedia.org/wiki/American_cuisine"
+                  },
+                  {
+                      "text":  "Key lime pie is made with condensed milk, partly because fresh milk spoiled in the Florida Keys before refrigeration.",
+                      "source":  "https://en.wikipedia.org/wiki/American_cuisine"
+                  },
+                  {
+                      "text":  "Cincinnati chili, created by Macedonian immigrants, is served over spaghetti and topped with cheddar cheese.",
+                      "source":  "https://en.wikipedia.org/wiki/American_cuisine"
+                  },
+                  {
+                      "text":  "Alaskan king crab can weigh as much as 10 kilograms.",
+                      "source":  "https://en.wikipedia.org/wiki/American_cuisine"
+                  },
+                  {
+                      "text":  "Maple syrup, cranberries and blueberries are three foods native to New England.",
+                      "source":  "https://en.wikipedia.org/wiki/American_cuisine"
+                  },
+                  {
+                      "text":  "Yellowstone was the first national park in the United States.",
+                      "source":  "https://en.wikipedia.org/wiki/National_Park_Service"
+                  },
+                  {
+                      "text":  "The National Park Service was created on 25 August 1916.",
+                      "source":  "https://en.wikipedia.org/wiki/National_Park_Service"
+                  },
+                  {
+                      "text":  "Thanksgiving falls on the fourth Thursday of November, a date used across the whole country since 1941.",
+                      "source":  "https://en.wikipedia.org/wiki/Thanksgiving_(United_States)"
+                  },
+                  {
+                      "text":  "New York City has held the Macy's Thanksgiving Day Parade since 1924. Santa Claus traditionally rides on the final float.",
+                      "source":  "https://en.wikipedia.org/wiki/Thanksgiving_(United_States)"
                   }
               ]
 }
