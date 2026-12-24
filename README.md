@@ -56,3 +56,13 @@ Countries in `data.js` get several holidays, sayings and fun facts. All others i
 To change content, edit `content/<CODE>.json` (format in `content/FORMAT.md`), then run `sh build-content.sh`.
 
 Entries sourced from Wikimedia projects (Wikiquote, Wikivoyage, Wiktionary, Wikipedia, Wikibooks) are adapted under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); each links to its page.
+
+## Checking before you publish
+
+With [Node](https://nodejs.org) 18 or newer, run `node check-content.js`. There is nothing to install, and it changes no files. It checks that:
+
+- every file in `content/` is valid JSON and follows `content/FORMAT.md`
+- `content.js` matches a fresh build of `content/`
+- every script parses, and every time zone in `data.js` and `world.js` exists
+
+On Windows, run it from Git Bash, because the build script needs `sh`. GitHub runs the same check on every pull request and every push to `main`.
