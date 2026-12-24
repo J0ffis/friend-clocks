@@ -306,7 +306,7 @@ function tick() {
 
 // Extra words people might type for a country.
 const ALIASES = {
-  US: "usa america", GB: "uk britain england wales", NL: "holland", CZ: "czech republic",
+  US: "us usa america", GB: "uk britain england wales", NL: "holland", CZ: "czech republic",
   KR: "korea", KP: "korea", CI: "ivory coast", TR: "turkey", MM: "burma", SZ: "swaziland", AE: "uae dubai",
 };
 
@@ -314,13 +314,17 @@ const plain = (text) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase
 
 function listCountries(query, selected) {
   const words = plain(query).split(/\s+/).filter(Boolean);
+  // "usa" is the United States before it's Hausa, then names that start with the search.
+  const rank = ([code, c]) => {
+    if (ALIASES[code]?.split(" ").includes(plain(query).trim())) return 0;
+    return plain(c.country).startsWith(plain(query)) ? 1 : 2;
+  };
   const matches = Object.entries(CULTURES)
     .filter(([code, c]) => {
       const haystack = plain(`${c.country} ${c.language} ${code} ${ALIASES[code] ?? ""}`);
       return words.every((word) => haystack.includes(word));
     })
-    // Names that start with the search come first.
-    .sort((a, b) => plain(b[1].country).startsWith(plain(query)) - plain(a[1].country).startsWith(plain(query)) || a[1].country.localeCompare(b[1].country));
+    .sort((a, b) => rank(a) - rank(b) || a[1].country.localeCompare(b[1].country));
   const select = $("f-country");
   select.replaceChildren(...matches.map(([code, c]) => new Option(`${c.flag} ${c.country}`, code)));
   select.value = matches.some(([code]) => code === selected) && !query ? selected : matches[0]?.[0] ?? "";
@@ -360,14 +364,31 @@ function openDialog(friend) {
   $("f-country").selectedOptions[0]?.scrollIntoView({ block: "nearest" });
 }
 
+// Shows the picked country in the search box and moves on to what's left to do.
+function confirmCountry() {
+  const country = $("f-country").value;
+  if (!country) return;
+  $("f-search").value = CULTURES[country].country;
+  const next = $("f-zone-pick").hidden ? document.querySelector("#friend-form [type=submit]") : $("f-zone");
+  next.focus();
+}
+
 function setup() {
   $("f-search").addEventListener("input", (e) => {
     listCountries(e.target.value, $("f-country").value);
     showZones($("f-country").value);
   });
-  // Enter in the search box shouldn't save the form.
-  $("f-search").addEventListener("keydown", (e) => {
-    if (e.key === "Enter") e.preventDefault();
+  // Enter picks the highlighted country instead of saving the form.
+  for (const id of ["f-search", "f-country"]) {
+    $(id).addEventListener("keydown", (e) => {
+      if (e.key !== "Enter" || e.isComposing) return;
+      e.preventDefault();
+      if (!e.repeat) confirmCountry();
+    });
+  }
+  // Holding Enter to pick a country shouldn't run on into Save.
+  $("friend-form").addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && e.repeat) e.preventDefault();
   });
   $("f-country").addEventListener("change", (e) => showZones(e.target.value));
 
