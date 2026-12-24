@@ -378,6 +378,18 @@ function setup() {
     listCountries(e.target.value, $("f-country").value);
     showZones($("f-country").value);
   });
+  // Up and down move the highlight without leaving the search box.
+  $("f-search").addEventListener("keydown", (e) => {
+    const step = { ArrowUp: -1, ArrowDown: 1 }[e.key];
+    if (!step || e.isComposing) return;
+    e.preventDefault();
+    const select = $("f-country");
+    const option = select.options[select.selectedIndex + step];
+    if (!option) return;
+    option.selected = true;
+    option.scrollIntoView({ block: "nearest" });
+    showZones(select.value);
+  });
   // Enter picks the highlighted country instead of saving the form.
   for (const id of ["f-search", "f-country"]) {
     $(id).addEventListener("keydown", (e) => {
