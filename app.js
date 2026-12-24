@@ -146,8 +146,76 @@ const viewedDate = () => new Date(Date.now() + shiftHours * 3600000);
 const timeText = (date, zone) =>
   new Intl.DateTimeFormat("en-US", { timeZone: zone, hour: "numeric", minute: "2-digit", hour12: state.hour12 }).format(date);
 
+// Friends whose clocks always agree, daylight saving included, share a stack.
+function stacks(friends) {
+  const groups = zoneChoices([...new Set(friends.map((f) => f.zone))]);
+  return groups.map((zones) => friends.filter((f) => zones.includes(f.zone)));
+}
+
+// Cards overlap with only their name strips showing, and one card at a time is open.
+// The strips never move, so the pointer can't end up over a different friend.
+function stackCards(cards, openId) {
+  const stack = document.createElement("div");
+  stack.className = "stack";
+  stack.style.setProperty("--count", cards.length);
+  let timer;
+  let kept = false;
+  const open = (card) => {
+    for (const other of cards) {
+      other.classList.toggle("open", other === card);
+      other.querySelector(".strip").setAttribute("aria-expanded", other === card);
+    }
+  };
+  cards.forEach((card, index) => {
+    card.style.setProperty("--index", index);
+    const strip = document.createElement("button");
+    strip.className = "strip";
+    const title = card.querySelector("h2");
+    strip.append(...title.childNodes);
+    title.append(strip);
+    // The short wait lets the pointer cross other strips on its way down to the open card.
+    card.addEventListener("pointerenter", (e) => {
+      if (e.pointerType === "mouse" && !kept) timer = setTimeout(open, 150, card);
+    });
+    card.addEventListener("pointerleave", () => clearTimeout(timer));
+    // A click keeps the card open until the pointer leaves the stack.
+    card.addEventListener("click", () => {
+      clearTimeout(timer);
+      kept = true;
+      open(card);
+    });
+  });
+  stack.addEventListener("pointerleave", () => (kept = false));
+  open(cards.find((card) => card.dataset.id === openId) ?? cards.at(-1));
+  stack.append(...cards);
+  return stack;
+}
+
+function buildCard(friend) {
+  const card = $("card-template").content.firstElementChild.cloneNode(true);
+  card.dataset.id = friend.id;
+  card.querySelector(".edit").addEventListener("click", () => openDialog(friend));
+  const remove = card.querySelector(".remove");
+  remove.addEventListener("click", () => {
+    if (remove.dataset.armed) {
+      state.friends = state.friends.filter((f) => f.id !== friend.id);
+      save();
+      render();
+      return;
+    }
+    remove.dataset.armed = "1";
+    remove.textContent = "Click again to remove";
+    setTimeout(() => {
+      delete remove.dataset.armed;
+      remove.textContent = "Remove";
+    }, 3000);
+  });
+  return card;
+}
+
 function render() {
   const main = $("clocks");
+  const openIds = [...main.querySelectorAll(".stack .open")].map((card) => card.dataset.id);
   main.replaceChildren();
   if (!state.friends.length) {
     const p = document.createElement("p");
@@ -157,26 +225,10 @@ function render() {
   }
   const now = new Date();
   const sorted = [...state.friends].sort((a, b) => wallClock(now, a.zone) - wallClock(now, b.zone) || a.name.localeCompare(b.name));
-  for (const friend of sorted) {
-    const card = $("card-template").content.firstElementChild.cloneNode(true);
-    card.dataset.id = friend.id;
-    card.querySelector(".edit").addEventListener("click", () => openDialog(friend));
-    const remove = card.querySelector(".remove");
-    remove.addEventListener("click", () => {
-      if (remove.dataset.armed) {
-        state.friends = state.friends.filter((f) => f.id !== friend.id);
-        save();
-        render();
-        return;
-      }
-      remove.dataset.armed = "1";
-      remove.textContent = "Click again to remove";
-      setTimeout(() => {
-        delete remove.dataset.armed;
-        remove.textContent = "Remove";
-      }, 3000);
-    });
-    main.append(card);
+  for (const group of stacks(sorted)) {
+    const cards = group.map(buildCard);
+    const openId = group.find((f) => openIds.includes(f.id))?.id;
+    main.append(cards.length > 1 ? stackCards(cards, openId) : cards[0]);
   }
   tick();
 }
@@ -208,7 +260,8 @@ function tick() {
     set(".flag", culture.flag);
     set(".name", friend.name);
     set(".sky", icon);
-    set(".zone", `${culture.country} · ${friend.zone.replaceAll("_", " ")}`);
+    set(".who", friend.name);
+    set(".place", `${culture.country} · ${friend.zone.replaceAll("_", " ")}`);
     set(".time", timeText(date, friend.zone));
     card.querySelector(".trip").hidden = !friend.until;
     if (friend.until) set(".trip", tripText(friend, date));

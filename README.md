@@ -3,6 +3,7 @@
 A little clock board for friends in other time zones.
 
 - A clock per friend, with how far ahead or behind you they are
+- Friends in the same time zone share a stack of cards: hover or tap a name to see that friend's saying and fun fact
 - "Probably asleep" and "good time to chat" hints
 - Temporary clocks for friends who are traveling, which remove themselves when the trip ends
 - A "plan a call" slider to preview the next 48 hours
