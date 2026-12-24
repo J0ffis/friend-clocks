@@ -57,6 +57,31 @@ main { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax
 .card-actions { margin-top: auto; padding-top: .8rem; display: flex; gap: .5rem; justify-content: flex-end; }
 .card-actions button { font-size: .85rem; padding: .25rem .6rem; }
 
+/* Every card in a stack shares one grid cell and is as tall as the tallest, so opening one moves nothing. */
+.stack { --strip: 3rem; display: grid; }
+.stack .card { -webkit-tap-highlight-color: transparent; grid-area: 1 / 1; min-width: 0; margin-top: calc(var(--index) * var(--strip)); padding-top: 0; }
+.stack .card-head {
+  flex: none; height: calc(var(--strip) - 6px);
+  margin-bottom: calc((var(--count) - 1 - var(--index)) * var(--strip));
+}
+.stack h2 { min-width: 0; flex: 1; }
+.stack .strip {
+  display: block; width: 100%; padding: 0; border: 0; background: none; text-align: left;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.stack .card:not(.open) {
+  margin-inline: 6px; padding-inline: calc(1.2rem - 6px);
+  clip-path: inset(0 0 calc(100% - var(--strip)) round 14px 14px 0 0);
+  background: color-mix(in srgb, var(--card), var(--bg)); cursor: pointer;
+}
+.stack .card:not(.open):hover h2 { color: var(--accent); }
+.stack .card:not(.open) h2 { font-size: 1.05rem; font-weight: 500; }
+.stack .card:not(.open) > :not(.card-head) { visibility: hidden; }
+/* Other strips can sit between an open card's name and its details, so the details repeat the name. */
+.who { display: none; color: var(--text); }
+.who::after { content: " · "; }
+.stack .card:not(:last-child) .who { display: inline; }
+
 dialog {
   background: var(--card); color: var(--text); border: 1px solid var(--line);
   border-radius: 14px; width: min(380px, 92vw);
