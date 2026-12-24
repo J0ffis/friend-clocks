@@ -159,6 +159,950 @@
                       "lang":  "fr-FR",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "À bon chat, bon rat.",
+                      "meaning":  "To a good cat, a good rat: opponents who are well matched.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_bon_chat,_bon_rat"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "À chaque jour suffit sa peine.",
+                      "meaning":  "Each day has enough trouble of its own.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_chaque_jour_suffit_sa_peine"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "À cheval donné on ne regarde pas les dents.",
+                      "meaning":  "Don't look a gift horse in the mouth.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_cheval_donn%C3%A9_on_ne_regarde_pas_les_dents"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "À cœur vaillant rien d'impossible.",
+                      "meaning":  "To a brave heart nothing is impossible.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_c%C5%93ur_vaillant_rien_d'impossible"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "À la guerre comme à la guerre.",
+                      "meaning":  "You have to make do with what you have.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_la_guerre_comme_%C3%A0_la_guerre"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "À quelque chose malheur est bon.",
+                      "meaning":  "Every cloud has a silver lining.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_quelque_chose_malheur_est_bon"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "À Rome, fais comme les Romains.",
+                      "meaning":  "When in Rome, do as the Romans do.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_Rome,_fais_comme_les_Romains"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Après l'effort, le réconfort.",
+                      "meaning":  "After effort comes comfort.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/apr%C3%A8s_l'effort,_le_r%C3%A9confort"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Au royaume des aveugles, les borgnes sont rois.",
+                      "meaning":  "In the land of the blind, the one-eyed man is king.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/au_royaume_des_aveugles,_les_borgnes_sont_rois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Autres temps, autres mœurs.",
+                      "meaning":  "Other times, other customs.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/autres_temps,_autres_m%C5%93urs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Aux grands maux, les grands remèdes.",
+                      "meaning":  "Desperate times call for desperate measures.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/aux_grands_maux_les_grands_rem%C3%A8des"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Avec des si on mettrait Paris en bouteille.",
+                      "meaning":  "With enough \"ifs\" you could put Paris in a bottle: wishing changes nothing.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/avec_des_si_on_mettrait_Paris_en_bouteille"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bien mal acquis ne profite jamais.",
+                      "meaning":  "Ill-gotten gains never prosper.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bien_mal_acquis_ne_profite_jamais"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ce n'est pas à un vieux singe qu'on apprend à faire des grimaces.",
+                      "meaning":  "You can't teach an old monkey to pull faces: experience knows best.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ce_n'est_pas_%C3%A0_un_vieux_singe_qu'on_apprend_%C3%A0_faire_des_grimaces"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "C'est au fruit que l'on connaît l'arbre.",
+                      "meaning":  "You know the tree by its fruit.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c'est_au_fruit_que_l'on_conna%C3%AEt_l'arbre"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "C'est dans le besoin qu'on reconnaît ses vrais amis.",
+                      "meaning":  "A friend in need is a friend indeed.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c'est_dans_le_besoin_qu'on_reconna%C3%AEt_ses_vrais_amis"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "C'est dans les vieux pots qu'on fait la meilleure soupe.",
+                      "meaning":  "The best soup is made in old pots: tried and tested ways are best.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c'est_dans_les_vieux_pots_qu'on_fait_la_meilleure_soupe"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "C'est l'intention qui compte.",
+                      "meaning":  "It's the thought that counts.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c'est_l'intention_qui_compte"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chacun son métier, les vaches seront bien gardées.",
+                      "meaning":  "If everyone sticks to their own trade, the cows will be well looked after.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chacun_son_m%C3%A9tier,_les_vaches_seront_bien_gard%C3%A9es"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chaque chose en son temps.",
+                      "meaning":  "Everything in its own time.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chaque_chose_en_son_temps"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Charbonnier est maître chez soi.",
+                      "meaning":  "Even a charcoal burner is master in his own home.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/charbonnier_est_ma%C3%AEtre_chez_soi"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Charité bien ordonnée commence par soi-même.",
+                      "meaning":  "Charity begins at home.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/charit%C3%A9_bien_ordonn%C3%A9e_commence_par_soi-m%C3%AAme"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chassez le naturel, il revient au galop.",
+                      "meaning":  "Chase away your nature and it gallops back: a leopard can't change its spots.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chassez_le_naturel,_il_revient_au_galop"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chien qui aboie ne mord pas.",
+                      "meaning":  "A barking dog doesn't bite.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chien_qui_aboie_ne_mord_pas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Choisir, c'est renoncer.",
+                      "meaning":  "To choose is to give something up.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/choisir_c'est_renoncer"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chose promise, chose due.",
+                      "meaning":  "A promise is a promise.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chose_promise,_chose_due"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Comme on fait son lit, on se couche.",
+                      "meaning":  "As you make your bed, so you must lie in it.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/comme_on_fait_son_lit_on_se_couche"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Comparaison n'est pas raison.",
+                      "meaning":  "Comparisons don't prove anything.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/comparaison_n'est_pas_raison"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Demain est un autre jour.",
+                      "meaning":  "Tomorrow is another day.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/demain_est_un_autre_jour"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Des goûts et des couleurs, on ne discute pas.",
+                      "meaning":  "There's no accounting for taste.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/des_go%C3%BBts_et_des_couleurs,_on_ne_discute_pas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "En avril ne te découvre pas d'un fil, en mai fais ce qu'il te plaît.",
+                      "meaning":  "In April don't take off a thread; in May do as you please.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/en_avril_ne_te_d%C3%A9couvre_pas_d'un_fil,_en_mai_fais_ce_qu'il_te_pla%C3%AEt"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Entre deux maux, il faut choisir le moindre.",
+                      "meaning":  "Choose the lesser of two evils.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/entre_deux_maux,_il_faut_choisir_le_moindre"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Faute avouée est à moitié pardonnée.",
+                      "meaning":  "A fault confessed is half forgiven.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/faute_avou%C3%A9e_est_%C3%A0_moiti%C3%A9_pardonn%C3%A9e"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Faute de grives on mange des merles.",
+                      "meaning":  "For lack of thrushes you eat blackbirds: beggars can't be choosers.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/faute_de_grives_on_mange_des_merles"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il faut de tout pour faire un monde.",
+                      "meaning":  "It takes all sorts to make a world.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_faut_de_tout_pour_faire_un_monde"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il faut se méfier de l'eau qui dort.",
+                      "meaning":  "Beware of still water: still waters run deep.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_faut_se_m%C3%A9fier_de_l'eau_qui_dort"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il ne faut pas dire, fontaine, je ne boirai pas de ton eau.",
+                      "meaning":  "Never say never. Literally, don't tell the fountain you won't drink its water.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_ne_faut_pas_dire,_fontaine,_je_ne_boirai_pas_de_ton_eau"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il n'y a que le premier pas qui coûte.",
+                      "meaning":  "The first step is the hardest.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_n'y_a_que_le_premier_pas_qui_co%C3%BBte"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il n'y a pas de sot métier.",
+                      "meaning":  "No honest job is beneath anyone.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_n'y_a_pas_de_sot_m%C3%A9tier"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il y a loin de la coupe aux lèvres.",
+                      "meaning":  "There's many a slip between cup and lip.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_y_a_loin_de_la_coupe_aux_l%C3%A8vres"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il y a un temps pour tout.",
+                      "meaning":  "There is a time for everything.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/il_y_a_un_temps_pour_tout"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Impossible n'est pas français.",
+                      "meaning":  "\"Impossible\" isn't French: nothing is impossible.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/impossible_n'est_pas_fran%C3%A7ais"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Jamais deux sans trois.",
+                      "meaning":  "Things always come in threes.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/jamais_deux_sans_trois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La faim fait sortir le loup du bois.",
+                      "meaning":  "Hunger drives the wolf out of the woods.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_faim_fait_sortir_le_loup_du_bois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La fortune sourit aux audacieux.",
+                      "meaning":  "Fortune favours the bold.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_fortune_sourit_aux_audacieux"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La nuit porte conseil.",
+                      "meaning":  "Sleep on it.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_nuit_porte_conseil"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La nuit, tous les chats sont gris.",
+                      "meaning":  "At night all cats are grey.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_nuit,_tous_les_chats_sont_gris"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La parole est d'argent, le silence est d'or.",
+                      "meaning":  "Speech is silver, silence is golden.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_parole_est_d'argent,_le_silence_est_d'or"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La vérité sort de la bouche des enfants.",
+                      "meaning":  "Truth comes out of the mouths of children.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_v%C3%A9rit%C3%A9_sort_de_la_bouche_des_enfants"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "L'argent ne fait pas le bonheur.",
+                      "meaning":  "Money can't buy happiness.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/l'argent_ne_fait_pas_le_bonheur"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "L'avenir appartient à ceux qui se lèvent tôt.",
+                      "meaning":  "The future belongs to those who get up early.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/l'avenir_appartient_%C3%A0_ceux_qui_se_l%C3%A8vent_t%C3%B4t"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Le mieux est l'ennemi du bien.",
+                      "meaning":  "The better is the enemy of the good.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/le_mieux_est_l'ennemi_du_bien"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Les bons comptes font les bons amis.",
+                      "meaning":  "Debts paid keep friends friendly.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/les_bons_comptes_font_les_bons_amis"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Les chiens ne font pas des chats.",
+                      "meaning":  "Dogs don't have kittens: the apple doesn't fall far from the tree.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/les_chiens_ne_font_pas_des_chats"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Les cordonniers sont toujours les plus mal chaussés.",
+                      "meaning":  "Shoemakers are always the worst shod.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/les_cordonniers_sont_toujours_les_plus_mal_chauss%C3%A9s"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Les murs ont des oreilles.",
+                      "meaning":  "Walls have ears.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/les_murs_ont_des_oreilles"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Les petits ruisseaux font les grandes rivières.",
+                      "meaning":  "Small streams make big rivers: little things add up.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/les_petits_ruisseaux_font_les_grandes_rivi%C3%A8res"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "L'habit ne fait pas le moine.",
+                      "meaning":  "The robe doesn't make the monk: don't judge by appearances.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/l'habit_ne_fait_pas_le_moine"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "L'union fait la force.",
+                      "meaning":  "There is strength in numbers.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/l'union_fait_la_force"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mariage pluvieux, mariage heureux.",
+                      "meaning":  "Rain on a wedding day brings good luck.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mariage_pluvieux,_mariage_heureux"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mieux vaut prévenir que guérir.",
+                      "meaning":  "Prevention is better than cure.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mieux_vaut_pr%C3%A9venir_que_gu%C3%A9rir"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Noël au balcon, Pâques au tison.",
+                      "meaning":  "A warm Christmas means a cold Easter.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/No%C3%ABl_au_balcon,_P%C3%A2ques_au_tison"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "On ne fait pas d'omelette sans casser des œufs.",
+                      "meaning":  "You can't make an omelette without breaking eggs.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/on_ne_fait_pas_d'omelette_sans_casser_des_%C5%93ufs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Paris ne s'est pas fait en un jour.",
+                      "meaning":  "Rome wasn't built in a day.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Paris_ne_s'est_pas_fait_en_un_jour"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Pas de nouvelles, bonnes nouvelles.",
+                      "meaning":  "No news is good news.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pas_de_nouvelles,_bonnes_nouvelles"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Petit à petit, l'oiseau fait son nid.",
+                      "meaning":  "Little by little the bird builds its nest.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/petit_%C3%A0_petit,_l'oiseau_fait_son_nid"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Pierre qui roule n'amasse pas mousse.",
+                      "meaning":  "A rolling stone gathers no moss.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pierre_qui_roule_n'amasse_pas_mousse"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Plus on est de fous, plus on rit.",
+                      "meaning":  "The more the merrier.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/plus_on_est_de_fous,_plus_on_rit"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quand le chat n'est pas là, les souris dansent.",
+                      "meaning":  "When the cat's away, the mice dance.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quand_le_chat_n'est_pas_l%C3%A0,_les_souris_dansent"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Qui va à la chasse perd sa place.",
+                      "meaning":  "Leave your seat and you lose it.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/qui_va_%C3%A0_la_chasse_perd_sa_place"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Qui vivra verra.",
+                      "meaning":  "Time will tell.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/qui_vivra_verra"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Rira bien qui rira le dernier.",
+                      "meaning":  "He who laughs last laughs best.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/rira_bien_qui_rira_le_dernier"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tous les chemins mènent à Rome.",
+                      "meaning":  "All roads lead to Rome.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tous_les_chemins_m%C3%A8nent_%C3%A0_Rome"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tout ce qui brille n'est pas or.",
+                      "meaning":  "All that glitters is not gold.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tout_ce_qui_brille_n'est_pas_or"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Un tiens vaut mieux que deux tu l'auras.",
+                      "meaning":  "One thing in hand is better than two promised.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/un_tiens_vaut_mieux_que_deux_tu_l'auras"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Une hirondelle ne fait pas le printemps.",
+                      "meaning":  "One swallow doesn't make a spring.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/une_hirondelle_ne_fait_pas_le_printemps"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Coucou !",
+                      "meaning":  "Hey there! Used with friends and family.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/coucou"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Allô ?",
+                      "meaning":  "Hello? Used when answering the phone.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/all%C3%B4"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Rebonjour !",
+                      "meaning":  "Hello again!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/rebonjour"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ça gaze ?",
+                      "meaning":  "How's things? (informal)",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A7a_gaze"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Comment ça va ?",
+                      "meaning":  "How are you?",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bienvenue !",
+                      "meaning":  "Welcome!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bienvenue"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "À bientôt !",
+                      "meaning":  "See you soon!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_bient%C3%B4t"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "À plus tard.",
+                      "meaning":  "See you later.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_plus_tard"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "À plus !",
+                      "meaning":  "See you! (informal)",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_plus"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "À la revoyure !",
+                      "meaning":  "See you! (informal)",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_la_revoyure"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "À un de ces quatre !",
+                      "meaning":  "See you one of these days! (informal)",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A0_un_de_ces_quatre"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bonne journée !",
+                      "meaning":  "Have a nice day!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bonne_journ%C3%A9e"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bonne soirée !",
+                      "meaning":  "Have a good evening!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bonne_soir%C3%A9e"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bonne après-midi !",
+                      "meaning":  "Have a good afternoon!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bonne_apr%C3%A8s-midi"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bon vent !",
+                      "meaning":  "Safe journey! It can also mean \"good riddance\".",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bon_vent"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bon voyage !",
+                      "meaning":  "Have a good trip!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bon_voyage"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bonne année !",
+                      "meaning":  "Happy New Year!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bonne_ann%C3%A9e"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Joyeux Noël !",
+                      "meaning":  "Merry Christmas!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/joyeux_No%C3%ABl"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Joyeux anniversaire !",
+                      "meaning":  "Happy birthday!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bonnes vacances !",
+                      "meaning":  "Enjoy your holiday!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bonnes fêtes !",
+                      "meaning":  "Happy holidays!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Faites de beaux rêves.",
+                      "meaning":  "Sweet dreams.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Le devoir m'appelle.",
+                      "meaning":  "Duty calls, I have to go.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/le_devoir_m'appelle"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bien, merci.",
+                      "meaning":  "Fine, thank you.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Comment vous appelez-vous ?",
+                      "meaning":  "What is your name? (formal)",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "S'il te plaît.",
+                      "meaning":  "Please. (informal)",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Je suis désolé(e).",
+                      "meaning":  "I'm sorry.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Parlez-vous anglais ?",
+                      "meaning":  "Do you speak English?",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Attention !",
+                      "meaning":  "Look out!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Au secours !",
+                      "meaning":  "Help!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Où sont les toilettes ?",
+                      "meaning":  "Where is the toilet?",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Qu'est-ce que c'est ?",
+                      "meaning":  "What is it?",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Quelle heure est-il ?",
+                      "meaning":  "What time is it?",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Comment ça s'écrit ?",
+                      "meaning":  "How is that spelt?",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "C'est urgent !",
+                      "meaning":  "It's an emergency!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Je me suis perdu(e).",
+                      "meaning":  "I'm lost.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Laissez-moi tranquille !",
+                      "meaning":  "Leave me alone!",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "La rentrée",
+                      "meaning":  "The start of the school year.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bon marché",
+                      "meaning":  "Cheap.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Aujourd'hui",
+                      "meaning":  "Today.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Le week-end",
+                      "meaning":  "The weekend.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "La semaine prochaine",
+                      "meaning":  "Next week.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
                   }
               ],
     "facts":  [
@@ -193,6 +1137,182 @@
                   {
                       "text":  "The Assumption, in mid-August, is a public holiday.",
                       "source":  "https://en.wikivoyage.org/wiki/France"
+                  },
+                  {
+                      "text":  "Mont Blanc, in the Alps, is the highest point in Western Europe, at about 4,810 metres.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Metropolitan France is the largest country in the European Union by area.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Thanks to its overseas territories, France has the second-largest maritime economic zone in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The Louvre is the most visited art museum in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The Musée de l'Orangerie in Paris is home to eight huge Water Lilies murals by Claude Monet.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "France is the world's top tourist destination, with 102 million foreign visitors in 2025.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The Académie française has watched over the French language since 1635, but its advice has no legal force.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "France was one of the first countries to create an environment ministry, in 1971.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Gothic architecture was born in the Paris region. It was originally called Opus Francigenum, \"French work\".",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "French kings were crowned in the Gothic cathedral of Reims.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The name France comes from the Latin Francia, the realm of the Franks.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "French forests hold more than 140 species of trees.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Over 200 French gardens carry the official \"Remarkable Gardens\" label.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "An association called Les Plus Beaux Villages de France promotes the country's prettiest villages.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Disneyland Paris is the most popular theme park in Europe.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The Nouvelle Vague, or New Wave, a film movement of the late 1950s and 1960s, began in France.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The Canal du Midi links up with the Garonne river to join the Mediterranean to the Atlantic.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Corsica is the largest of metropolitan France's coastal islands.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The brothers Auguste and Louis Lumière are credited with creating cinema in 1895.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Cannes hosts one of the world's most important film festivals.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Reviving the Olympic Games was the idea of a Frenchman, Baron Pierre de Coubertin.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Paris hosted the second modern Olympic Games in 1900.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Chamonix, in the French Alps, hosted a Winter Olympics in 1924.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The 24 Hours of Le Mans car race has been held since 1923.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Pétanque is among the popular sports in France, along with football, judo, tennis and rugby.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Before his famous tower, Gustave Eiffel was known for bridges such as the Garabit viaduct.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "Through French Guiana, France shares borders with Brazil and Suriname in South America.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The Michelin Guide, which awards stars to restaurants, is a French publication.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The caves of the Dordogne, including Lascaux, are famous for their prehistoric paintings.",
+                      "source":  "https://en.wikipedia.org/wiki/France"
+                  },
+                  {
+                      "text":  "The French countryside at its most traditional is called \"la France profonde\", or \"deep France\".",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_France"
+                  },
+                  {
+                      "text":  "France's first modern Minister of Culture, appointed in 1959, was the novelist André Malraux.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_France"
+                  },
+                  {
+                      "text":  "French school pupils are expected to learn at least two foreign languages.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_France"
+                  },
+                  {
+                      "text":  "UNESCO added French gastronomy to its list of intangible cultural heritage in 2010.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "At medieval banquets, a roast peacock or swan might be served sewn back into its own feathers.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "Cassoulet depends on haricot beans, which only reached Europe from the Americas.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "Normandy is known for its apples, used in cooking, cider and Calvados brandy.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "A traditional French breakfast is quick: bread with butter and jam or honey, and a hot drink.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "An apéritif is a drink before a meal. The word means that it opens the appetite.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "Pastis is the favourite apéritif in the south of France.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "Roquefort cheese is made from unpasteurized ewe's milk.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "Brittany's galettes are made from buckwheat, which grows widely there.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "In Provence, Christmas dinner traditionally ends with thirteen desserts.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "Cheese or dessert is usually the third course of a French meal, after a starter and a main dish.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
+                  },
+                  {
+                      "text":  "The Cahors area is known for its dark \"black wine\", truffles and mushrooms.",
+                      "source":  "https://en.wikipedia.org/wiki/French_cuisine"
                   }
               ]
 }

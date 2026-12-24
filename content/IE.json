@@ -159,6 +159,966 @@
                       "lang":  "ga",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Níl aon tinteán mar do thinteán féin.",
+                      "meaning":  "There's no hearth like your own hearth: there's no place like home.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/n%C3%ADl_aon_tinte%C3%A1n_mar_do_thinte%C3%A1n_f%C3%A9in"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cad é a dhéanfadh mac an chait ach luch a mharú?",
+                      "meaning":  "What would the cat's son do but kill a mouse? Like father, like son.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cad_%C3%A9_a_dh%C3%A9anfadh_mac_an_chait_ach_luch_a_mhar%C3%BA"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Is maith an t-anlann an t-ocras.",
+                      "meaning":  "Hunger is a good sauce.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/is_maith_an_t-anlann_an_t-ocras"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Aithníonn ciaróg ciaróg eile.",
+                      "meaning":  "It takes one to know one.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/aithn%C3%ADonn_ciar%C3%B3g_ciar%C3%B3g_eile"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "An rud a fhaightear go bog caitear go bog é.",
+                      "meaning":  "Easy come, easy go.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/an_rud_a_fhaightear_go_bog_caitear_go_bog_%C3%A9"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gach díograis go deireadh.",
+                      "meaning":  "Blood is thicker than water.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gach_d%C3%ADograis_go_deireadh"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Folaíonn grá gráin.",
+                      "meaning":  "Love is blind.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/fola%C3%ADonn_gr%C3%A1_gr%C3%A1in"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bíonn cluasa ar an gcoill.",
+                      "meaning":  "The forest has ears: someone may be listening.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/b%C3%ADonn_cluasa_ar_an_gcoill"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "An té atá saor caitheadh sé an chéad chloch.",
+                      "meaning":  "People who live in glass houses shouldn't throw stones.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/an_t%C3%A9_at%C3%A1_saor_caitheadh_s%C3%A9_an_ch%C3%A9ad_chloch"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Is bách iad lucht aon cheirde.",
+                      "meaning":  "People of the same craft are fond of each other: birds of a feather flock together.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/is_b%C3%A1ch_iad_lucht_aon_cheirde"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Is treise dúchas ná oiliúint.",
+                      "meaning":  "Instinct is stronger than upbringing.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/is_treise_d%C3%BAchas_n%C3%A1_oili%C3%BAint"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Seachnaíonn súil ní nach bhfeiceann.",
+                      "meaning":  "Out of sight, out of mind.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/seachna%C3%ADonn_s%C3%BAil_n%C3%AD_nach_bhfeiceann"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Buail an t-iarann te.",
+                      "meaning":  "Strike while the iron is hot.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/buail_an_t-iarann_te"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Eochair uaisle éadach.",
+                      "meaning":  "Fine feathers make fine birds.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/eochair_uaisle_%C3%A9adach"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Níor eitigh páipéar bán dúch riamh.",
+                      "meaning":  "Blank paper never refused ink: the young are easily influenced.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/n%C3%ADor_eitigh_p%C3%A1ip%C3%A9ar_b%C3%A1n_d%C3%BAch_riamh"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Is fearr Gaeilge bhriste ná Béarla cliste.",
+                      "meaning":  "Broken Irish is better than clever English.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/is_fearr_Gaeilge_bhriste_n%C3%A1_B%C3%A9arla_cliste"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ní breac é go raibh sé ar an bport.",
+                      "meaning":  "It's not a trout until it's on the bank: don't count your chickens before they're hatched.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/n%C3%AD_breac_%C3%A9_go_raibh_s%C3%A9_ar_an_bport"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Is fearr beagán den ghaol ná mórán den charthanas.",
+                      "meaning":  "Blood is thicker than water.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/is_fearr_beag%C3%A1n_den_ghaol_n%C3%A1_m%C3%B3r%C3%A1n_den_charthanas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Is fearr an tsláinte ná na táinte.",
+                      "meaning":  "Health is better than wealth.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/is_fearr_an_tsl%C3%A1inte_n%C3%A1_na_t%C3%A1inte"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bailíonn brobh beart.",
+                      "meaning":  "Every little helps.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bail%C3%ADonn_brobh_beart"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Is é cosaint na pingine a chruachas na puint.",
+                      "meaning":  "Take care of the pennies and the pounds will take care of themselves.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/is_%C3%A9_cosaint_na_pingine_a_chruachas_na_puint"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Faigheann an cat cead amharc ar an rí is ní fhaigheann an rí cead é a chaitheamh.",
+                      "meaning":  "A cat may look at a king.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/faigheann_an_cat_cead_amharc_ar_an_r%C3%AD_is_n%C3%AD_fhaigheann_an_r%C3%AD_cead_%C3%A9_a_chaitheamh"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Is fearr glas ná amhras.",
+                      "meaning":  "A lock is better than a doubt: better safe than sorry.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/is_fearr_glas_n%C3%A1_amhras"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cuireann an fear díomhaoin cathú ar an diabhal.",
+                      "meaning":  "Idle hands are the devil's workshop.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cuireann_an_fear_d%C3%ADomhaoin_cath%C3%BA_ar_an_diabhal"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Capall na hoibre an bia.",
+                      "meaning":  "Food is the workhorse: you need to eat well to work well.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/capall_na_hoibre_an_bia"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Is geal leis an bhfiach dubh a ghearrcach féin.",
+                      "meaning":  "The raven thinks its own chick is bright: beauty is in the eye of the beholder.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/is_geal_leis_an_bhfiach_dubh_a_ghearrcach_f%C3%A9in"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nochtann grá gnaoi.",
+                      "meaning":  "Love is blind.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nochtann_gr%C3%A1_gnaoi"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ní fheiceann leannán locht.",
+                      "meaning":  "A lover sees no fault.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/n%C3%AD_fheiceann_leann%C3%A1n_locht"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "An cleas a bhíos ag an deaid, bíonn sé ag an mac.",
+                      "meaning":  "The trick the father has, the son has too.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Irish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ba mhinic droch-éadach ar tháilliúr 's droch-bhróg ar ghréasaidh.",
+                      "meaning":  "A tailor often had bad clothes and a cobbler bad shoes.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Irish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ní bhíonn airgead amadáin i bhfad ina phóca.",
+                      "meaning":  "A fool's money is not long in his pocket.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Irish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Na h-éisg bheaga a bheathuigheas na h-éisg mhóra.",
+                      "meaning":  "The little fish feed the big fish.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Irish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Más ionúin an chráin is ionúin an t-ál.",
+                      "meaning":  "Love me, love my dog: accept everything about me.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%C3%A1s_ion%C3%BAin_an_chr%C3%A1in_is_ion%C3%BAin_an_t-%C3%A1l"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Dia is Muire dhuit",
+                      "meaning":  "The reply to \"Dia dhuit\". Literally, \"God and Mary to you\".",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Dia's_Muire_dhuit"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Dia dhaoibh",
+                      "meaning":  "Hello, said to more than one person.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Dia_dhaoibh"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Haigh!",
+                      "meaning":  "Hi!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/haigh"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Haló!",
+                      "meaning":  "Hello!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hal%C3%B3"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Céad míle fáilte!",
+                      "meaning":  "A common Irish welcome. Literally, \"a hundred thousand welcomes\".",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c%C3%A9ad_m%C3%ADle_f%C3%A1ilte"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Fáilte!",
+                      "meaning":  "Welcome!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/f%C3%A1ilte"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Tá fáilte romhat.",
+                      "meaning":  "You're welcome.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/t%C3%A1_f%C3%A1ilte_romhat"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Aon scéal?",
+                      "meaning":  "How's it going? Any news?",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/aon_sc%C3%A9al"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Cad é mar atá tú?",
+                      "meaning":  "How are you? (Ulster)",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cad_%C3%A9_mar_at%C3%A1_t%C3%BA"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Cén chaoi a bhfuil tú?",
+                      "meaning":  "How are you? (Connacht)",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c%C3%A9n_chaoi_a_bhfuil_t%C3%BA"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Cad é scéal agat?",
+                      "meaning":  "How are things?",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cad_%C3%A9_sc%C3%A9al_agat"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Feicfidh mé thú.",
+                      "meaning":  "See you later.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/feicfidh_m%C3%A9_th%C3%BA"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Slán abhaile.",
+                      "meaning":  "Safe home, said to someone heading home.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sl%C3%A1n_abhaile"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Slán agat.",
+                      "meaning":  "Goodbye, said by the person leaving.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sl%C3%A1n_agat"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Slán leat.",
+                      "meaning":  "Goodbye, said by the person staying.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sl%C3%A1n_leat"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Slán codlata agat.",
+                      "meaning":  "Good night, sleep well.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sl%C3%A1n_codlata_agat"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Oíche mhaith agat.",
+                      "meaning":  "Good night, said to one person.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/o%C3%ADche_mhaith_agat"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Lá breithe sona dhuit!",
+                      "meaning":  "Happy birthday!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/l%C3%A1_breithe_sona_dhuit"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Go maire tú an lá!",
+                      "meaning":  "Happy birthday!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/go_maire_t%C3%BA_an_l%C3%A1"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Go n-éirí an bóthar leat.",
+                      "meaning":  "Bon voyage.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/go_n-%C3%A9ir%C3%AD_an_b%C3%B3thar_leat"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Beir bua agus beannacht",
+                      "meaning":  "Best wishes.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/beir_bua_agus_beannacht"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "A chara",
+                      "meaning":  "Dear, the usual opening of a letter to one person.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_chara"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Is mise le meas",
+                      "meaning":  "Yours truly, at the end of a letter.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/is_mise_le_meas"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ádh mór!",
+                      "meaning":  "Good luck!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%A1dh_m%C3%B3r"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Maith thú!",
+                      "meaning":  "Well done!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/maith_th%C3%BA"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Comhghairdeas!",
+                      "meaning":  "Congratulations!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/comhghairdeas"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sláinte!",
+                      "meaning":  "Cheers! Literally, \"health\".",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sl%C3%A1inte"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sin an saol.",
+                      "meaning":  "That's life.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sin_an_saol"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sin é.",
+                      "meaning":  "That's it, that's that.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sin_%C3%A9"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ná habair é.",
+                      "meaning":  "Don't mention it.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/n%C3%A1_habair_%C3%A9"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Fadhb dá laghad.",
+                      "meaning":  "No problem.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/fadhb_d%C3%A1_laghad"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Maith go leor.",
+                      "meaning":  "Fair enough, all right.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/maith_go_leor"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ceart go leor.",
+                      "meaning":  "All right, OK.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ceart_go_leor"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Seo duit.",
+                      "meaning":  "Here you go.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/seo_duit"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Scaoil leat.",
+                      "meaning":  "Fire away, go ahead.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/scaoil_leat"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Nach cuma?",
+                      "meaning":  "So what?",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nach_cuma"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "B'fhéidir.",
+                      "meaning":  "Maybe.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/b'fh%C3%A9idir"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Go raibh maith agaibh.",
+                      "meaning":  "Thank you, said to more than one person.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/go_raibh_maith_agaibh"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tá grá agam dhuit.",
+                      "meaning":  "I love you.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/t%C3%A1_gr%C3%A1_agam_dhuit"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mo ghrá thú.",
+                      "meaning":  "I love you.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mo_ghr%C3%A1_th%C3%BA"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Grá mo chroí",
+                      "meaning":  "My love, my darling.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gr%C3%A1_mo_chro%C3%AD"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tá ocras orm.",
+                      "meaning":  "I'm hungry.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/t%C3%A1_ocras_orm"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cárb as thú?",
+                      "meaning":  "Where are you from?",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c%C3%A1rb_as_th%C3%BA"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cén t-ainm atá ort?",
+                      "meaning":  "What is your name? (Connacht)",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c%C3%A9n_t-ainm_at%C3%A1_ort"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ó mo chroí amach",
+                      "meaning":  "From the bottom of my heart.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C3%B3_mo_chro%C3%AD_amach"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ar bís",
+                      "meaning":  "In suspense, or dying to do something.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ar_b%C3%ADs"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dhá éan a mharú leis an urchar amháin",
+                      "meaning":  "To kill two birds with one stone.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dh%C3%A1_%C3%A9an_a_mhar%C3%BA_leis_an_urchar_amh%C3%A1in"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Amach as na muineacha is isteach sna driseacha",
+                      "meaning":  "Out of the thickets and into the brambles: out of the frying pan into the fire.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/amach_as_na_muineacha_is_isteach_sna_driseacha"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "An lámh a bheith in uachtar agat",
+                      "meaning":  "To have the upper hand.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/an_l%C3%A1mh_a_bheith_in_uachtar_agat"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "An t-asal a dhíol leis an adhastar",
+                      "meaning":  "To sell the donkey along with the halter: to throw the baby out with the bathwater.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/an_t-asal_a_dh%C3%ADol_leis_an_adhastar"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ar ala na huaire",
+                      "meaning":  "On the spur of the moment.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ar_ala_na_huaire"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Do phíobán a fhliuchadh",
+                      "meaning":  "To wet your whistle.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/do_ph%C3%ADob%C3%A1n_a_fhliuchadh"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Slis den seanmhaide",
+                      "meaning":  "A chip off the old block.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/slis_den_seanmhaide"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Scamall a naoi",
+                      "meaning":  "Cloud nine.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/scamall_a_naoi"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Oiread na fríde",
+                      "meaning":  "The tiniest bit.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/oiread_na_fr%C3%ADde"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Láithreach baill",
+                      "meaning":  "On the spot, instantly.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/l%C3%A1ithreach_baill"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Idir cleith agus ursain",
+                      "meaning":  "By the skin of your teeth.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/idir_cleith_agus_ursain"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "I ndeireadh na dála",
+                      "meaning":  "When all is said and done.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/i_ndeireadh_na_d%C3%A1la"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Déanta na fírinne",
+                      "meaning":  "To tell the truth, as a matter of fact.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/d%C3%A9anta_na_f%C3%ADrinne"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mar dhea",
+                      "meaning":  "Used to show doubt about a claim, like \"as if!\"",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mar_dhea"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mustar gan ghustal",
+                      "meaning":  "All show and no go.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mustar_gan_ghustal"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Agus araile",
+                      "meaning":  "And so on, et cetera.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/agus_araile"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A thiarcais!",
+                      "meaning":  "My goodness!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_thiarcais"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "M'anam!",
+                      "meaning":  "Wow!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m'anam"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tháinig sé de mhitheas.",
+                      "meaning":  "It was about time.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/th%C3%A1inig_s%C3%A9_de_mhitheas"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sula fada",
+                      "meaning":  "Before long.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sula_fada"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gabháil cheoil",
+                      "meaning":  "Singing.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gabh%C3%A1il_cheoil"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hurá!",
+                      "meaning":  "Hurrah!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hur%C3%A1"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "An bhfuil Béarla agat?",
+                      "meaning":  "Do you speak English?",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Níl Gaeilge agam.",
+                      "meaning":  "I can't speak Irish.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ní thuigim.",
+                      "meaning":  "I don't understand.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cá bhfuil an leithreas?",
+                      "meaning":  "Where is the toilet?",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Fóir dom!",
+                      "meaning":  "Help!",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Táim caillte.",
+                      "meaning":  "I'm lost.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cé mhéad é seo?",
+                      "meaning":  "How much is this?",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tá sé sin ró-dhaor.",
+                      "meaning":  "That's too expensive.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cas ar chlé.",
+                      "meaning":  "Turn left.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cas ar dheis.",
+                      "meaning":  "Turn right.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Díreach ar aghaidh",
+                      "meaning":  "Straight ahead.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Is feoilséantóir mé.",
+                      "meaning":  "I'm a vegetarian.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pionta, le do thoil.",
+                      "meaning":  "A pint, please.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bord do bheirt, le do thoil.",
+                      "meaning":  "A table for two, please.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ceann amháin eile, le do thoil.",
+                      "meaning":  "One more, please.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Táim críochnaithe.",
+                      "meaning":  "I'm finished.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Uisce beatha",
+                      "meaning":  "Whiskey. Literally, \"water of life\".",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Inniu",
+                      "meaning":  "Today.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Lár na cathrach",
+                      "meaning":  "The city centre.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
                   }
               ],
     "facts":  [
@@ -193,6 +1153,182 @@
                   {
                       "text":  "\"Craic\" covers high-spirited fun and friendly teasing.",
                       "source":  "https://en.wikivoyage.org/wiki/Ireland"
+                  },
+                  {
+                      "text":  "On 26 December, St Stephen's Day, \"Wrenboys\" go from door to door with a pretend wren and a rhyme.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "In Ireland a Christmas nativity scene is called a crib.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "The Irish names for May, August and November (Bealtaine, Lúnasa and Samhain) come from pre-Christian festivals.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "Traditional Irish Halloween lanterns were carved from hollowed-out turnips.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "Legend says the hero Fionn mac Cumhaill built the Giant's Causeway as stepping stones to Scotland.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "In folklore, leprechauns are shoemakers. Catch one and it can grant you three wishes in exchange for its freedom.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "Four Irish writers have won the Nobel Prize in Literature: W. B. Yeats, George Bernard Shaw, Samuel Beckett and Seamus Heaney.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "Dublin is the birthplace of three Nobel literature laureates, more than any other city.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "Fleadh Cheoil na hÉireann, held every year, is the largest festival of Irish music in the country.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "Gaelic football draws about 34 percent of all sports attendances in Ireland, ahead of hurling at 23 percent.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "Irish has the third-oldest literature in Europe, after Greek and Latin.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "The island of Ireland has two sign languages of its own, Irish Sign Language and Northern Irish Sign Language.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Ireland"
+                  },
+                  {
+                      "text":  "Ancient cooking sites called fulacht fia are found around Ireland. People heated stones and dropped them into pits of water.",
+                      "source":  "https://en.wikipedia.org/wiki/Irish_cuisine"
+                  },
+                  {
+                      "text":  "Barmbrack is a currant cake with a golden ring hidden inside.",
+                      "source":  "https://en.wikipedia.org/wiki/Irish_cuisine"
+                  },
+                  {
+                      "text":  "Dubliners still order fish and chips as a \"one and one\", after a phrase used by an Italian chip shop owner's wife.",
+                      "source":  "https://en.wikipedia.org/wiki/Irish_cuisine"
+                  },
+                  {
+                      "text":  "Dublin's first fish and chips were sold in the 1880s by Giuseppe Cervi, an Italian immigrant.",
+                      "source":  "https://en.wikipedia.org/wiki/Irish_cuisine"
+                  },
+                  {
+                      "text":  "Colcannon is mashed potato mixed with kale or cabbage and butter.",
+                      "source":  "https://en.wikipedia.org/wiki/Irish_cuisine"
+                  },
+                  {
+                      "text":  "Champ is mashed potato with scallions, butter and milk.",
+                      "source":  "https://en.wikipedia.org/wiki/Irish_cuisine"
+                  },
+                  {
+                      "text":  "In Ireland, coleslaw is a popular side dish with lasagne.",
+                      "source":  "https://en.wikipedia.org/wiki/Irish_cuisine"
+                  },
+                  {
+                      "text":  "Grass grows for about ten months of the year in Ireland, which helps explain its good dairy produce.",
+                      "source":  "https://en.wikipedia.org/wiki/Irish_cuisine"
+                  },
+                  {
+                      "text":  "Potatoes reached Ireland in the second half of the 16th century, at first as a garden crop.",
+                      "source":  "https://en.wikipedia.org/wiki/Irish_cuisine"
+                  },
+                  {
+                      "text":  "Ireland's highest mountain is Carrauntoohil in the southwest, at about 1,039 metres.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "The River Shannon, at 386 km, is the longest river in Ireland.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "Only about 10 percent of Ireland is woodland, and most of that is planted conifers.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "Ireland's highest recorded temperature, 33.3 °C, was measured at Kilkenny Castle in 1887.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "The coldest temperature recorded in Ireland was -19.1 °C, at Markree Castle in Sligo.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "Ireland has taken part in the Eurovision Song Contest since 1965.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "Riverdance began as an interval act at the 1994 Eurovision Song Contest.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "In Irish stepdance the feet move fast while the body and arms stay almost still.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "James Joyce's Ulysses, published in 1922, retells the Odyssey in Dublin.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "Irish set dancing uses four couples in a square, while céilí dances take from 2 to 16 people.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "The Wexford Opera Festival, held each autumn, specializes in lesser-known operas.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "The names Ireland and Éire both come from Old Irish Ériu, traced back to a word meaning \"fertile soil\".",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "The harp appears on Irish coins, official documents and the president's seal.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "U2, formed in 1976, are Ireland's best-selling musical act.",
+                      "source":  "https://en.wikipedia.org/wiki/Republic_of_Ireland"
+                  },
+                  {
+                      "text":  "Ireland's nickname, the Emerald Isle, comes from the lush greenery its mild, rainy climate produces.",
+                      "source":  "https://en.wikipedia.org/wiki/Ireland"
+                  },
+                  {
+                      "text":  "There are no snakes in Ireland. The common lizard is the only reptile native to the island.",
+                      "source":  "https://en.wikipedia.org/wiki/Ireland"
+                  },
+                  {
+                      "text":  "About 400 bird species have been recorded in Ireland.",
+                      "source":  "https://en.wikipedia.org/wiki/Ireland"
+                  },
+                  {
+                      "text":  "Palm trees can grow in Ireland thanks to its mild climate.",
+                      "source":  "https://en.wikipedia.org/wiki/Ireland"
+                  },
+                  {
+                      "text":  "Ireland is the third-largest island in Europe and the twentieth largest in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Ireland"
+                  },
+                  {
+                      "text":  "The Irish elk, brown bear and wolf once lived in Ireland but have died out there.",
+                      "source":  "https://en.wikipedia.org/wiki/Ireland"
+                  },
+                  {
+                      "text":  "Gaelic games include football, hurling, handball and rounders.",
+                      "source":  "https://en.wikipedia.org/wiki/Gaelic_games"
+                  },
+                  {
+                      "text":  "Saint Patrick's Day has been an official public holiday in Ireland since 1903.",
+                      "source":  "https://en.wikipedia.org/wiki/Saint_Patrick's_Day"
+                  },
+                  {
+                      "text":  "Blue was once linked with Saint Patrick, because the Order of St Patrick chose it as its colour in 1783.",
+                      "source":  "https://en.wikipedia.org/wiki/Saint_Patrick's_Day"
                   }
               ]
 }
