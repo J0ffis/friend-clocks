@@ -1,0 +1,17 @@
+name: Check content
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # Uses the Node that comes with the runner. There is nothing to install.
+      - run: node check-content.js
