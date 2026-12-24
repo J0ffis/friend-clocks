@@ -5,6 +5,8 @@
 //   nth(month, weekday, n, name)             n-th weekday of a month (0 = Sunday)
 //   easter(offsetDays, name)                 relative to Western Easter Sunday
 //   listed(name, ["YYYY-MM-DD", ...])        lunar and other moving dates (needs topping up after 2028)
+//
+// Holidays were checked in December 2026. The README lists sources and what is still unconfirmed.
 
 const fixed = (month, day, name) => ({ name, on: () => [month, day] });
 const nth = (month, weekday, n, name) => ({
@@ -43,12 +45,22 @@ const midsummerEve = (name) => ({
   on: (year) => [6, 19 + ((5 - new Date(Date.UTC(year, 5, 19)).getUTCDay() + 7) % 7)],
 });
 
-const newYear =fixed(1, 1, "New Year's Day 🎆");
+// Ireland's public holiday: the first Monday of February, or February 1 when that is a Friday.
+const stBrigid = {
+  name: "St Brigid's Day",
+  on: (year) => {
+    const weekday = new Date(Date.UTC(year, 1, 1)).getUTCDay();
+    return [2, weekday === 5 ? 1 : 1 + ((1 - weekday + 7) % 7)];
+  },
+};
+
+const newYear = fixed(1, 1, "New Year's Day 🎆");
 const christmasEve = fixed(12, 24, "Christmas Eve 🎄");
 const christmas = fixed(12, 25, "Christmas Day 🎁");
 const nye = fixed(12, 31, "New Year's Eve 🥂");
-const eidFitr = listed("Eid al-Fitr 🌙 (may vary by a day)", ["2026-03-20", "2027-03-10", "2028-02-27"]);
-const eidAdha = listed("Eid al-Adha 🐑 (may vary by a day)", ["2026-05-27", "2027-05-17", "2028-05-05"]);
+// Eid dates differ by country, so each country lists its own.
+const eidFitr = (...dates) => listed("Eid al-Fitr 🌙 (may vary by a day)", dates);
+const eidAdha = (...dates) => listed("Eid al-Adha 🐑 (may vary by a day)", dates);
 
 const s = (original, meaning) => ({ original, meaning });
 
@@ -105,7 +117,7 @@ const CULTURES = {
   IE: {
     country: "Ireland", flag: "🇮🇪", language: "Irish", lang: "ga",
     zones: ["Europe/Dublin"],
-    holidays: [newYear, fixed(2, 1, "St Brigid's Day"), fixed(3, 17, "St Patrick's Day ☘️"), fixed(10, 31, "Halloween 🎃"), christmas, fixed(12, 26, "St Stephen's Day")],
+    holidays: [newYear, stBrigid, fixed(3, 17, "St Patrick's Day ☘️"), fixed(10, 31, "Halloween 🎃"), christmas, fixed(12, 26, "St Stephen's Day")],
     sayings: [s("Ar scáth a chéile a mhaireann na daoine.", "People live in each other's shelter."), s("Níl aon tinteán mar do thinteán féin.", "There's no hearth like your own."), s("Is fearr Gaeilge briste ná Béarla cliste.", "Broken Irish is better than clever English.")],
     facts: ["Halloween traces back to the Gaelic festival of Samhain.", "The harp is Ireland's national emblem.", "Irish is the first official language of the country."],
   },
@@ -175,7 +187,7 @@ const CULTURES = {
   IR: {
     country: "Iran", flag: "🇮🇷", language: "Persian", lang: "fa",
     zones: ["Asia/Tehran"],
-    holidays: [fixed(2, 11, "Revolution Victory Day"), listed("Nowruz (Persian New Year) 🌱 (may vary by a day)", ["2026-03-20", "2027-03-21", "2028-03-20"]), listed("Sizdah Bedar 🌳", ["2026-04-02", "2027-04-02", "2028-04-01"]), listed("Yalda Night 🍉", ["2026-12-21", "2027-12-21", "2028-12-20"]), eidFitr],
+    holidays: [fixed(2, 11, "Revolution Victory Day"), listed("Nowruz (Persian New Year) 🌱", ["2026-03-21", "2027-03-21", "2028-03-20"]), listed("Sizdah Bedar 🌳", ["2026-04-02", "2027-04-02", "2028-04-01"]), listed("Yalda Night 🍉", ["2026-12-21", "2027-12-21", "2028-12-20"]), eidFitr("2026-03-21", "2027-03-10", "2028-02-27")],
     sayings: [s("سلام", "Hello!")],
     facts: ["Nowruz, the Persian new year, begins at the spring equinox."],
   },
@@ -189,21 +201,23 @@ const CULTURES = {
   TR: {
     country: "Turkey", flag: "🇹🇷", language: "Turkish", lang: "tr",
     zones: ["Europe/Istanbul"],
-    holidays: [newYear, fixed(4, 23, "Children's Day 🎈"), fixed(10, 29, "Republic Day 🇹🇷"), eidFitr, eidAdha],
+    holidays: [newYear, fixed(4, 23, "Children's Day 🎈"),
+      // Turkey sets Eid by calculation, not by sighting.
+      fixed(10, 29, "Republic Day 🇹🇷"), listed("Eid al-Fitr (Ramazan Bayramı) 🌙", ["2026-03-20", "2027-03-09", "2028-02-26"]), listed("Eid al-Adha (Kurban Bayramı) 🐑", ["2026-05-27", "2027-05-16", "2028-05-05"])],
     sayings: [s("Damlaya damlaya göl olur.", "Drop by drop, a lake forms."), s("Acele işe şeytan karışır.", "The devil meddles in hasty work."), s("Bir fincan kahvenin kırk yıl hatırı vardır.", "A cup of coffee is remembered for forty years.")],
     facts: ["Istanbul spans two continents.", "Tea is served in small tulip-shaped glasses.", "Tulips were cultivated in the Ottoman Empire before they became famous in the Netherlands."],
   },
   EG: {
     country: "Egypt", flag: "🇪🇬", language: "Arabic", lang: "ar",
     zones: ["Africa/Cairo"],
-    holidays: [fixed(1, 7, "Coptic Christmas"), eidFitr, eidAdha, fixed(7, 23, "Revolution Day 🇪🇬")],
+    holidays: [fixed(1, 7, "Coptic Christmas"), eidFitr("2026-03-20", "2027-03-09", "2028-02-26"), eidAdha("2026-05-27", "2027-05-16", "2028-05-05"), fixed(7, 23, "Revolution Day 🇪🇬")],
     sayings: [s("الصبر مفتاح الفرج", "Patience is the key to relief."), s("الجار قبل الدار", "Choose the neighbour before the house."), s("في التأني السلامة", "There is safety in taking your time.")],
     facts: ["The Great Pyramid was the tallest human-made structure for thousands of years.", "Sham el-Nessim, a spring festival, has ancient roots.", "Koshari, a mix of rice, lentils and pasta, is a beloved national dish."],
   },
   NG: {
     country: "Nigeria", flag: "🇳🇬", language: "Yoruba", lang: "yo",
     zones: ["Africa/Lagos"],
-    holidays: [newYear, fixed(10, 1, "Independence Day 🇳🇬"), eidFitr, eidAdha, christmas],
+    holidays: [newYear, fixed(10, 1, "Independence Day 🇳🇬"), eidFitr("2026-03-20", "2027-03-10", "2028-02-27"), eidAdha("2026-05-27", "2027-05-17", "2028-05-05"), christmas],
     sayings: [s("Sùúrù ni baba ìwà.", "Patience is the father of good character."), s("Díẹ̀díẹ̀ ni imú ẹlẹ́dẹ̀ ń wọgbà.", "Little by little the pig's nose gets into the yard.")],
     facts: ["Nigeria is Africa's most populous country.", "Nollywood is one of the world's most prolific film industries.", "Hundreds of languages are spoken in Nigeria."],
   },
@@ -217,7 +231,7 @@ const CULTURES = {
   IN: {
     country: "India", flag: "🇮🇳", language: "Hindi", lang: "hi",
     zones: ["Asia/Kolkata", "Asia/Calcutta"],
-    holidays: [fixed(1, 26, "Republic Day 🇮🇳"), listed("Holi 🎨", ["2026-03-04", "2027-03-22", "2028-03-11"]), fixed(8, 15, "Independence Day"), fixed(10, 2, "Gandhi Jayanti"), listed("Diwali 🪔", ["2026-11-08", "2027-10-29", "2028-10-17"]), christmas],
+    holidays: [fixed(1, 26, "Republic Day 🇮🇳"), listed("Holi 🎨", ["2026-03-04", "2027-03-23", "2028-03-11"]), fixed(8, 15, "Independence Day"), fixed(10, 2, "Gandhi Jayanti"), listed("Diwali 🪔", ["2026-11-08", "2027-10-29", "2028-10-17"]), christmas],
     sayings: [s("बूँद-बूँद से घड़ा भरता है।", "Drop by drop, the pot fills."), s("जहाँ चाह, वहाँ राह।", "Where there's a will, there's a way."), s("अतिथि देवो भव", "The guest is like a god (a Sanskrit saying).")],
     facts: ["India Standard Time is offset from UTC by five and a half hours.", "Chess descends from an ancient Indian game, chaturanga.", "India has 22 languages listed in its constitution."],
   },
