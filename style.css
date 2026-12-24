@@ -47,6 +47,7 @@ main { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax
 .card h2 { margin: 0; font-size: 1.25rem; overflow-wrap: anywhere; }
 .sky { font-size: 1.5rem; }
 .zone, .date, .meaning, .vibe { color: var(--muted); font-size: .9rem; }
+.card .trip { align-self: flex-start; background: var(--party); border-radius: 99px; padding: .1rem .6rem; font-size: .9rem; }
 .time { font-size: 2.6rem; font-weight: 700; font-variant-numeric: tabular-nums; }
 .diff { display: inline-block; border: 1px solid var(--line); border-radius: 99px; padding: .1rem .6rem; font-size: .9rem; }
 .card section { border-top: 1px solid var(--line); margin-top: .7rem; padding-top: .5rem; }
@@ -63,6 +64,9 @@ dialog {
 dialog::backdrop { background: rgb(0 0 0 / .5); }
 dialog label { display: block; margin-bottom: .8rem; }
 dialog label input, dialog label select { display: block; width: 100%; margin-top: .2rem; }
+dialog label.check { display: flex; gap: .5rem; align-items: center; }
+dialog label.check input { width: auto; margin: 0; accent-color: var(--accent); }
+dialog small { color: var(--muted); }
 .actions { display: flex; gap: .5rem; justify-content: flex-end; }
 .error { color: var(--accent); min-height: 1.45em; margin: 0 0 .5rem; }
 #f-country { display: block; width: 100%; margin-bottom: .8rem; }

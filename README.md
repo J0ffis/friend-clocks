@@ -4,6 +4,7 @@ A little clock board for friends in other time zones.
 
 - A clock per friend, with how far ahead or behind you they are
 - "Probably asleep" and "good time to chat" hints
+- Temporary clocks for friends who are traveling, which remove themselves when the trip ends
 - A "plan a call" slider to preview the next 48 hours
 - Local holidays, a daily saying in their language, and a fun fact
 
@@ -20,8 +21,12 @@ No build step and no dependencies. Open `index.html` to run it.
 
 The list is saved in your browser, not in the repository, so publishing the code does not publish your friends.
 
-- **Copy share link** puts the whole list in a link you can send to the group. Anyone with the link can read the names.
+- **Copy share link** puts the whole list in a link you can send to the group. Anyone with the link can read the names and trip dates.
 - **Export / Import** saves or loads the list as a file.
+
+### Friends who are traveling
+
+Choose **Add friend**, pick the country they are visiting, tick **Just visiting** and set their last day there. The clock stays through that day and removes itself at midnight in the place they are visiting. If the page is closed at that moment, the clock is gone the next time you open it. Their usual clock is a separate card and is not affected.
 
 ## Adding countries or content
 
