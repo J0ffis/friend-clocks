@@ -51,7 +51,7 @@
                   {
                       "type":  "phrase",
                       "original":  "Ngiyaphila",
-                      "meaning":  "I\u0027m fine",
+                      "meaning":  "I'm fine",
                       "lang":  "zu",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Zulu_phrasebook"
@@ -59,7 +59,7 @@
                   {
                       "type":  "phrase",
                       "original":  "Siyaphila",
-                      "meaning":  "We\u0027re fine",
+                      "meaning":  "We're fine",
                       "lang":  "zu",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Zulu_phrasebook"
@@ -115,7 +115,7 @@
                   {
                       "type":  "saying",
                       "original":  "Inkunzi isematholeni.",
-                      "meaning":  "The bull is among the calves: tomorrow\u0027s leaders are among today\u0027s young.",
+                      "meaning":  "The bull is among the calves: tomorrow's leaders are among today's young.",
                       "lang":  "zu",
                       "roman":  "",
                       "source":  "https://halibut-bat-ea2g.squarespace.com/blog/these-zulu-proverbs-dont-play-heres-why"
@@ -139,27 +139,963 @@
                   {
                       "type":  "saying",
                       "original":  "Intaka yakha ngoboya benye.",
-                      "meaning":  "A bird builds with another\u0027s feathers: we rely on each other.",
+                      "meaning":  "A bird builds with another's feathers: we rely on each other.",
                       "lang":  "zu",
                       "roman":  "",
                       "source":  "https://halibut-bat-ea2g.squarespace.com/blog/these-zulu-proverbs-dont-play-heres-why"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Een swaeltjie maak nog geen somer nie.",
+                      "meaning":  "One swallow does not make a summer. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Afrikaans_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Die middel kan wel erger as die kwaad wees.",
+                      "meaning":  "The remedy can be worse than the disease. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Afrikaans_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Jakkals prys sy eie stert.",
+                      "meaning":  "The vain will always boast about themselves. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Afrikaans_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Die appel val nie ver van die boom nie.",
+                      "meaning":  "The apple does not fall far from the tree: a child often looks and acts like the parent. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Afrikaans_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Skoenmaker se kinders loop kaalvoet.",
+                      "meaning":  "Cobblers' children are worst shod: working hard for others, we may neglect those closest to us. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Afrikaans_proverbs"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Van die os op die jas.",
+                      "meaning":  "Said when someone suddenly changes the subject to something totally different. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Afrikaans_proverbs"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Daar waar die tekkie die teer tref.",
+                      "meaning":  "At the point of contact, where it really matters. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Afrikaans_proverbs"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tussen die boom en die bas.",
+                      "meaning":  "Between the tree and the bark: not really great, but not too bad either. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Afrikaans_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Die doel heilig die middele.",
+                      "meaning":  "The end justifies the means. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/die_doel_heilig_die_middele"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tyd is geld.",
+                      "meaning":  "Time is money. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tyd_is_geld"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Van lekker lag, kom lekker huil.",
+                      "meaning":  "It's all fun and games until someone loses an eye. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/van_lekker_lag,_kom_lekker_huil"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Boontjie kry sy loontjie.",
+                      "meaning":  "You reap what you sow. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/boontjie_kry_sy_loontjie"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Alle grappies op 'n stokkie.",
+                      "meaning":  "All jokes on a stick: all joking aside. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/alle_grappies_op_'n_stokkie"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Die aap uit die mou laat.",
+                      "meaning":  "To let the monkey out of the sleeve: to let the cat out of the bag. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/die_aap_uit_die_mou_laat"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Die beste beentjie voorsit.",
+                      "meaning":  "To put your best foot forward. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/die_beste_beentjie_voorsit"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "In jou spoor trap.",
+                      "meaning":  "To walk in your own footprints: to mind your ps and qs. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/in_jou_spoor_trap"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "'n Appeltjie te skil hê.",
+                      "meaning":  "To have a little apple to peel with someone: to have a bone to pick. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/'n_appeltjie_te_skil_h%C3%AA"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "'n Uiltjie knip.",
+                      "meaning":  "To take a nap. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/'n_uiltjie_knip"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Net 'n appel en ei vir iets betaal.",
+                      "meaning":  "To get a bargain. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/net_'n_appel_en_ei_vir_iets_betaal"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Oortjies van die seekoei.",
+                      "meaning":  "The tip of the iceberg. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/oortjies_van_die_seekoei"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Af en toe.",
+                      "meaning":  "Now and then. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/af_en_toe"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Nou die dag.",
+                      "meaning":  "The other day, a few days ago. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nou_die_dag"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Te goed om waar te wees.",
+                      "meaning":  "Too good to be true. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/te_goed_om_waar_te_wees"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Baie dankie.",
+                      "meaning":  "Thank you very much. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/baie_dankie"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ek is lief vir jou.",
+                      "meaning":  "I love you. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ek_is_lief_vir_jou"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ek hou van jou.",
+                      "meaning":  "I like you. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ek_hou_van_jou"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ek het 'n vraag.",
+                      "meaning":  "I have a question. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ek_het_'n_vraag"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ek weet nie.",
+                      "meaning":  "I don't know. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ek_weet_nie"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ek is honger.",
+                      "meaning":  "I'm hungry. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ek_is_honger"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gesondheid!",
+                      "meaning":  "Cheers! (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gesondheid"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Eina!",
+                      "meaning":  "Ouch! (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/eina"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dis 'n plesier.",
+                      "meaning":  "You're welcome. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Afrikaans_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dit was heerlik.",
+                      "meaning":  "It was delicious. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Afrikaans_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Nog 'n rondte, asseblief.",
+                      "meaning":  "Another round, please. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Afrikaans_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hoe laat is dit?",
+                      "meaning":  "What time is it? (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Afrikaans_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Goeiemôre.",
+                      "meaning":  "Good morning. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/goeiem%C3%B4re"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Goeie middag.",
+                      "meaning":  "Good afternoon. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/goeie_middag"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Goeie naand.",
+                      "meaning":  "Good evening. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/goeie_naand"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Aangename kennis.",
+                      "meaning":  "Pleased to meet you. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/aangename_kennis"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sien jou later.",
+                      "meaning":  "See you later. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sien_jou_later"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Totsiens.",
+                      "meaning":  "Goodbye. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/totsiens"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Lekker dag!",
+                      "meaning":  "Have a nice day! (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/lekker_dag"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Welkom!",
+                      "meaning":  "Welcome! (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/welkom"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Droom van my.",
+                      "meaning":  "Dream of me: a wish for a good night's sleep. (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/droom_van_my"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Geseënde Kersfees!",
+                      "meaning":  "Merry Christmas! (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gese%C3%ABnde_Kersfees"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hoe gaan dit?",
+                      "meaning":  "How are you? (Afrikaans)",
+                      "lang":  "af",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Afrikaans_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Indlela ibuzwa kwabaphambili.",
+                      "meaning":  "The way is asked from those who have walked it before: seek guidance from experienced people. (Zulu)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://www.dstv.com/mzansimagic/en-eg/news/isizulu-proverbs-a-treasury-of-wisdom-shaka-ilembe"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Iso liwela umfula ugcwele.",
+                      "meaning":  "The eye crosses the full river: determination can overcome obstacles. (Zulu)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://briefly.co.za/31405-the-ultimate-collection-zulu-proverbs-sayings.html"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Lala kahle.",
+                      "meaning":  "Good night, sleep well, said to one person. (Zulu)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/lala_kahle"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Salani kahle.",
+                      "meaning":  "Goodbye, said to several people who are staying; literally, stay well. (Zulu)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/salani_kahle"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hambani kahle.",
+                      "meaning":  "Goodbye, said to several people who are leaving; literally, go well. (Zulu)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hambani_kahle"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ngikhona.",
+                      "meaning":  "I'm fine, said in reply to a greeting; literally, I am here. (Zulu)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ngikhona"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ngiyakuthanda.",
+                      "meaning":  "I love you. (Zulu)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ngiyakuthanda"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ngiyaxolisa.",
+                      "meaning":  "I'm sorry, I apologise. (Zulu)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ngiyaxolisa"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Angazi.",
+                      "meaning":  "I don't know. (Zulu)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/angazi"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Angiqondi.",
+                      "meaning":  "I don't understand. (Zulu)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/angiqondi"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Halala!",
+                      "meaning":  "Congratulations! (Zulu)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/halala"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hawu!",
+                      "meaning":  "Oh my! Wow! Good heavens! (Zulu)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hawu"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Wololo!",
+                      "meaning":  "Oh my! (Zulu)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/wololo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Nxephepha.",
+                      "meaning":  "Never mind; what a pity; excuse me. (Zulu)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nxephepha"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Yebo.",
+                      "meaning":  "Yes. (Zulu)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/yebo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Uneminyaka emingaki?",
+                      "meaning":  "How old are you? (Zulu)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/uneminyaka_emingaki"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ukhuluma isiZulu na?",
+                      "meaning":  "Do you speak Zulu? (Zulu)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ukhuluma_isiZulu_na"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sithini isikhathi?",
+                      "meaning":  "What time is it? Literally, what does the clock say? (Zulu)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sithini_isikhathi"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Molo.",
+                      "meaning":  "Hello, said to one person. (Xhosa)",
+                      "lang":  "xh",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Xhosa_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Molweni.",
+                      "meaning":  "Hello, said to more than one person. (Xhosa)",
+                      "lang":  "xh",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Xhosa_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Unjani wena?",
+                      "meaning":  "And how are you? (Xhosa)",
+                      "lang":  "xh",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Xhosa_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ndiyavuya ukukwazi.",
+                      "meaning":  "Nice to meet you. (Xhosa)",
+                      "lang":  "xh",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Xhosa_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hamba kakuhle.",
+                      "meaning":  "Goodbye; literally, go well. Said to one person. (Xhosa)",
+                      "lang":  "xh",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Xhosa_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sala kakuhle.",
+                      "meaning":  "Goodbye; literally, stay well. Said to one person. (Xhosa)",
+                      "lang":  "xh",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Xhosa_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ulale kakuhle.",
+                      "meaning":  "Good night. (Xhosa)",
+                      "lang":  "xh",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Xhosa_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ndiyaphila.",
+                      "meaning":  "Fine, thank you. (Xhosa)",
+                      "lang":  "xh",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Xhosa_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Enkosi.",
+                      "meaning":  "Thank you. (Xhosa)",
+                      "lang":  "xh",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Xhosa_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Wamkelekile.",
+                      "meaning":  "You're welcome. (Xhosa)",
+                      "lang":  "xh",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Xhosa_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ndixolele.",
+                      "meaning":  "I'm sorry. (Xhosa)",
+                      "lang":  "xh",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Xhosa_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Andazi.",
+                      "meaning":  "I don't know. (Xhosa)",
+                      "lang":  "xh",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Xhosa_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ngubani igama lakho?",
+                      "meaning":  "What is your name? (Xhosa)",
+                      "lang":  "xh",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Xhosa_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ndihluthi, enkosi.",
+                      "meaning":  "I'm full, thank you. (Xhosa)",
+                      "lang":  "xh",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Xhosa_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ndiyakuthanda.",
+                      "meaning":  "I love you. (Xhosa)",
+                      "lang":  "xh",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ndiyakuthanda"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Dumela.",
+                      "meaning":  "Hello. (Sesotho)",
+                      "lang":  "st",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dumela"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ke a leboha.",
+                      "meaning":  "Thank you. (Sesotho)",
+                      "lang":  "st",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ke_a_leboha"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sala hantle.",
+                      "meaning":  "Goodbye. (Sesotho)",
+                      "lang":  "st",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Sesotho_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Robala hantle.",
+                      "meaning":  "Good night, before going to sleep. (Sesotho)",
+                      "lang":  "st",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Sesotho_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ke thabela ho u tseba.",
+                      "meaning":  "Nice to meet you. (Sesotho)",
+                      "lang":  "st",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Sesotho_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ha ke utloisise.",
+                      "meaning":  "I don't understand. (Sesotho)",
+                      "lang":  "st",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Sesotho_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Dumela rra.",
+                      "meaning":  "Hello, sir. (Setswana)",
+                      "lang":  "tn",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Basic_Tswana_glossary"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Dumela mma.",
+                      "meaning":  "Hello, madam. (Setswana)",
+                      "lang":  "tn",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Basic_Tswana_glossary"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "O tsogile jang?",
+                      "meaning":  "How are you? (Setswana)",
+                      "lang":  "tn",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Basic_Tswana_glossary"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Tsamaya sentle.",
+                      "meaning":  "Go well, said to a person who is leaving. (Setswana)",
+                      "lang":  "tn",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Basic_Tswana_glossary"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sala sentle.",
+                      "meaning":  "Stay well, said to a person who is staying. (Setswana)",
+                      "lang":  "tn",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Basic_Tswana_glossary"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Robala sentle.",
+                      "meaning":  "Sleep well. (Setswana)",
+                      "lang":  "tn",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Basic_Tswana_glossary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A re tsamaye.",
+                      "meaning":  "Let's go. (Setswana)",
+                      "lang":  "tn",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Basic_Tswana_glossary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A nka go thusa?",
+                      "meaning":  "May I help you? (Setswana)",
+                      "lang":  "tn",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Basic_Tswana_glossary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ke a leboga.",
+                      "meaning":  "Thank you. (Setswana)",
+                      "lang":  "tn",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ke_a_leboga"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ke a go rata.",
+                      "meaning":  "I love you. (Setswana)",
+                      "lang":  "tn",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ke_a_go_rata"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pula!",
+                      "meaning":  "A popular toast. (Setswana)",
+                      "lang":  "tn",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pula"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bana ba motho ba kgaogana tlhogo ya tshoswane.",
+                      "meaning":  "Members of a family share the head of an ant: share with each other, even when there is very little. (Setswana)",
+                      "lang":  "tn",
+                      "roman":  "",
+                      "source":  "https://folklore.usc.edu/tag/setswana-proverb/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Howzit?",
+                      "meaning":  "Hello, what's up? (South African English)",
+                      "lang":  "en-ZA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/howzit"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Heita!",
+                      "meaning":  "Hello, hi. (South African English)",
+                      "lang":  "en-ZA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/heita"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Just now.",
+                      "meaning":  "In a little while. (South African English)",
+                      "lang":  "en-ZA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/just_now"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Now-now.",
+                      "meaning":  "Soon, in a few minutes. Sooner than \"just now\", which can be hours later. (South African English)",
+                      "lang":  "en-ZA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/now-now"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ja well no fine.",
+                      "meaning":  "A reply that can express irony, indifference, surprise or mixed feelings, depending on the tone. (South African English)",
+                      "lang":  "en-ZA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ja_well_no_fine"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Eish!",
+                      "meaning":  "An expression of resignation, like \"phew\". (South African English)",
+                      "lang":  "en-ZA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/eish"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Haibo!",
+                      "meaning":  "Wow! No way! (South African English)",
+                      "lang":  "en-ZA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/haibo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sjoe!",
+                      "meaning":  "Whew! Said in surprise or relief. (South African English)",
+                      "lang":  "en-ZA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sjoe"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Jislaaik!",
+                      "meaning":  "Goodness! Said in shock or surprise. (South African English)",
+                      "lang":  "en-ZA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/jislaaik"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Lekker!",
+                      "meaning":  "Tasty, nice, fun, great. (South African English)",
+                      "lang":  "en-ZA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/lekker"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kiff!",
+                      "meaning":  "Great, excellent. (South African English)",
+                      "lang":  "en-ZA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kiff"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Laduma!",
+                      "meaning":  "Goal! A cheer when someone scores in football. (South African English)",
+                      "lang":  "en-ZA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/laduma"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Monkey's wedding.",
+                      "meaning":  "A sun shower. (South African English)",
+                      "lang":  "en-ZA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/monkey's_wedding"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Padkos.",
+                      "meaning":  "Food for a journey. (South African English)",
+                      "lang":  "en-ZA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/padkos"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bring-and-braai.",
+                      "meaning":  "A barbecue where guests bring their own food and drink. (South African English)",
+                      "lang":  "en-ZA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bring-and-braai"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pick up stompies.",
+                      "meaning":  "To join a conversation at the tail end without knowing much about it. (South African English)",
+                      "lang":  "en-ZA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pick_up_stompies"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "The tackies hit the tar.",
+                      "meaning":  "The rubber meets the road. (South African English)",
+                      "lang":  "en-ZA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/the_tackies_hit_the_tar"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Robot.",
+                      "meaning":  "A traffic light. (South African English)",
+                      "lang":  "en-ZA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/robot"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sommer.",
+                      "meaning":  "Just because: an answer when you have no particular reason. (South African English)",
+                      "lang":  "en-ZA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sommer"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Skedonk.",
+                      "meaning":  "An old, battered car. (South African English)",
+                      "lang":  "en-ZA",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/skedonk"
                   }
               ],
     "facts":  [
                   {
-                      "text":  "Drilled shell beads about 75,000 years old, found in a South African cave, are among the world\u0027s oldest known art objects.",
+                      "text":  "Drilled shell beads about 75,000 years old, found in a South African cave, are among the world's oldest known art objects.",
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Africa"
                   },
                   {
-                      "text":  "A braai is South Africa\u0027s much-loved social barbecue, often featuring boerewors sausage.",
+                      "text":  "A braai is South Africa's much-loved social barbecue, often featuring boerewors sausage.",
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Africa"
                   },
                   {
-                      "text":  "Durban\u0027s bunny chow is a hollowed-out loaf of bread filled with curry.",
+                      "text":  "Durban's bunny chow is a hollowed-out loaf of bread filled with curry.",
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Africa"
                   },
                   {
-                      "text":  "The peri-peri chicken chain Nando\u0027s was founded in South Africa.",
+                      "text":  "The peri-peri chicken chain Nando's was founded in South Africa.",
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Africa"
                   },
                   {
@@ -177,6 +1113,182 @@
                   {
                       "text":  "South African winemaking dates back to 1659.",
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Africa"
+                  },
+                  {
+                      "text":  "Table Mountain alone is home to 2,285 plant species, and around 80% of them are fynbos.",
+                      "source":  "https://en.wikipedia.org/wiki/Table_Mountain"
+                  },
+                  {
+                      "text":  "All the world's rooibos is farmed in one part of South Africa: the Cederberg region, north of Cape Town.",
+                      "source":  "https://en.wikipedia.org/wiki/Rooibos"
+                  },
+                  {
+                      "text":  "The word biltong comes from the Afrikaans for \"buttock\" and \"strip\" or \"tongue\".",
+                      "source":  "https://en.wikipedia.org/wiki/Biltong"
+                  },
+                  {
+                      "text":  "South African regulations keep boerewors sausage meaty: it must contain at least 90 percent meat or fat from beef, pork, lamb or goat.",
+                      "source":  "https://en.wikipedia.org/wiki/Boerewors"
+                  },
+                  {
+                      "text":  "Koeksisters are plaits of dough, fried and then plunged while still hot into ice-cold sugar syrup.",
+                      "source":  "https://en.wikipedia.org/wiki/Koeksister"
+                  },
+                  {
+                      "text":  "The Gatsby, a hefty sandwich, was born in 1976 in Athlone, Cape Town.",
+                      "source":  "https://en.wikipedia.org/wiki/Gatsby_(sandwich)"
+                  },
+                  {
+                      "text":  "Springboks \"pronk\": they bounce stiff-legged up to 2 meters into the air, with backs bowed.",
+                      "source":  "https://en.wikipedia.org/wiki/Springbok"
+                  },
+                  {
+                      "text":  "South Africa's Cape Floristic Region is the smallest of the world's six floral kingdoms, yet it has over 9,000 vascular plant species, 69 percent of them found nowhere else.",
+                      "source":  "https://en.wikipedia.org/wiki/Cape_Floristic_Region"
+                  },
+                  {
+                      "text":  "The penguin colony at Boulders Beach in Cape Town started with just two breeding pairs in 1982 and grew to about 3,000 birds.",
+                      "source":  "https://en.wikipedia.org/wiki/Boulders_Beach"
+                  },
+                  {
+                      "text":  "Shoals in South Africa's sardine run are often more than 7 km long, and can be clearly seen from spotter planes.",
+                      "source":  "https://en.wikipedia.org/wiki/Sardine_run"
+                  },
+                  {
+                      "text":  "In 1938, South African museum official Marjorie Courtenay-Latimer brought the world a living surprise: the coelacanth, a fish thought extinct for 65 million years.",
+                      "source":  "https://en.wikipedia.org/wiki/Marjorie_Courtenay-Latimer"
+                  },
+                  {
+                      "text":  "By some measurements, Tugela Falls in KwaZulu-Natal is the tallest waterfall in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Tugela_Falls"
+                  },
+                  {
+                      "text":  "The largest gem-quality rough diamond ever found, the 3,106-carat Cullinan, was discovered in South Africa in 1905.",
+                      "source":  "https://en.wikipedia.org/wiki/Cullinan_Diamond"
+                  },
+                  {
+                      "text":  "South African surgeon Christiaan Barnard performed the world's first human-to-human heart transplant, in 1967.",
+                      "source":  "https://en.wikipedia.org/wiki/Christiaan_Barnard"
+                  },
+                  {
+                      "text":  "Pratley Putty, used on the Ranger spacecraft in the 1960s, is described as the only South African product to have gone to the moon.",
+                      "source":  "https://en.wikipedia.org/wiki/Pratley_Putty"
+                  },
+                  {
+                      "text":  "The dolos, a concrete block invented in 1963 to tame waves, was first used on the breakwater at East London, South Africa.",
+                      "source":  "https://en.wikipedia.org/wiki/Dolos"
+                  },
+                  {
+                      "text":  "The name of the dance music genre amapiano comes from Zulu and loosely means \"pianos\".",
+                      "source":  "https://en.wikipedia.org/wiki/Amapiano"
+                  },
+                  {
+                      "text":  "The name of the Zulu singing style isicathamiya comes from a verb meaning to walk softly or tread carefully.",
+                      "source":  "https://en.wikipedia.org/wiki/Isicathamiya"
+                  },
+                  {
+                      "text":  "In Ladysmith Black Mambazo's name, Mambazo is Zulu for \"axe\", a symbol of the choir's ability to chop down the competition.",
+                      "source":  "https://en.wikipedia.org/wiki/Ladysmith_Black_Mambazo"
+                  },
+                  {
+                      "text":  "\"The Lion Sleeps Tonight\" goes back to \"Mbube\", Zulu for \"lion\", a song written by South African musician Solomon Linda in 1939.",
+                      "source":  "https://en.wikipedia.org/wiki/The_Lion_Sleeps_Tonight"
+                  },
+                  {
+                      "text":  "In 1991, Ndebele artist Esther Mahlangu was commissioned to paint a BMW art car, following in the footsteps of Andy Warhol and David Hockney.",
+                      "source":  "https://en.wikipedia.org/wiki/Esther_Mahlangu"
+                  },
+                  {
+                      "text":  "Cape Town celebrates a \"Second New Year\", Tweede Nuwe Jaar, on 2 January with a minstrel carnival.",
+                      "source":  "https://en.wikipedia.org/wiki/Kaapse_Klopse"
+                  },
+                  {
+                      "text":  "The Comrades Marathon switches direction every year: an \"up\" run from Durban one year, a \"down\" run from Pietermaritzburg the next.",
+                      "source":  "https://en.wikipedia.org/wiki/Comrades_Marathon"
+                  },
+                  {
+                      "text":  "With as many as 35,000 riders, the Cape Town Cycle Tour is the world's largest individually timed cycle race.",
+                      "source":  "https://en.wikipedia.org/wiki/Cape_Town_Cycle_Tour"
+                  },
+                  {
+                      "text":  "South African swimmer Penny Heyns is the only woman in Olympic history to have won both the 100 m and 200 m breaststroke.",
+                      "source":  "https://en.wikipedia.org/wiki/Penelope_Heyns"
+                  },
+                  {
+                      "text":  "The largest optical telescope in the Southern Hemisphere is SALT, the Southern African Large Telescope.",
+                      "source":  "https://en.wikipedia.org/wiki/Southern_African_Large_Telescope"
+                  },
+                  {
+                      "text":  "Cape Agulhas means \"Cape of Needles\". Portuguese navigators chose the name around 1500, when compass needles there pointed to true north.",
+                      "source":  "https://en.wikipedia.org/wiki/Cape_Agulhas"
+                  },
+                  {
+                      "text":  "A baboon named Jack was once officially employed by a railway. He was paid twenty cents a day, plus half a bottle of beer each week.",
+                      "source":  "https://en.wikipedia.org/wiki/Jack_(baboon)"
+                  },
+                  {
+                      "text":  "Just Nuisance, a Great Dane from Simon's Town, is the only dog ever officially enlisted in the Royal Navy.",
+                      "source":  "https://en.wikipedia.org/wiki/Just_Nuisance"
+                  },
+                  {
+                      "text":  "South Africa's own grape, Pinotage, began as four seeds that Professor Perold planted in his garden and then apparently forgot about.",
+                      "source":  "https://en.wikipedia.org/wiki/Pinotage"
+                  },
+                  {
+                      "text":  "In 2002, South African entrepreneur Mark Shuttleworth became the first African to travel to space.",
+                      "source":  "https://en.wikipedia.org/wiki/Mark_Shuttleworth"
+                  },
+                  {
+                      "text":  "A sailor once left a report in an old shoe hung from a tree in Mossel Bay. It reached its reader, and the tree served as a sort of post office for decades.",
+                      "source":  "https://en.wikipedia.org/wiki/Mossel_Bay"
+                  },
+                  {
+                      "text":  "The seaside town of Hermanus has had the world's only whale crier since 1992. He sounds a kelp horn to announce where whales have been spotted.",
+                      "source":  "https://en.wikipedia.org/wiki/Hermanus"
+                  },
+                  {
+                      "text":  "Red lines drawn with an ochre crayon 73,000 years ago, found in Blombos Cave, are the oldest known abstract rock drawing.",
+                      "source":  "https://en.wikipedia.org/wiki/Blombos_Cave"
+                  },
+                  {
+                      "text":  "The rare cycad Encephalartos woodii was discovered in 1895, but no female plant has ever been found.",
+                      "source":  "https://en.wikipedia.org/wiki/Encephalartos_woodii"
+                  },
+                  {
+                      "text":  "Pretoria is known as the \"Jacaranda City\" because of the 60,000 to 70,000 or so jacaranda trees that line its streets.",
+                      "source":  "https://en.wikipedia.org/wiki/Pretoria"
+                  },
+                  {
+                      "text":  "South Africa's national anthem is sung in five languages: Xhosa, Zulu, Sesotho, Afrikaans and English.",
+                      "source":  "https://en.wikipedia.org/wiki/National_anthem_of_South_Africa"
+                  },
+                  {
+                      "text":  "The word stokvel, used for South African savings clubs, comes from the \"stock fairs\", or cattle auctions, of 19th-century settlers in the Eastern Cape.",
+                      "source":  "https://en.wikipedia.org/wiki/Stokvel"
+                  },
+                  {
+                      "text":  "The Kreepy Krauly pool cleaner was introduced in Springs, South Africa, in 1974 by a hydraulics engineer.",
+                      "source":  "https://en.wikipedia.org/wiki/Automated_pool_cleaner"
+                  },
+                  {
+                      "text":  "The rand is named after the Witwatersrand, the \"white waters' ridge\" on which Johannesburg is built.",
+                      "source":  "https://en.wikipedia.org/wiki/South_African_rand"
+                  },
+                  {
+                      "text":  "African penguins are sometimes called \"jackass penguins\" because of their loud braying.",
+                      "source":  "https://en.wikipedia.org/wiki/African_penguin"
+                  },
+                  {
+                      "text":  "The name of the Drakensberg mountains comes from what early Dutch settlers called them: Dragons' Mountains.",
+                      "source":  "https://en.wikipedia.org/wiki/Drakensberg"
+                  },
+                  {
+                      "text":  "When it opened in 2010, the swing at Durban's Moses Mabhida Stadium was the world's largest, sending riders out in a 220-meter arc over the pitch.",
+                      "source":  "https://en.wikipedia.org/wiki/Moses_Mabhida_Stadium"
+                  },
+                  {
+                      "text":  "The Khoekhoe people named Augrabies Falls Ankoerebis, \"place of great noise\".",
+                      "source":  "https://en.wikipedia.org/wiki/Augrabies_Falls_National_Park"
                   }
               ]
 }

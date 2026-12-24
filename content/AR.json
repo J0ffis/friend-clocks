@@ -159,6 +159,942 @@
                       "lang":  "es-AR",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A barriga llena, corazón contento.",
+                      "meaning":  "With a full belly, a happy heart.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_barriga_llena,_coraz%C3%B3n_contento"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A buen entendedor, pocas palabras bastan.",
+                      "meaning":  "A word to the wise is enough.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_buen_entendedor,_pocas_palabras_bastan"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A caballo regalado no le mires el diente.",
+                      "meaning":  "Don't look a gift horse in the mouth.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_caballo_regalado_no_le_mires_el_diente"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A falta de pan, buenas son tortas.",
+                      "meaning":  "Half a loaf is better than none.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_falta_de_pan,_buenas_son_tortas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A grandes males, grandes remedios.",
+                      "meaning":  "Desperate times call for desperate measures.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_grandes_males,_grandes_remedios"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A la tercera va la vencida.",
+                      "meaning":  "Third time's the charm.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_la_tercera_va_la_vencida"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A palabras necias, oídos sordos.",
+                      "meaning":  "To foolish words, deaf ears.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_palabras_necias,_o%C3%ADdos_sordos"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A quien madruga, Dios le ayuda.",
+                      "meaning":  "God helps those who rise early: the early bird gets the worm.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_quien_madruga,_Dios_le_ayuda"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Agua pasada no mueve molino.",
+                      "meaning":  "Water that has gone by doesn't turn the mill: let bygones be bygones.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/agua_pasada_no_mueve_molino"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Camarón que se duerme se lo lleva la corriente.",
+                      "meaning":  "The shrimp that falls asleep is carried off by the current: you snooze, you lose.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/camar%C3%B3n_que_se_duerme_se_lo_lleva_la_corriente"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cuando el gato no está, los ratones bailan.",
+                      "meaning":  "When the cat's away, the mice will play.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cuando_el_gato_no_est%C3%A1,_los_ratones_bailan"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cuando el río suena, agua lleva.",
+                      "meaning":  "If the river makes noise, it's carrying water: there's no smoke without fire.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cuando_el_r%C3%ADo_suena,_agua_lleva"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cuantos más, mejor.",
+                      "meaning":  "The more the merrier.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cuantos_m%C3%A1s,_mejor"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cuatro ojos ven más que dos.",
+                      "meaning":  "Four eyes see more than two: two heads are better than one.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cuatro_ojos_ven_m%C3%A1s_que_dos"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "De noche todos los gatos son pardos.",
+                      "meaning":  "All cats are grey in the dark.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/de_noche_todos_los_gatos_son_pardos"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "De tal palo, tal astilla.",
+                      "meaning":  "From such a stick, such a splinter: a chip off the old block.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/de_tal_palo,_tal_astilla"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Del dicho al hecho hay mucho trecho.",
+                      "meaning":  "From saying to doing is a long way: easier said than done.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/del_dicho_al_hecho_hay_mucho_trecho"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Donde hubo fuego, cenizas quedan.",
+                      "meaning":  "Where there was fire, ashes remain.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/donde_hubo_fuego,_cenizas_quedan"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "El amor es ciego.",
+                      "meaning":  "Love is blind.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/el_amor_es_ciego"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "El hábito no hace al monje.",
+                      "meaning":  "The habit doesn't make the monk: don't judge a book by its cover.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/el_h%C3%A1bito_no_hace_al_monje"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "El ojo del amo engorda al caballo.",
+                      "meaning":  "The owner's eye fattens the horse: a business needs its owner's attention.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/el_ojo_del_amo_engorda_al_caballo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "El tiempo es oro.",
+                      "meaning":  "Time is gold: time is money.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/el_tiempo_es_oro"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "En boca cerrada no entran moscas.",
+                      "meaning":  "Flies don't get into a closed mouth.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/en_boca_cerrada_no_entran_moscas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "En casa de herrero, cuchillo de palo.",
+                      "meaning":  "In the blacksmith's house, a wooden knife: things are missing where you'd most expect them.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/en_casa_de_herrero,_cuchillo_de_palo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "En la cancha se ven los pingos.",
+                      "meaning":  "You see what the horses are made of on the track: the proof of the pudding is in the eating.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/en_la_cancha_se_ven_los_pingos"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "En la variedad está el gusto.",
+                      "meaning":  "Variety is the spice of life.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/en_la_variedad_est%C3%A1_el_gusto"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Errar es humano.",
+                      "meaning":  "To err is human.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/errar_es_humano"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Escoba nueva barre bien.",
+                      "meaning":  "A new broom sweeps clean.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/escoba_nueva_barre_bien"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Hombre prevenido vale por dos.",
+                      "meaning":  "Forewarned is forearmed.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hombre_prevenido_vale_por_dos"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La curiosidad mató al gato.",
+                      "meaning":  "Curiosity killed the cat.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_curiosidad_mat%C3%B3_al_gato"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La esperanza es la última que muere.",
+                      "meaning":  "Hope is the last to die: never lose hope.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_esperanza_es_la_%C3%BAltima_que_muere"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La paciencia es la madre de la ciencia.",
+                      "meaning":  "Patience is the mother of science: patience is a virtue.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_paciencia_es_la_madre_de_la_ciencia"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La unión hace la fuerza.",
+                      "meaning":  "Unity is strength.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/la_uni%C3%B3n_hace_la_fuerza"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Las apariencias engañan.",
+                      "meaning":  "Looks can be deceiving.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/las_apariencias_enga%C3%B1an"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Las mentiras tienen patas cortas.",
+                      "meaning":  "Lies have short legs.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/las_mentiras_tienen_patas_cortas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Las paredes oyen.",
+                      "meaning":  "Walls have ears.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/las_paredes_oyen"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Lo bueno, si breve, dos veces bueno.",
+                      "meaning":  "What's good, if brief, is twice as good.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/lo_bueno,_si_breve,_dos_veces_bueno"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mañana será otro día.",
+                      "meaning":  "Tomorrow is another day.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ma%C3%B1ana_ser%C3%A1_otro_d%C3%ADa"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Más sabe el diablo por viejo que por diablo.",
+                      "meaning":  "The devil knows more from being old than from being the devil: wisdom comes with age.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%C3%A1s_sabe_el_diablo_por_viejo_que_por_diablo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Más vale pájaro en mano que ciento volando.",
+                      "meaning":  "A bird in the hand is worth more than a hundred flying.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%C3%A1s_vale_p%C3%A1jaro_en_mano_que_ciento_volando"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Más vale prevenir que curar.",
+                      "meaning":  "Prevention is better than cure.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%C3%A1s_vale_prevenir_que_curar"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Más vale solo que mal acompañado.",
+                      "meaning":  "Better alone than in bad company.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%C3%A1s_vale_solo_que_mal_acompa%C3%B1ado"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No es oro todo lo que reluce.",
+                      "meaning":  "All that glitters is not gold.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/no_es_oro_todo_lo_que_reluce"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No hay mal que por bien no venga.",
+                      "meaning":  "Every cloud has a silver lining.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/no_hay_mal_que_por_bien_no_venga"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No por mucho madrugar amanece más temprano.",
+                      "meaning":  "Getting up very early won't make dawn come sooner: things happen in their own time.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/no_por_mucho_madrugar,_amanece_m%C3%A1s_temprano"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nunca digas nunca.",
+                      "meaning":  "Never say never.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nunca_digas_nunca"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nunca falta un roto para un descosido.",
+                      "meaning":  "There's a lid for every pot.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nunca_falta_un_roto_para_un_descosido"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nunca llueve a gusto de todos.",
+                      "meaning":  "You can't please everybody.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nunca_llueve_a_gusto_de_todos"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ojos que no ven, corazón que no siente.",
+                      "meaning":  "Eyes that don't see, heart that doesn't feel: out of sight, out of mind.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ojos_que_no_ven,_coraz%C3%B3n_que_no_siente"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Perro que ladra no muerde.",
+                      "meaning":  "Barking dogs seldom bite.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/perro_que_ladra_no_muerde"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Querer es poder.",
+                      "meaning":  "Where there's a will, there's a way.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/querer_es_poder"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quien mucho abarca, poco aprieta.",
+                      "meaning":  "Grasp all, lose all.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quien_mucho_abarca,_poco_aprieta"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Roma no se hizo en un día.",
+                      "meaning":  "Rome wasn't built in a day.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Roma_no_se_hizo_en_un_d%C3%ADa"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Sobre gustos no hay nada escrito.",
+                      "meaning":  "There's no accounting for taste.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sobre_gustos_no_hay_nada_escrito"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tanto va el cántaro a la fuente que al final se rompe.",
+                      "meaning":  "The jug goes to the well so often that it breaks in the end.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tanto_va_el_c%C3%A1ntaro_a_la_fuente_que_al_final_se_rompe"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Todos los caminos llevan a Roma.",
+                      "meaning":  "All roads lead to Rome.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/todos_los_caminos_llevan_a_Roma"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Un clavo saca otro clavo.",
+                      "meaning":  "One nail drives out another.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/un_clavo_saca_otro_clavo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Una golondrina no hace verano.",
+                      "meaning":  "One swallow doesn't make a summer.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/una_golondrina_no_hace_verano"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Una imagen vale más que mil palabras.",
+                      "meaning":  "A picture is worth a thousand words.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/una_imagen_vale_m%C3%A1s_que_mil_palabras"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Buen día!",
+                      "meaning":  "Good morning! Also said as a farewell: have a good day.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/buen_d%C3%ADa"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Buenas!",
+                      "meaning":  "Hello! An informal greeting for any time of day.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/buenas"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¿Qué onda?",
+                      "meaning":  "What's up?",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/qu%C3%A9_onda"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¿Qué tal?",
+                      "meaning":  "How are you? What's up?",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/qu%C3%A9_tal"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Nos vemos!",
+                      "meaning":  "See you later!",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nos_vemos"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Feliz cumpleaños!",
+                      "meaning":  "Happy birthday!",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/feliz_cumplea%C3%B1os"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Feliz año nuevo!",
+                      "meaning":  "Happy New Year!",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/feliz_a%C3%B1o_nuevo"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Feliz Navidad!",
+                      "meaning":  "Merry Christmas!",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/feliz_Navidad"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¡Dale!",
+                      "meaning":  "OK! Right!",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dale"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¡Ufa!",
+                      "meaning":  "A groan of annoyance or displeasure.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ufa"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¡Golazo!",
+                      "meaning":  "That's incredible! What great news! (from a spectacular football goal)",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/golazo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¡Atenti!",
+                      "meaning":  "Attention!",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/atenti"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¡Aguante!",
+                      "meaning":  "Long live...!",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/aguante"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Es un montón.",
+                      "meaning":  "That's a lot to handle, said in sympathy. Also: that's a bit dramatic.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/es_un_mont%C3%B3n"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¿Viste?",
+                      "meaning":  "You know? Dropped into the middle of a sentence or a story.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/viste"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "De nada.",
+                      "meaning":  "You're welcome.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/de_nada"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¡Buen provecho!",
+                      "meaning":  "Enjoy your meal!",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/buen_provecho"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¡Salud!",
+                      "meaning":  "Cheers! Also \"bless you\" after a sneeze.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/salud"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Muy rico",
+                      "meaning":  "Delicious, said of food.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hablar de bueyes perdidos",
+                      "meaning":  "To talk about lost oxen: to chew the fat.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hablar_de_bueyes_perdidos"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dormir a pata ancha",
+                      "meaning":  "To sleep stretched out: to sleep like a log.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dormir_a_pata_ancha"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hacer pata ancha",
+                      "meaning":  "To stand strong with your head held high.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hacer_pata_ancha"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Anotarse un poroto",
+                      "meaning":  "To achieve success.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/anotarse_un_poroto"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tirar fruta",
+                      "meaning":  "To throw fruit: to make it up as you go along.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tirar_fruta"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dar manija",
+                      "meaning":  "To turn the handle: to egg someone on.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dar_manija"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "En la vidriera",
+                      "meaning":  "In the shop window: in the spotlight.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/en_la_vidriera"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sobre el pucho",
+                      "meaning":  "Right away.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sobre_el_pucho"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "De un saque",
+                      "meaning":  "In one go.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/de_un_saque"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cara o ceca",
+                      "meaning":  "Heads or tails: a coin toss (literally \"face or mint\").",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cara_o_ceca"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pan de Dios",
+                      "meaning":  "A godsend of a person.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pan_de_Dios"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Matear",
+                      "meaning":  "To drink mate.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/matear"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pipón",
+                      "meaning":  "Stuffed, with your appetite fully satisfied.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pip%C3%B3n"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Juntada",
+                      "meaning":  "A get-together.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/juntada"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Festichola",
+                      "meaning":  "A rowdy party among friends.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/festichola"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Morfi",
+                      "meaning":  "Food (slang).",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/morfi"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pibe",
+                      "meaning":  "Kid, young person.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pibe"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gurí",
+                      "meaning":  "Kid, child.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gur%C3%AD"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cachito",
+                      "meaning":  "A little bit.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cachito"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pavada",
+                      "meaning":  "Nonsense, silly talk.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pavada"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Batifondo",
+                      "meaning":  "A prolonged ruckus.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/batifondo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Changa",
+                      "meaning":  "An odd job, a gig.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/changa"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Trucho",
+                      "meaning":  "Fake, counterfeit.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/trucho"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Yeta",
+                      "meaning":  "Bad luck.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/yeta"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Subte",
+                      "meaning":  "The underground, especially in Buenos Aires.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/subte"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Birome",
+                      "meaning":  "Ballpoint pen.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/birome"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mataburros",
+                      "meaning":  "A dictionary, jokingly: a \"dummy killer\".",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mataburros"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bichito de luz",
+                      "meaning":  "Glowworm (literally \"little bug of light\").",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bichito_de_luz"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bicho bolita",
+                      "meaning":  "Woodlouse, pill bug (literally \"little ball bug\").",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bicho_bolita"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pata de rana",
+                      "meaning":  "A swimming flipper (literally \"frog's foot\").",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pata_de_rana"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Lomo de burro",
+                      "meaning":  "Speed bump (literally \"donkey's back\").",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/lomo_de_burro"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Calesita",
+                      "meaning":  "Merry-go-round.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/calesita"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tubazo",
+                      "meaning":  "A short phone call.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tubazo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Fulbito",
+                      "meaning":  "A friendly, noncompetitive game of football.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/fulbito"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Prolijo",
+                      "meaning":  "Neat and tidy.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/prolijo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Relojear",
+                      "meaning":  "To keep an eye on something.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/relojear"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Quincho",
+                      "meaning":  "An outdoor area for grilling and dining.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quincho"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pastafrola",
+                      "meaning":  "A sweet pie, most often filled with quince jelly.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pastafrola"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ananá",
+                      "meaning":  "Pineapple.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/anan%C3%A1"
                   }
               ],
     "facts":  [
@@ -179,7 +1115,7 @@
                       "source":  "https://en.wikivoyage.org/wiki/Argentina"
                   },
                   {
-                      "text":  "English immigrants introduced football, now the national sport.",
+                      "text":  "English immigrants introduced football, now the most popular sport.",
                       "source":  "https://en.wikivoyage.org/wiki/Argentina"
                   },
                   {
@@ -193,6 +1129,182 @@
                   {
                       "text":  "An asado is a social barbecue where everyone pitches in.",
                       "source":  "https://www.babbel.com/learn-spanish/advanced/argentina-sayings"
+                  },
+                  {
+                      "text":  "Argentina is named after silver: its name comes from the Latin word \"argentum\".",
+                      "source":  "https://en.wikipedia.org/wiki/Argentina"
+                  },
+                  {
+                      "text":  "Aconcagua, in Mendoza Province, is the highest mountain outside Asia.",
+                      "source":  "https://en.wikipedia.org/wiki/Aconcagua"
+                  },
+                  {
+                      "text":  "Laguna del Carbón, a salt lake in Patagonia, is the lowest point in the Americas at 105 metres below sea level.",
+                      "source":  "https://en.wikipedia.org/wiki/Laguna_del_Carb%C3%B3n"
+                  },
+                  {
+                      "text":  "Iguazú Falls, shared with Brazil, form the largest waterfall system in the world. Most of the falls are on the Argentine side.",
+                      "source":  "https://en.wikipedia.org/wiki/Iguazu_Falls"
+                  },
+                  {
+                      "text":  "On seeing Iguazú Falls, the American First Lady Eleanor Roosevelt reportedly exclaimed: \"Poor Niagara!\"",
+                      "source":  "https://en.wikipedia.org/wiki/Iguazu_Falls"
+                  },
+                  {
+                      "text":  "Ushuaia, on the shores of the Beagle Channel, claims the title of the world's southernmost city.",
+                      "source":  "https://en.wikipedia.org/wiki/Ushuaia"
+                  },
+                  {
+                      "text":  "The \"Train of the End of the World\" in Tierra del Fuego was built to serve a prison. It is considered the southernmost working railway in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Southern_Fuegian_Railway"
+                  },
+                  {
+                      "text":  "The Tren a las Nubes (Train to the Clouds) in Salta climbs to a viaduct 4,220 metres above sea level.",
+                      "source":  "https://en.wikipedia.org/wiki/Tren_a_las_Nubes"
+                  },
+                  {
+                      "text":  "At 110 metres across, Buenos Aires' Avenida 9 de Julio is reckoned to be the widest avenue in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Avenida_9_de_Julio"
+                  },
+                  {
+                      "text":  "The Buenos Aires underground opened in 1913, the first in Latin America, the Southern Hemisphere and the Spanish-speaking world.",
+                      "source":  "https://en.wikipedia.org/wiki/Buenos_Aires_Underground"
+                  },
+                  {
+                      "text":  "El Ateneo Grand Splendid, a bookshop in a former Buenos Aires theatre, was named the world's most beautiful bookstore by National Geographic in 2019.",
+                      "source":  "https://en.wikipedia.org/wiki/El_Ateneo_Grand_Splendid"
+                  },
+                  {
+                      "text":  "Buenos Aires' Palacio Barolo was inspired by Dante's Divine Comedy. It is 100 metres tall, one metre for each canto of the poem.",
+                      "source":  "https://en.wikipedia.org/wiki/Palacio_Barolo"
+                  },
+                  {
+                      "text":  "The Obelisk of Buenos Aires was built in only 31 days, by 157 workers.",
+                      "source":  "https://en.wikipedia.org/wiki/Obelisco_de_Buenos_Aires"
+                  },
+                  {
+                      "text":  "Floralis Genérica, a giant metal flower in Buenos Aires, was designed to close its petals in the evening and open them in the morning.",
+                      "source":  "https://en.wikipedia.org/wiki/Floralis_Gen%C3%A9rica"
+                  },
+                  {
+                      "text":  "Argentina's president works in a pink building. It is called the Casa Rosada, \"the pink house\".",
+                      "source":  "https://en.wikipedia.org/wiki/Casa_Rosada"
+                  },
+                  {
+                      "text":  "La Plata, the capital of Buenos Aires Province, is nicknamed both the \"city of diagonals\" and the \"city of linden trees\".",
+                      "source":  "https://en.wikipedia.org/wiki/La_Plata"
+                  },
+                  {
+                      "text":  "Open irrigation channels run along Mendoza's streets, watering around 100,000 trees. The system goes back to the Huarpe people.",
+                      "source":  "https://en.wikipedia.org/wiki/Mendoza,_Argentina"
+                  },
+                  {
+                      "text":  "Since 1953 Argentina's official national sport has been pato, a mix of polo and basketball played on horseback.",
+                      "source":  "https://en.wikipedia.org/wiki/Pato"
+                  },
+                  {
+                      "text":  "Argentina is one of the world's biggest consumers of alfajores, the sweet sandwich biscuits, getting through more than a billion a year.",
+                      "source":  "https://en.wikipedia.org/wiki/Alfajor"
+                  },
+                  {
+                      "text":  "On the 29th of each month, many Argentines eat gnocchi, and some put money under their plates to bring prosperity.",
+                      "source":  "https://en.wikipedia.org/wiki/Gnocchi"
+                  },
+                  {
+                      "text":  "When sharing mate, don't say \"gracias\" when you hand back the gourd unless you're finished. It means you've had enough.",
+                      "source":  "https://en.wikipedia.org/wiki/Mate_(drink)"
+                  },
+                  {
+                      "text":  "Argentina drinks more than 75% of all the fernet made in the world. This bitter Italian spirit is usually mixed with cola.",
+                      "source":  "https://en.wikipedia.org/wiki/Fernet"
+                  },
+                  {
+                      "text":  "Legend says the milanesa napolitana, topped with tomato sauce, ham and cheese, was invented in 1940s Buenos Aires by a cook hiding a burnt milanesa.",
+                      "source":  "https://en.wikipedia.org/wiki/Milanesa"
+                  },
+                  {
+                      "text":  "The no-bake chocotorta cake began as an advertising idea around 1982, to promote a brand of chocolate biscuits together with a cream cheese.",
+                      "source":  "https://en.wikipedia.org/wiki/Chocotorta"
+                  },
+                  {
+                      "text":  "A submarino is an Argentine winter treat: a bar of dark chocolate melted in a glass of hot milk.",
+                      "source":  "https://en.wikipedia.org/wiki/Submarino_(drink)"
+                  },
+                  {
+                      "text":  "Salsa golf, a mix of ketchup and mayonnaise, was dreamed up in the 1920s by the scientist Luis Federico Leloir over a lunch of prawns in Mar del Plata.",
+                      "source":  "https://en.wikipedia.org/wiki/Luis_Federico_Leloir"
+                  },
+                  {
+                      "text":  "Malbec has its own day, 17 April. It marks the date in 1853 when a French expert was asked to bring new vines to Argentina.",
+                      "source":  "https://en.wikipedia.org/wiki/Malbec_World_Day"
+                  },
+                  {
+                      "text":  "Mendoza celebrates the grape harvest every March with the Fiesta de la Vendimia, featuring hundreds of dancers and a big fireworks display.",
+                      "source":  "https://en.wikipedia.org/wiki/Fiesta_Nacional_de_la_Vendimia"
+                  },
+                  {
+                      "text":  "Historians consider \"El Apóstol\", made in Argentina in 1917 by the cartoonist Quirino Cristiani, to be the world's first animated feature film.",
+                      "source":  "https://en.wikipedia.org/wiki/El_Ap%C3%B3stol"
+                  },
+                  {
+                      "text":  "Mafalda, the heroine of Argentina's famous comic strip by Quino, is a six-year-old girl who worries about humanity and world peace.",
+                      "source":  "https://en.wikipedia.org/wiki/Mafalda"
+                  },
+                  {
+                      "text":  "Juan Manuel Fangio won five Formula One world titles with four different teams: Alfa Romeo, Maserati, Mercedes-Benz and Ferrari.",
+                      "source":  "https://en.wikipedia.org/wiki/Juan_Manuel_Fangio"
+                  },
+                  {
+                      "text":  "Argentina celebrates Friend's Day on 20 July. The idea came from an Argentine dentist, inspired by the first Moon landing.",
+                      "source":  "https://en.wikipedia.org/wiki/Friendship_Day"
+                  },
+                  {
+                      "text":  "Fileteado, the swirling, flowery painting style of Buenos Aires, is used to decorate signs, taxis, trucks and even old buses.",
+                      "source":  "https://en.wikipedia.org/wiki/Fileteado"
+                  },
+                  {
+                      "text":  "Argentina's city buses are called \"colectivos\" because they began in the 1920s as shared taxis.",
+                      "source":  "https://en.wikipedia.org/wiki/Colectivo"
+                  },
+                  {
+                      "text":  "Tango's signature instrument, the bandoneon, is named after a German dealer, Heinrich Band. It is thought emigrants and sailors brought it to Argentina around 1870.",
+                      "source":  "https://en.wikipedia.org/wiki/Bandoneon"
+                  },
+                  {
+                      "text":  "Argentina's national bird is the rufous hornero, or \"ovenbird\". Its mud nest looks like an old wood-fired oven.",
+                      "source":  "https://en.wikipedia.org/wiki/Rufous_hornero"
+                  },
+                  {
+                      "text":  "The ceibo is both Argentina's national tree and the source of its national flower.",
+                      "source":  "https://en.wikipedia.org/wiki/Erythrina_crista-galli"
+                  },
+                  {
+                      "text":  "The Patagonian mara, a hare-like rodent, is monogamous: pairs stay together for life.",
+                      "source":  "https://en.wikipedia.org/wiki/Patagonian_mara"
+                  },
+                  {
+                      "text":  "The waters around the Valdés Peninsula are the world's most important breeding ground for southern right whales.",
+                      "source":  "https://en.wikipedia.org/wiki/Vald%C3%A9s_Peninsula"
+                  },
+                  {
+                      "text":  "Punta Tombo in Patagonia is home to the largest colony of Magellanic penguins in Argentina.",
+                      "source":  "https://en.wikipedia.org/wiki/Punta_Tombo"
+                  },
+                  {
+                      "text":  "The Falabella, an Argentine breed, is among the smallest horses in the world, standing just 63 to 86 centimetres at the withers.",
+                      "source":  "https://en.wikipedia.org/wiki/Falabella"
+                  },
+                  {
+                      "text":  "One of the largest land animals known, the dinosaur Argentinosaurus, was discovered in 1987 by an Argentine farmer on his own farm.",
+                      "source":  "https://en.wikipedia.org/wiki/Argentinosaurus"
+                  },
+                  {
+                      "text":  "Cueva de las Manos in Patagonia is covered in hundreds of ancient stencilled hands: 829 left hands but only 31 right ones.",
+                      "source":  "https://en.wikipedia.org/wiki/Cueva_de_las_Manos"
+                  },
+                  {
+                      "text":  "In the Patagonian town of Gaiman you can visit a Welsh teahouse, eat Welsh cakes and attend a yearly youth Eisteddfod.",
+                      "source":  "https://en.wikipedia.org/wiki/Gaiman,_Chubut"
                   }
               ]
 }

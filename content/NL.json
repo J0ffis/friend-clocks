@@ -159,6 +159,990 @@
                       "lang":  "nl",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Dutch_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Als de kat van huis is, dansen de muizen op tafel.",
+                      "meaning":  "When the cat's away, the mice will play (literally, they dance on the table).",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/als_de_kat_van_huis_is,_dansen_de_muizen_op_tafel"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Belofte maakt schuld.",
+                      "meaning":  "A promise is a debt: keep your word.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/belofte_maakt_schuld"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Beter één vogel in de hand dan tien in de lucht.",
+                      "meaning":  "A bird in the hand is worth two in the bush (literally, better than ten in the sky).",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Dutch_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bier na wijn geeft venijn.",
+                      "meaning":  "Beer after wine is poison: a rhyme saying to drink the beer first.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bier_na_wijn_geeft_venijn"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Blaffende honden bijten niet.",
+                      "meaning":  "Barking dogs don't bite: people who make big threats usually never carry them out.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/blaffende_honden_bijten_niet"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "De aap komt uit de mouw.",
+                      "meaning":  "The monkey comes out of the sleeve: the truth is revealed.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/de_aap_komt_uit_de_mouw"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "De appel valt niet ver van de boom.",
+                      "meaning":  "The apple doesn't fall far from the tree.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/de_appel_valt_niet_ver_van_de_boom"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "De beste stuurlui staan aan wal.",
+                      "meaning":  "The best helmsmen stand on shore: it's easy to criticize when you're not the one doing the work.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/de_beste_stuurlui_staan_aan_wal"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "De kost gaat voor de baat uit.",
+                      "meaning":  "Costs come before earnings: you have to invest before you can reap the rewards.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/de_kost_gaat_voor_de_baat_uit"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "De soep wordt nooit zo heet gegeten als ze wordt opgediend.",
+                      "meaning":  "Soup is never eaten as hot as it is served: a problem is rarely as grave as it first seems.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/de_soep_wordt_nooit_zo_heet_gegeten_als_ze_wordt_opgediend"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "De tijd zal het leren.",
+                      "meaning":  "Time will tell.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/de_tijd_zal_het_leren"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Een goed begin is het halve werk.",
+                      "meaning":  "Well begun is half done.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/een_goed_begin_is_het_halve_werk"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Een goed verstaander heeft maar een half woord nodig.",
+                      "meaning":  "A good listener needs only half a word.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/een_goed_verstaander_heeft_maar_een_half_woord_nodig"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Een kat in het nauw maakt rare sprongen.",
+                      "meaning":  "A cornered cat makes strange jumps: people in a tight spot can be unpredictable.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/een_kat_in_het_nauw_maakt_rare_sprongen"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Een kinderhand is gauw gevuld.",
+                      "meaning":  "A child's hand is quickly filled: children don't need much to be happy.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/een_kinderhand_is_gauw_gevuld"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Een vos verliest wel zijn haren, maar niet zijn streken.",
+                      "meaning":  "A fox may lose its hair but not its tricks.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/een_vos_verliest_wel_zijn_haren,_maar_niet_zijn_streken"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Een zwaluw maakt nog geen zomer.",
+                      "meaning":  "One swallow doesn't make a summer.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/een_zwaluw_maakt_nog_geen_zomer"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Eendracht maakt macht.",
+                      "meaning":  "Unity is strength.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/eendracht_maakt_macht"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Eerlijk duurt het langst.",
+                      "meaning":  "Honest lasts longest: honesty is the best policy.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/eerlijk_duurt_het_langst"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gedane zaken nemen geen keer.",
+                      "meaning":  "What's done is done.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gedane_zaken_nemen_geen_keer"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gelijke monniken, gelijke kappen.",
+                      "meaning":  "Same monks, same caps: what's good for one is good for all.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gelijke_monniken,_gelijke_kappen"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Haastige spoed is zelden goed.",
+                      "meaning":  "Haste makes waste.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/haastige_spoed_is_zelden_goed"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Het geld groeit me niet op de rug.",
+                      "meaning":  "Money isn't growing on my back: money doesn't grow on trees.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/het_geld_groeit_me_niet_op_de_rug"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Het gras is altijd groener aan de overkant.",
+                      "meaning":  "The grass is always greener on the other side.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/het_gras_is_altijd_groener_aan_de_overkant"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Het leven is geen ponykamp.",
+                      "meaning":  "Life is not a pony camp: a jokey reminder that it isn't all fun and games.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/het_leven_is_geen_ponykamp"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Hoge bomen vangen veel wind.",
+                      "meaning":  "Tall trees catch a lot of wind.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hoge_bomen_vangen_veel_wind"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ieder huisje heeft zijn kruisje.",
+                      "meaning":  "Every home has its cross: every household has its troubles.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ieder_huisje_heeft_zijn_kruisje"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "In het land der blinden is eenoog koning.",
+                      "meaning":  "In the land of the blind, the one-eyed man is king.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/in_het_land_der_blinden_is_eenoog_koning"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Jong geleerd is oud gedaan.",
+                      "meaning":  "What is learned young is done when old.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/jong_geleerd_is_oud_gedaan"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kiezen is verliezen.",
+                      "meaning":  "To choose is to lose: picking one thing means giving up another.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kiezen_is_verliezen"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kleine potjes hebben grote oren.",
+                      "meaning":  "Small pots have big ears: little children hear everything.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kleine_potjes_hebben_grote_oren"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Liefde is blind.",
+                      "meaning":  "Love is blind.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/liefde_is_blind"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nee heb je, ja kun je krijgen.",
+                      "meaning":  "You already have a no, you might get a yes: it never hurts to ask.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nee_heb_je,_ja_kun_je_krijgen"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Niet geschoten is altijd mis.",
+                      "meaning":  "A shot not taken always misses: nothing ventured, nothing gained.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/niet_geschoten_is_altijd_mis"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Oefening baart kunst.",
+                      "meaning":  "Practice makes perfect.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/oefening_baart_kunst"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Onbekend maakt onbemind.",
+                      "meaning":  "Unknown makes unloved: people don't value what they don't know.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/onbekend_maakt_onbemind"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Onkruid vergaat niet.",
+                      "meaning":  "Weeds do not perish.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/onkruid_vergaat_niet"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Oost west, thuis best.",
+                      "meaning":  "East, west, home is best.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/oost_west,_thuis_best"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Op elk potje past een deksel.",
+                      "meaning":  "There's a lid to fit every pot: every Jack has his Jill.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/op_elk_potje_past_een_deksel"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Praatjes vullen geen gaatjes.",
+                      "meaning":  "Actions speak louder than words.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/praatjes_vullen_geen_gaatjes"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Schijn bedriegt.",
+                      "meaning":  "Appearances are deceptive.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/schijn_bedriegt"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Uit het oog, uit het hart.",
+                      "meaning":  "Out of sight, out of mind (literally, out of the eye, out of the heart).",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/uit_het_oog,_uit_het_hart"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Uitstel is geen afstel.",
+                      "meaning":  "Postponed doesn't mean cancelled.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/uitstel_is_geen_afstel"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Van een kale kip kun je niet plukken.",
+                      "meaning":  "You can't pluck a bald chicken: there's nothing to gain from someone who has nothing.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/van_een_kale_kip_kun_je_niet_plukken"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Vele handen maken licht werk.",
+                      "meaning":  "Many hands make light work.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/vele_handen_maken_licht_werk"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Voor niets gaat de zon op.",
+                      "meaning":  "Only the sun rises for free: not everything is free.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/voor_niets_gaat_de_zon_op"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Waar een wil is, is een weg.",
+                      "meaning":  "Where there's a will, there's a way.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/waar_een_wil_is,_is_een_weg"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Wat de boer niet kent, dat eet hij niet.",
+                      "meaning":  "What the farmer doesn't know, he doesn't eat: people often reject unfamiliar things.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/wat_de_boer_niet_kent,_dat_eet_hij_niet"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Wie het eerst komt, het eerst maalt.",
+                      "meaning":  "First come, first served (literally, who comes first grinds first).",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/wie_het_eerst_komt,_het_eerst_maalt"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Wie het kleine niet eert, is het grote niet weerd.",
+                      "meaning":  "Who does not honour small things is not worthy of great ones.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/wie_het_kleine_niet_eert,_is_het_grote_niet_weerd"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Wie niet sterk is, moet slim zijn.",
+                      "meaning":  "Who isn't strong must be clever.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/wie_niet_sterk_is,_moet_slim_zijn"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Zo vader, zo zoon.",
+                      "meaning":  "Like father, like son.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/zo_vader,_zo_zoon"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Zoals het klokje thuis tikt, tikt het nergens.",
+                      "meaning":  "The clock ticks nowhere like it ticks at home.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/zoals_het_klokje_thuis_tikt,_tikt_het_nergens"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Zoveel hoofden, zoveel zinnen.",
+                      "meaning":  "So many heads, so many wishes: there are as many opinions as people.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/zoveel_hoofden,_zoveel_zinnen"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "De aanhouder wint.",
+                      "meaning":  "The one who persists wins.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/de_aanhouder_wint"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Driemaal is scheepsrecht.",
+                      "meaning":  "Third time's the charm (literally, three times is ship's law).",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/driemaal_is_scheepsrecht"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Baat het niet, dan schaadt het niet.",
+                      "meaning":  "If it doesn't help, it won't hurt: it's worth a try.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/baat_het_niet,_dan_schaadt_het_niet"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Beter voorkomen dan genezen.",
+                      "meaning":  "An ounce of prevention is worth a pound of cure.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Dutch_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "De muren hebben oren.",
+                      "meaning":  "The walls have ears.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Dutch_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Vertrouwen komt te voet en vertrekt te paard.",
+                      "meaning":  "Trust arrives on foot and leaves on horseback.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Dutch_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Een gewaarschuwd mens telt voor twee.",
+                      "meaning":  "A warned person counts as two.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Dutch_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Zolang er leven is, is er hoop.",
+                      "meaning":  "As long as there is life, there is hope.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Dutch_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Wie een kuil graaft voor een ander, valt er zelf in.",
+                      "meaning":  "Dig a hole for someone else and you'll fall into it yourself.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Dutch_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Wie dan leeft, wie dan zorgt.",
+                      "meaning":  "Who lives then, worries then: focus on a problem when you face it, not earlier.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Dutch_proverbs"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hoi!",
+                      "meaning":  "Hi! Informal, and also used to say bye.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hoi"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Alles goed?",
+                      "meaning":  "How are you? (informal; literally, everything good?)",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/alles_goed"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Moi!",
+                      "meaning":  "Hi! or Bye! (informal, among Low Saxon speakers)",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/moi"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Houdoe!",
+                      "meaning":  "Bye! (a regional goodbye from North Brabant)",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/houdoe"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Alaaf!",
+                      "meaning":  "The carnival greeting in Brabant and Limburg.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/alaaf"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Welkom!",
+                      "meaning":  "Welcome!",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/welkom"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Doei!",
+                      "meaning":  "Bye!",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/doei"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Toedeloe!",
+                      "meaning":  "Toodle-oo! (often jokey)",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/toedeloe"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "De mazzel!",
+                      "meaning":  "See you later! (informal)",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/de_mazzel"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Tot morgen.",
+                      "meaning":  "See you tomorrow.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tot_morgen"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Tot straks.",
+                      "meaning":  "See you later (today).",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tot_straks"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Tot in de pruimentijd!",
+                      "meaning":  "Until we meet again! (jokey; literally, until plum season)",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tot_in_de_pruimentijd"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Welterusten.",
+                      "meaning":  "Good night, sleep well.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/welterusten"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Wel thuis!",
+                      "meaning":  "Get home safely! (said to someone heading home)",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/wel_thuis"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Een prettige dag verder.",
+                      "meaning":  "Have a nice day.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/een_prettige_dag_verder"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Groetjes!",
+                      "meaning":  "Regards! (informal, often at the end of a letter or email)",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/groetjes"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Gelukkige verjaardag!",
+                      "meaning":  "Happy birthday!",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gelukkige_verjaardag"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Gelukkig Nieuwjaar!",
+                      "meaning":  "Happy New Year!",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gelukkig_Nieuwjaar"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Vrolijk kerstfeest!",
+                      "meaning":  "Merry Christmas!",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/vrolijk_kerstfeest"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Fijne feestdagen!",
+                      "meaning":  "Happy holidays!",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/fijne_feestdagen"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dank je wel.",
+                      "meaning":  "Thank you very much.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dank_je_wel"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Alsjeblieft.",
+                      "meaning":  "Please, or here you are (informal).",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Dutch_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Geen dank.",
+                      "meaning":  "Don't mention it (a reply to thanks).",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/geen_dank"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gefeliciteerd!",
+                      "meaning":  "Congratulations!",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gefeliciteerd"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Eet smakelijk!",
+                      "meaning":  "Enjoy your meal!",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/eet_smakelijk"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Proost!",
+                      "meaning":  "Cheers! (when drinking a toast)",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/proost"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gezondheid!",
+                      "meaning":  "Bless you! (after a sneeze)",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gezondheid"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sterkte.",
+                      "meaning":  "Wishing you strength (said to someone going through a hard time).",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sterkte"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Succes!",
+                      "meaning":  "Good luck!",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/succes"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Veel plezier!",
+                      "meaning":  "Have fun!",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/veel_plezier"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Veel beterschap.",
+                      "meaning":  "Get well soon.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/veel_beterschap"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Goed bezig!",
+                      "meaning":  "Good job! You're doing great!",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/goed_bezig"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ga je gang.",
+                      "meaning":  "Be my guest, help yourself.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ga_je_gang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Maak je geen zorgen.",
+                      "meaning":  "Don't worry.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/maak_je_geen_zorgen"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Maakt niet uit.",
+                      "meaning":  "It's all right, it doesn't matter.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/maakt_niet_uit"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Geen man overboord.",
+                      "meaning":  "No big deal.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/geen_man_overboord"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ik hou van jou.",
+                      "meaning":  "I love you.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ik_hou_van_jou"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pluk de dag.",
+                      "meaning":  "Seize the day.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pluk_de_dag"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Er was eens...",
+                      "meaning":  "Once upon a time...",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/er_was_eens"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gezellig!",
+                      "meaning":  "Cosy, pleasant, sociable: said of an inviting, friendly atmosphere.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gezellig"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Uitwaaien.",
+                      "meaning":  "To go out in windy weather to refresh yourself and clear your mind.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/uitwaaien"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Helaas pindakaas.",
+                      "meaning":  "Too bad! (literally, alas, peanut butter)",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/helaas_pindakaas"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Joost mag het weten.",
+                      "meaning":  "I have no idea (literally, the devil may know).",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Joost_mag_het_weten"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mijn naam is haas.",
+                      "meaning":  "I know nothing about it.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mijn_naam_is_haas"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Nou breekt mijn klomp!",
+                      "meaning":  "Well, I never! An old-fashioned cry of surprise (literally, now my clog breaks).",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nou_breekt_mijn_klomp"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Zand erover.",
+                      "meaning":  "Let bygones be bygones (literally, sand over it).",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/zand_erover"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Klaar is Kees.",
+                      "meaning":  "Hey presto, all done! (literally, Kees has finished)",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/klaar_is_Kees"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Alle gekheid op een stokje.",
+                      "meaning":  "All joking aside (literally, all craziness on a stick).",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/alle_gekheid_op_een_stokje"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Komt voor de bakker.",
+                      "meaning":  "Consider it done.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/komt_voor_de_bakker"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mosterd na de maaltijd.",
+                      "meaning":  "Mustard after the meal: a solution that comes too late.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mosterd_na_de_maaltijd"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Fluitje van een cent.",
+                      "meaning":  "Piece of cake (literally, a one-cent whistle).",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/fluitje_van_een_cent"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Een uiltje knappen.",
+                      "meaning":  "To take a nap.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/een_uiltje_knappen"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "De kat uit de boom kijken.",
+                      "meaning":  "To wait and see before jumping in.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/de_kat_uit_de_boom_kijken"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dweilen met de kraan open.",
+                      "meaning":  "Mopping with the tap running: treating the symptoms, not the cause.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dweilen_met_de_kraan_open"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Appeltje voor de dorst.",
+                      "meaning":  "A little apple for the thirst: savings for a rainy day.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/appeltje_voor_de_dorst"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Water bij de wijn doen.",
+                      "meaning":  "To add water to the wine: to compromise.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/water_bij_de_wijn_doen"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "De bloemetjes buiten zetten.",
+                      "meaning":  "To put the flowers outside: to paint the town red.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/de_bloemetjes_buiten_zetten"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Huisje, boompje, beestje.",
+                      "meaning":  "Little house, little tree, little pet: a settled family life.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/huisje,_boompje,_beestje"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Het kan vriezen en het kan dooien.",
+                      "meaning":  "It may freeze and it may thaw: anything could happen.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/het_kan_vriezen_en_het_kan_dooien"
                   }
               ],
     "facts":  [
@@ -193,6 +1177,182 @@
                   {
                       "text":  "Bicycles are used for most short everyday trips.",
                       "source":  "https://en.wikivoyage.org/wiki/Netherlands"
+                  },
+                  {
+                      "text":  "Dutch culinary folklore says Gouda bakers made the first stroopwafels by sweetening leftover scraps and crumbs with syrup.",
+                      "source":  "https://en.wikipedia.org/wiki/Stroopwafel"
+                  },
+                  {
+                      "text":  "Chocolate sprinkles on bread are a normal Dutch breakfast or lunch: an estimated 750,000 hagelslag sandwiches are eaten every day.",
+                      "source":  "https://en.wikipedia.org/wiki/Hagelslag"
+                  },
+                  {
+                      "text":  "The Dutch traditionally eat oliebollen, a kind of doughnut, on New Year's Eve.",
+                      "source":  "https://en.wikipedia.org/wiki/Oliebol"
+                  },
+                  {
+                      "text":  "Bitterballen, a savoury Dutch snack, are not bitter: they are named after the herb-flavoured drinks called bitters they were traditionally served with.",
+                      "source":  "https://en.wikipedia.org/wiki/Bitterballen"
+                  },
+                  {
+                      "text":  "Poffertjes are like small, fluffy pancakes, typically served with powdered sugar and butter.",
+                      "source":  "https://en.wikipedia.org/wiki/Poffertjes"
+                  },
+                  {
+                      "text":  "The Dutch eat more liquorice than anyone else in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Dutch_cuisine"
+                  },
+                  {
+                      "text":  "When Dutch canals and lakes freeze, little food and drink stalls called koek-en-zopie pop up along the ice to serve skaters.",
+                      "source":  "https://en.wikipedia.org/wiki/Pea_soup"
+                  },
+                  {
+                      "text":  "Because it travelled and aged so well, Edam was the world's most popular cheese between the 14th and 18th centuries.",
+                      "source":  "https://en.wikipedia.org/wiki/Edam_cheese"
+                  },
+                  {
+                      "text":  "The Dutch love a kroket: research in 2008 found they eat 350 million of them a year.",
+                      "source":  "https://en.wikipedia.org/wiki/Croquette"
+                  },
+                  {
+                      "text":  "Every year, especially around winter, the Dutch eat about 50 to 60 million smoked sausages.",
+                      "source":  "https://en.wikipedia.org/wiki/Rookworst"
+                  },
+                  {
+                      "text":  "The Bossche bol is a large chocolate-coated cream puff from Den Bosch, about 12 cm across.",
+                      "source":  "https://en.wikipedia.org/wiki/Bossche_bol"
+                  },
+                  {
+                      "text":  "The tompoes pastry is named after \"Admiral Tom Pouce\", the stage name of a Frisian performer; the name is French for Tom Thumb.",
+                      "source":  "https://en.wikipedia.org/wiki/Tompouce"
+                  },
+                  {
+                      "text":  "Legend says Kinderdijk is named after a cradle that washed ashore with a sleeping baby inside, in 1421.",
+                      "source":  "https://en.wikipedia.org/wiki/Kinderdijk"
+                  },
+                  {
+                      "text":  "Old buildings from all over the Zaanstreek region were moved by trailer to Zaanse Schans between 1961 and 1974.",
+                      "source":  "https://en.wikipedia.org/wiki/Zaanse_Schans"
+                  },
+                  {
+                      "text":  "The Flevopolder, drained from the water in 1955 and 1968, is by some definitions the world's largest artificial island.",
+                      "source":  "https://en.wikipedia.org/wiki/Flevopolder"
+                  },
+                  {
+                      "text":  "The Afsluitdijk dam turned a salt water inlet of the North Sea into a fresh water lake, the IJsselmeer.",
+                      "source":  "https://en.wikipedia.org/wiki/Afsluitdijk"
+                  },
+                  {
+                      "text":  "The Maeslantkering storm barrier has the world's largest ball-shaped joint, 10 metres wide and weighing 680 tonnes.",
+                      "source":  "https://en.wikipedia.org/wiki/Maeslantkering"
+                  },
+                  {
+                      "text":  "The old part of the village of Giethoorn had no roads, so everything travelled by canal.",
+                      "source":  "https://en.wikipedia.org/wiki/Giethoorn"
+                  },
+                  {
+                      "text":  "Amsterdam has many more bridges than Venice, even counting only its old centre.",
+                      "source":  "https://en.wikipedia.org/wiki/Canals_of_Amsterdam"
+                  },
+                  {
+                      "text":  "Miffy's Dutch name, nijntje, is short for konijntje, or \"bunny\", because her creator Dick Bruna's son could not say the whole word.",
+                      "source":  "https://en.wikipedia.org/wiki/Miffy"
+                  },
+                  {
+                      "text":  "Korfball was created in 1902 by a Dutch schoolteacher, Nico Broekhuysen. Teams have four women and four men.",
+                      "source":  "https://en.wikipedia.org/wiki/Korfball"
+                  },
+                  {
+                      "text":  "Wooden clogs are officially accredited safety shoes: they can withstand almost any sharp object and even concentrated acids.",
+                      "source":  "https://en.wikipedia.org/wiki/Klomp"
+                  },
+                  {
+                      "text":  "The Vaalserberg, the highest point in the European part of the Netherlands, is a hill of just 322 metres.",
+                      "source":  "https://en.wikipedia.org/wiki/Vaalserberg"
+                  },
+                  {
+                      "text":  "On the small, flat island of Schiermonnikoog, only 200 islanders have a licence to keep their own car, so the streets are virtually car-free.",
+                      "source":  "https://en.wikipedia.org/wiki/Schiermonnikoog"
+                  },
+                  {
+                      "text":  "The Dom Tower in Utrecht is the tallest church tower in the Netherlands, at just over 112 metres.",
+                      "source":  "https://en.wikipedia.org/wiki/Dom_Tower_of_Utrecht"
+                  },
+                  {
+                      "text":  "The Netherlands' cube houses are tilted 54.7 degrees, so people inside can look down at the street through the windows.",
+                      "source":  "https://en.wikipedia.org/wiki/Cube_house"
+                  },
+                  {
+                      "text":  "Rotterdam's Euromast tower stands on such a heavy concrete block that its centre of gravity is below ground.",
+                      "source":  "https://en.wikipedia.org/wiki/Euromast"
+                  },
+                  {
+                      "text":  "Antonie van Leeuwenhoek, a draper from Delft, became the first person to observe microbes, using microscopes he made himself.",
+                      "source":  "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek"
+                  },
+                  {
+                      "text":  "Dutch scientist Christiaan Huygens invented the pendulum clock, the most accurate timekeeper for almost 300 years.",
+                      "source":  "https://en.wikipedia.org/wiki/Christiaan_Huygens"
+                  },
+                  {
+                      "text":  "Efteling, a fairy-tale theme park that opened in 1952, is the largest theme park in the Netherlands.",
+                      "source":  "https://en.wikipedia.org/wiki/Efteling"
+                  },
+                  {
+                      "text":  "Fierljeppen, a sport of leaping over water with a long pole, is believed to have started with farmers crossing drainage channels on their land.",
+                      "source":  "https://en.wikipedia.org/wiki/Fierljeppen"
+                  },
+                  {
+                      "text":  "The Eise Eisinga Planetarium in Franeker, Friesland, is the oldest planetarium in the world that still works.",
+                      "source":  "https://en.wikipedia.org/wiki/Eise_Eisinga_Planetarium"
+                  },
+                  {
+                      "text":  "The botanical garden in Leiden is the oldest in the Netherlands and one of the oldest in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Hortus_Botanicus_Leiden"
+                  },
+                  {
+                      "text":  "The Dutch town of Baarle-Nassau surrounds 22 bits of Belgium, and some of those have pieces of the Netherlands inside them.",
+                      "source":  "https://en.wikipedia.org/wiki/Baarle-Nassau"
+                  },
+                  {
+                      "text":  "Every July more than 40,000 people join the Four Days Marches in Nijmegen, the world's largest walking event.",
+                      "source":  "https://en.wikipedia.org/wiki/International_Four_Days_Marches_Nijmegen"
+                  },
+                  {
+                      "text":  "The fluffy keeshond used to be called the Dutch Barge Dog, because it was so often seen on boats on the canals and rivers.",
+                      "source":  "https://en.wikipedia.org/wiki/Keeshond"
+                  },
+                  {
+                      "text":  "The kooikerhondje, a small Dutch dog breed, was bred to lure ducks and often appears in Dutch Golden Age paintings.",
+                      "source":  "https://en.wikipedia.org/wiki/Kooikerhondje"
+                  },
+                  {
+                      "text":  "The Wouda pumping station in the Netherlands is the largest steam-powered pumping station in the world that still works.",
+                      "source":  "https://en.wikipedia.org/wiki/Wouda_pumping_station"
+                  },
+                  {
+                      "text":  "Schokland used to be an island. It stopped being one in 1942, when the land around it was reclaimed from the sea.",
+                      "source":  "https://en.wikipedia.org/wiki/Schokland"
+                  },
+                  {
+                      "text":  "Dutch gable stones came into use in the 16th century, before house numbers, as a memorable way to identify and decorate a house.",
+                      "source":  "https://en.wikipedia.org/wiki/Gable_stone"
+                  },
+                  {
+                      "text":  "Amsterdam has almost as many bikes as people: in 2015 its 850,000 residents owned 847,000 bicycles.",
+                      "source":  "https://en.wikipedia.org/wiki/Amsterdam"
+                  },
+                  {
+                      "text":  "The name Netherlands literally means \"lower countries\", and about 26% of the land is below sea level.",
+                      "source":  "https://en.wikipedia.org/wiki/Netherlands"
+                  },
+                  {
+                      "text":  "Near Eindhoven, cyclists have their own suspended roundabout: the Hovenring, the first of its kind in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Hovenring"
+                  },
+                  {
+                      "text":  "Gezelligheid, the Dutch feeling of shared cosiness, comes from gezel, meaning companion or friend, and is hard to translate into English.",
+                      "source":  "https://en.wikipedia.org/wiki/Gezelligheid"
                   }
               ]
 }

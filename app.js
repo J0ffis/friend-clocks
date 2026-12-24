@@ -141,6 +141,18 @@ function showSource(link, url) {
   if (safe && link.getAttribute("href") !== url) link.href = url;
 }
 
+// Some countries mix languages, so name the entry's own one when it isn't the main one.
+const languageNames = new Intl.DisplayNames("en", { type: "language" });
+// Languages that browsers don't know, or list under a less familiar name.
+const LANGUAGES = {
+  arz: "Egyptian Arabic", pcm: "Nigerian Pidgin", ilo: "Ilocano", bn: "Bengali", st: "Sesotho", tn: "Setswana",
+};
+function languageName(saying, culture) {
+  const base = (tag) => tag.split("-")[0];
+  if (!saying.lang || base(saying.lang) === base(culture.lang)) return culture.language;
+  return LANGUAGES[base(saying.lang)] ?? languageNames.of(base(saying.lang));
+}
+
 const viewedDate = () => new Date(Date.now() + shiftHours * 3600000);
 
 const timeText = (date, zone) =>
@@ -271,7 +283,7 @@ function tick() {
     set(".clock-change", changeText(date.getTime(), friend.zone, localZone));
     set(".holiday", holiday.text);
     const kind = { saying: "Saying", greeting: "Greeting", phrase: "Phrase" }[saying.type];
-    set(".saying h3", `${kind ? `${kind} of the day` : culture.basic ? "Say hello" : "Saying of the day"} · ${culture.language}`);
+    set(".saying h3", `${kind ? `${kind} of the day` : culture.basic ? "Say hello" : "Saying of the day"} · ${languageName(saying, culture)}`);
     set(".roman", saying.roman || "");
     showSource(card.querySelector(".saying .source"), saying.source);
     set(".original", saying.original);

@@ -59,7 +59,7 @@
                   {
                       "type":  "phrase",
                       "original":  "죄송합니다",
-                      "meaning":  "I\u0027m sorry.",
+                      "meaning":  "I'm sorry.",
                       "lang":  "ko",
                       "roman":  "joesonghamnida",
                       "source":  "https://en.wikivoyage.org/wiki/Korean_phrasebook"
@@ -91,7 +91,7 @@
                   {
                       "type":  "saying",
                       "original":  "고래 싸움에 새우등 터진다",
-                      "meaning":  "When whales fight, the shrimp\u0027s back breaks.",
+                      "meaning":  "When whales fight, the shrimp's back breaks.",
                       "lang":  "ko",
                       "roman":  "gorae ssaume saeu deung teojinda",
                       "source":  "https://en.wikiquote.org/wiki/Korean_proverbs"
@@ -123,7 +123,7 @@
                   {
                       "type":  "saying",
                       "original":  "뜻이 있는 곳에 길이 있다",
-                      "meaning":  "Where there\u0027s a will, there\u0027s a way.",
+                      "meaning":  "Where there's a will, there's a way.",
                       "lang":  "ko",
                       "roman":  "tteusi inneun gose giri itda",
                       "source":  "https://en.wikiquote.org/wiki/Korean_proverbs"
@@ -143,6 +143,1014 @@
                       "lang":  "ko",
                       "roman":  "wonsungido namueseo tteoreojinda",
                       "source":  "https://en.wikiquote.org/wiki/Korean_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "가까운 남이 먼 친척보다 낫다",
+                      "meaning":  "Someone close who is not family is better than a distant relative.",
+                      "lang":  "ko",
+                      "roman":  "gakkaun nami meon chincheokboda natda",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%B0%80%EA%B9%8C%EC%9A%B4_%EB%82%A8%EC%9D%B4_%EB%A8%BC_%EC%B9%9C%EC%B2%99%EB%B3%B4%EB%8B%A4_%EB%82%AB%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "가는 날이 장날",
+                      "meaning":  "The day you visit turns out to be market day: bad timing.",
+                      "lang":  "ko",
+                      "roman":  "ganeun nari jangnal",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%B0%80%EB%8A%94_%EB%82%A0%EC%9D%B4_%EC%9E%A5%EB%82%A0"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "가는 말이 고와야 오는 말이 곱다",
+                      "meaning":  "Speak kindly, and others will speak kindly to you.",
+                      "lang":  "ko",
+                      "roman":  "ganeun mari gowaya oneun mari gopda",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%B0%80%EB%8A%94_%EB%A7%90%EC%9D%B4_%EA%B3%A0%EC%99%80%EC%95%BC_%EC%98%A4%EB%8A%94_%EB%A7%90%EC%9D%B4_%EA%B3%B1%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "가재는 게 편",
+                      "meaning":  "The crayfish sides with the crab: similar people stick up for each other.",
+                      "lang":  "ko",
+                      "roman":  "gajaeneun ge pyeon",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%B0%80%EC%9E%AC%EB%8A%94_%EA%B2%8C_%ED%8E%B8"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "갈수록 태산",
+                      "meaning":  "The further you go, the bigger the mountain gets: the problem just keeps growing.",
+                      "lang":  "ko",
+                      "roman":  "galsurok taesan",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%B0%88%EC%88%98%EB%A1%9D_%ED%83%9C%EC%82%B0"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "같은 값이면 다홍치마",
+                      "meaning":  "If the price is the same, take the red skirt: choose the better quality.",
+                      "lang":  "ko",
+                      "roman":  "gateun gapsimyeon dahongchima",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%B0%99%EC%9D%80_%EA%B0%92%EC%9D%B4%EB%A9%B4_%EB%8B%A4%ED%99%8D%EC%B9%98%EB%A7%88"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "개 팔자가 상팔자",
+                      "meaning":  "Dogs have it good: a joke for when you are so overwhelmed you would rather laze around like a dog.",
+                      "lang":  "ko",
+                      "roman":  "gae paljaga sangpalja",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%B0%9C_%ED%8C%94%EC%9E%90%EA%B0%80_%EC%83%81%ED%8C%94%EC%9E%90"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "계란으로 바위 치기",
+                      "meaning":  "Hitting a rock with an egg: a completely hopeless effort.",
+                      "lang":  "ko",
+                      "roman":  "gyeraneuro bawi chigi",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%B3%84%EB%9E%80%EC%9C%BC%EB%A1%9C_%EB%B0%94%EC%9C%84_%EC%B9%98%EA%B8%B0"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "고생 끝에 낙이 온다",
+                      "meaning":  "After hardship comes happiness.",
+                      "lang":  "ko",
+                      "roman":  "gosaeng kkeute nagi onda",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%B3%A0%EC%83%9D_%EB%81%9D%EC%97%90_%EB%82%99%EC%9D%B4_%EC%98%A8%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "공든 탑이 무너지랴",
+                      "meaning":  "Would a tower built with great care collapse? Hard work is never in vain.",
+                      "lang":  "ko",
+                      "roman":  "gongdeun tabi muneojirya",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%B3%B5%EB%93%A0_%ED%83%91%EC%9D%B4_%EB%AC%B4%EB%84%88%EC%A7%80%EB%9E%B4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "굼벵이도 구르는 재주가 있다",
+                      "meaning":  "Even a grub has a talent for rolling: everyone is good at something.",
+                      "lang":  "ko",
+                      "roman":  "gumbengido gureuneun jaejuga itda",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%B5%BC%EB%B2%B5%EC%9D%B4%EB%8F%84_%EA%B5%AC%EB%A5%B4%EB%8A%94_%EC%9E%AC%EC%A3%BC%EA%B0%80_%EC%9E%88%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "그 아버지에 그 아들",
+                      "meaning":  "Like father, like son.",
+                      "lang":  "ko",
+                      "roman":  "geu abeojie geu adeul",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%B7%B8_%EC%95%84%EB%B2%84%EC%A7%80%EC%97%90_%EA%B7%B8_%EC%95%84%EB%93%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "금강산도 식후경",
+                      "meaning":  "Even Mount Geumgang is for after a meal: eat first, then enjoy the fun.",
+                      "lang":  "ko",
+                      "roman":  "geumgangsando sikhugyeong",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%B8%88%EA%B0%95%EC%82%B0%EB%8F%84_%EC%8B%9D%ED%9B%84%EA%B2%BD"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "꼬리가 길면 밟힌다",
+                      "meaning":  "A long tail gets stepped on: keep up the mischief and you will be caught.",
+                      "lang":  "ko",
+                      "roman":  "kkoriga gilmyeon balpinda",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%BC%AC%EB%A6%AC%EA%B0%80_%EA%B8%B8%EB%A9%B4_%EB%B0%9F%ED%9E%8C%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "꿈보다 해몽이 좋다",
+                      "meaning":  "The interpretation is better than the dream: putting a good face on something unpleasant.",
+                      "lang":  "ko",
+                      "roman":  "kkumboda haemongi jota",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%BF%88%EB%B3%B4%EB%8B%A4_%ED%95%B4%EB%AA%BD%EC%9D%B4_%EC%A2%8B%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "꿩 먹고 알 먹는다",
+                      "meaning":  "Eat the pheasant and its eggs too: two benefits at once.",
+                      "lang":  "ko",
+                      "roman":  "kkwong meokgo al meongneunda",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%BF%A9_%EB%A8%B9%EA%B3%A0_%EC%95%8C_%EB%A8%B9%EB%8A%94%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "누울 자리 봐 가며 발을 뻗어라",
+                      "meaning":  "Check where you will lie before you stretch out your legs: look before you leap.",
+                      "lang":  "ko",
+                      "roman":  "nuul jari bwa gamyeo bareul ppeodeora",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%88%84%EC%9A%B8_%EC%9E%90%EB%A6%AC_%EB%B4%90_%EA%B0%80%EB%A9%B0_%EB%B0%9C%EC%9D%84_%EB%BB%97%EC%96%B4%EB%9D%BC"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "누워서 떡 먹기",
+                      "meaning":  "Eating rice cake lying down: a piece of cake.",
+                      "lang":  "ko",
+                      "roman":  "nuwoseo tteok meokgi",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%88%84%EC%9B%8C%EC%84%9C_%EB%96%A1_%EB%A8%B9%EA%B8%B0"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "누워서 침 뱉기",
+                      "meaning":  "Spitting while lying on your back: harm aimed at others lands on you.",
+                      "lang":  "ko",
+                      "roman":  "nuwoseo chim baetgi",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%88%84%EC%9B%8C%EC%84%9C_%EC%B9%A8_%EB%B1%89%EA%B8%B0"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "돌다리도 두들겨 보고 건너라",
+                      "meaning":  "Tap even a stone bridge before you cross it: look before you leap.",
+                      "lang":  "ko",
+                      "roman":  "doldarido dudeulgyeo bogo geonneora",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%8F%8C%EB%8B%A4%EB%A6%AC%EB%8F%84_%EB%91%90%EB%93%A4%EA%B2%A8_%EB%B3%B4%EA%B3%A0_%EA%B1%B4%EB%84%88%EB%9D%BC"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "등잔 밑이 어둡다",
+                      "meaning":  "It is dark right under the oil lamp.",
+                      "lang":  "ko",
+                      "roman":  "deungjan michi eodupda",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%93%B1%EC%9E%94_%EB%B0%91%EC%9D%B4_%EC%96%B4%EB%91%A1%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "뛰는 놈 위에 나는 놈 있다",
+                      "meaning":  "Above the one who runs there is one who flies: someone is always a step ahead.",
+                      "lang":  "ko",
+                      "roman":  "ttwineun nom wie naneun nom itda",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%9B%B0%EB%8A%94_%EB%86%88_%EC%9C%84%EC%97%90_%EB%82%98%EB%8A%94_%EB%86%88_%EC%9E%88%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "말 한마디에 천 냥 빚도 갚는다",
+                      "meaning":  "A single word can pay off a debt of a thousand coins.",
+                      "lang":  "ko",
+                      "roman":  "mal hanmadie cheon nyang bitdo gamneunda",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%A7%90_%ED%95%9C%EB%A7%88%EB%94%94%EC%97%90_%EC%B2%9C_%EB%83%A5_%EB%B9%9A%EB%8F%84_%EA%B0%9A%EB%8A%94%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "말이 씨가 된다",
+                      "meaning":  "Words become seeds: be careful what you say, because it might come true.",
+                      "lang":  "ko",
+                      "roman":  "mari ssiga doenda",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%A7%90%EC%9D%B4_%EC%94%A8%EA%B0%80_%EB%90%9C%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "모난 돌이 정 맞는다",
+                      "meaning":  "The stone that sticks out gets hammered.",
+                      "lang":  "ko",
+                      "roman":  "monan dori jeong manneunda",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%AA%A8%EB%82%9C_%EB%8F%8C%EC%9D%B4_%EC%A0%95_%EB%A7%9E%EB%8A%94%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "모로 가도 서울만 가면 된다",
+                      "meaning":  "Even walking sideways is fine as long as you reach Seoul: what matters is getting there.",
+                      "lang":  "ko",
+                      "roman":  "moro gado seoulman gamyeon doenda",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%AA%A8%EB%A1%9C_%EA%B0%80%EB%8F%84_%EC%84%9C%EC%9A%B8%EB%A7%8C_%EA%B0%80%EB%A9%B4_%EB%90%9C%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "모르는 것이 약이다",
+                      "meaning":  "Not knowing is the medicine: ignorance is bliss.",
+                      "lang":  "ko",
+                      "roman":  "moreuneun geosi yagida",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%AA%A8%EB%A5%B4%EB%8A%94_%EA%B2%83%EC%9D%B4_%EC%95%BD%EC%9D%B4%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "무소식이 희소식",
+                      "meaning":  "No news is good news.",
+                      "lang":  "ko",
+                      "roman":  "musosigi huisosik",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%AC%B4%EC%86%8C%EC%8B%9D%EC%9D%B4_%ED%9D%AC%EC%86%8C%EC%8B%9D"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "미운 아이 떡 하나 더 준다",
+                      "meaning":  "Give the child you dislike an extra rice cake: take more care of people you do not like.",
+                      "lang":  "ko",
+                      "roman":  "miun ai tteok hana deo junda",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%AF%B8%EC%9A%B4_%EC%95%84%EC%9D%B4_%EB%96%A1_%ED%95%98%EB%82%98_%EB%8D%94_%EC%A4%80%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "밑 빠진 독에 물 붓기",
+                      "meaning":  "Pouring water into a bottomless jar: effort that changes nothing.",
+                      "lang":  "ko",
+                      "roman":  "mit ppajin doge mul butgi",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%B0%91_%EB%B9%A0%EC%A7%84_%EB%8F%85%EC%97%90_%EB%AC%BC_%EB%B6%93%EA%B8%B0"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "바늘 도둑이 소도둑 된다",
+                      "meaning":  "A needle thief becomes an ox thief: small bad habits grow into big wrongs.",
+                      "lang":  "ko",
+                      "roman":  "baneul dodugi sododuk doenda",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%B0%94%EB%8A%98_%EB%8F%84%EB%91%91%EC%9D%B4_%EC%86%8C%EB%8F%84%EB%91%91_%EB%90%9C%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "발 없는 말이 천 리 간다",
+                      "meaning":  "Bad news travels fast.",
+                      "lang":  "ko",
+                      "roman":  "bal eomneun mari cheolli ganda",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%B0%9C_%EC%97%86%EB%8A%94_%EB%A7%90%EC%9D%B4_%EC%B2%9C_%EB%A6%AC_%EA%B0%84%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "배보다 배꼽이 더 크다",
+                      "meaning":  "The belly button is bigger than the belly: the extras outweigh the main thing.",
+                      "lang":  "ko",
+                      "roman":  "baeboda baekkobi deo keuda",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%B0%B0%EB%B3%B4%EB%8B%A4_%EB%B0%B0%EA%BC%BD%EC%9D%B4_%EB%8D%94_%ED%81%AC%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "백지장도 맞들면 낫다",
+                      "meaning":  "Even a sheet of paper is lighter when carried together.",
+                      "lang":  "ko",
+                      "roman":  "baekjijangdo matdeulmyeon natda",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%B0%B1%EC%A7%80%EC%9E%A5%EB%8F%84_%EB%A7%9E%EB%93%A4%EB%A9%B4_%EB%82%AB%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "벼는 익을수록 고개를 숙인다",
+                      "meaning":  "The riper the rice, the lower it bows its head: wise people are humble.",
+                      "lang":  "ko",
+                      "roman":  "byeoneun igeulsurok gogaereul suginda",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%B2%BC%EB%8A%94_%EC%9D%B5%EC%9D%84%EC%88%98%EB%A1%9D_%EA%B3%A0%EA%B0%9C%EB%A5%BC_%EC%88%99%EC%9D%B8%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "사공이 많으면 배가 산으로 간다",
+                      "meaning":  "With too many captains, the boat ends up on a mountain: too many cooks spoil the broth.",
+                      "lang":  "ko",
+                      "roman":  "sagongi maneumyeon baega saneuro ganda",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%82%AC%EA%B3%B5%EC%9D%B4_%EB%A7%8E%EC%9C%BC%EB%A9%B4_%EB%B0%B0%EA%B0%80_%EC%82%B0%EC%9C%BC%EB%A1%9C_%EA%B0%84%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "사촌이 땅을 사면 배가 아프다",
+                      "meaning":  "When one cousin buys land, the other gets a stomachache: said of envy.",
+                      "lang":  "ko",
+                      "roman":  "sachoni ttangeul samyeon baega apeuda",
+                      "source":  "https://en.wikiquote.org/wiki/Korean_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "서울 가서 김 서방 찾기",
+                      "meaning":  "Looking for Mr. Kim in Seoul: trying to find someone who is hard to track down.",
+                      "lang":  "ko",
+                      "roman":  "seoul gaseo gim seobang chatgi",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%84%9C%EC%9A%B8_%EA%B0%80%EC%84%9C_%EA%B9%80_%EC%84%9C%EB%B0%A9_%EC%B0%BE%EA%B8%B0"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "세 살 버릇 여든까지 간다",
+                      "meaning":  "A habit at three lasts until eighty.",
+                      "lang":  "ko",
+                      "roman":  "se sal beoreut yeodeunkkaji ganda",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%84%B8_%EC%82%B4_%EB%B2%84%EB%A6%87_%EC%97%AC%EB%93%A0%EA%B9%8C%EC%A7%80_%EA%B0%84%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "세월은 사람을 기다려 주지 않는다",
+                      "meaning":  "Time and tide wait for no one.",
+                      "lang":  "ko",
+                      "roman":  "seworeun sarameul gidaryeo juji anneunda",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%84%B8%EC%9B%94%EC%9D%80_%EC%82%AC%EB%9E%8C%EC%9D%84_%EA%B8%B0%EB%8B%A4%EB%A0%A4_%EC%A3%BC%EC%A7%80_%EC%95%8A%EB%8A%94%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "소 잃고 외양간 고친다",
+                      "meaning":  "Mending the barn after losing the cow: acting too late.",
+                      "lang":  "ko",
+                      "roman":  "so ilko oeyanggan gochinda",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%86%8C_%EC%9E%83%EA%B3%A0_%EC%99%B8%EC%96%91%EA%B0%84_%EA%B3%A0%EC%B9%9C%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "소문난 잔치에 먹을 것 없다",
+                      "meaning":  "A much-hyped feast has little to eat.",
+                      "lang":  "ko",
+                      "roman":  "somunnan janchie meogeul geot eopda",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%86%8C%EB%AC%B8%EB%82%9C_%EC%9E%94%EC%B9%98%EC%97%90_%EB%A8%B9%EC%9D%84_%EA%B2%83_%EC%97%86%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "손바닥으로 하늘을 가리려한다",
+                      "meaning":  "Trying to cover the sky with your palm: avoiding the obvious.",
+                      "lang":  "ko",
+                      "roman":  "sonbadageuro haneureul gariryeohanda",
+                      "source":  "https://en.wikiquote.org/wiki/Korean_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "쇠귀에 경 읽기",
+                      "meaning":  "Reading scriptures to a cow: good words that are not understood.",
+                      "lang":  "ko",
+                      "roman":  "soegwie gyeong ilgi",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%87%A0%EA%B7%80%EC%97%90_%EA%B2%BD_%EC%9D%BD%EA%B8%B0"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "쇠뿔도 단김에 빼랬다",
+                      "meaning":  "Strike while the iron is hot.",
+                      "lang":  "ko",
+                      "roman":  "soeppuldo dangime ppaeraetda",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%87%A0%EB%BF%94%EB%8F%84_%EB%8B%A8%EA%B9%80%EC%97%90_%EB%B9%BC%EB%9E%AC%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "수박 겉 핥기",
+                      "meaning":  "Licking the outside of a watermelon: only dealing with the surface of something.",
+                      "lang":  "ko",
+                      "roman":  "subak geot halgi",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%88%98%EB%B0%95_%EA%B2%89_%ED%95%A5%EA%B8%B0"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "식은 죽 먹기",
+                      "meaning":  "Eating porridge that has cooled down: a piece of cake.",
+                      "lang":  "ko",
+                      "roman":  "sigeun juk meokgi",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%8B%9D%EC%9D%80_%EC%A3%BD_%EB%A8%B9%EA%B8%B0"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "신선놀음에 도낏자루 썩는 줄 모른다",
+                      "meaning":  "Time flies when you're having fun.",
+                      "lang":  "ko",
+                      "roman":  "sinseonnoreume dokkitjaru sseongneun jul moreunda",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%8B%A0%EC%84%A0%EB%86%80%EC%9D%8C%EC%97%90_%EB%8F%84%EB%82%8F%EC%9E%90%EB%A3%A8_%EC%8D%A9%EB%8A%94_%EC%A4%84_%EB%AA%A8%EB%A5%B8%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "아 해 다르고 어 해 다르다",
+                      "meaning":  "Saying \"a\" is different from saying \"eo\": tone of voice matters.",
+                      "lang":  "ko",
+                      "roman":  "a hae dareugo eo hae dareuda",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%95%84_%ED%95%B4_%EB%8B%A4%EB%A5%B4%EA%B3%A0_%EC%96%B4_%ED%95%B4_%EB%8B%A4%EB%A5%B4%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "아니 땐 굴뚝에 연기 날까?",
+                      "meaning":  "Would a chimney smoke if no fire had been lit? No smoke without fire.",
+                      "lang":  "ko",
+                      "roman":  "ani ttaen gulttuge yeongi nalkka",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%95%84%EB%8B%88_%EB%95%90_%EA%B5%B4%EB%9A%9D%EC%97%90_%EC%97%B0%EA%B8%B0_%EB%82%A0%EA%B9%8C"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "열 번 찍어 안 넘어가는 나무 없다",
+                      "meaning":  "No tree survives ten blows of the axe: keep trying and you can achieve anything.",
+                      "lang":  "ko",
+                      "roman":  "yeol beon jjigeo an neomeoganeun namu eopda",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%97%B4_%EB%B2%88_%EC%B0%8D%EC%96%B4_%EC%95%88_%EB%84%98%EC%96%B4%EA%B0%80%EB%8A%94_%EB%82%98%EB%AC%B4_%EC%97%86%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "열 손가락 깨물어 안 아픈 손가락이 없다",
+                      "meaning":  "Bite any of your ten fingers and it hurts: everyone in the family is precious.",
+                      "lang":  "ko",
+                      "roman":  "yeol songarak kkaemureo an apeun songaragi eopda",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%97%B4_%EC%86%90%EA%B0%80%EB%9D%BD_%EA%B9%A8%EB%AC%BC%EC%96%B4_%EC%95%88_%EC%95%84%ED%94%88_%EC%86%90%EA%B0%80%EB%9D%BD%EC%9D%B4_%EC%97%86%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "우물 안 개구리",
+                      "meaning":  "A frog in a well: someone with a very limited outlook.",
+                      "lang":  "ko",
+                      "roman":  "umul an gaeguri",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%9A%B0%EB%AC%BC_%EC%95%88_%EA%B0%9C%EA%B5%AC%EB%A6%AC"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "윗물이 맑아야 아랫물이 맑다",
+                      "meaning":  "The water must be clear upstream to be clear downstream: good examples come from the top.",
+                      "lang":  "ko",
+                      "roman":  "winmuri malgaya araenmuri makda",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%9C%97%EB%AC%BC%EC%9D%B4_%EB%A7%91%EC%95%84%EC%95%BC_%EC%95%84%EB%9E%AB%EB%AC%BC%EC%9D%B4_%EB%A7%91%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "중이 제 머리를 못 깎는다",
+                      "meaning":  "A monk cannot shave his own head: even experts struggle with their own problems.",
+                      "lang":  "ko",
+                      "roman":  "jungi je meorireul mot kkangneunda",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%A4%91%EC%9D%B4_%EC%A0%9C_%EB%A8%B8%EB%A6%AC%EB%A5%BC_%EB%AA%BB_%EA%B9%8E%EB%8A%94%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "지성이면 감천이다",
+                      "meaning":  "Sincerity moves heaven.",
+                      "lang":  "ko",
+                      "roman":  "jiseongimyeon gamcheonida",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%A7%80%EC%84%B1%EC%9D%B4%EB%A9%B4_%EA%B0%90%EC%B2%9C%EC%9D%B4%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "티끌 모아 태산",
+                      "meaning":  "Gather specks of dust and they become a great mountain: small amounts add up.",
+                      "lang":  "ko",
+                      "roman":  "tikkeul moa taesan",
+                      "source":  "https://en.wiktionary.org/wiki/%ED%8B%B0%EB%81%8C_%EB%AA%A8%EC%95%84_%ED%83%9C%EC%82%B0"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "호랑이는 죽어서 가죽을 남기고 사람은 죽어서 이름을 남긴다",
+                      "meaning":  "A tiger leaves its pelt behind; a person leaves their name.",
+                      "lang":  "ko",
+                      "roman":  "horangineun jugeoseo gajugeul namgigo sarameun jugeoseo ireumeul namginda",
+                      "source":  "https://en.wiktionary.org/wiki/%ED%98%B8%EB%9E%91%EC%9D%B4%EB%8A%94_%EC%A3%BD%EC%96%B4%EC%84%9C_%EA%B0%80%EC%A3%BD%EC%9D%84_%EB%82%A8%EA%B8%B0%EA%B3%A0_%EC%82%AC%EB%9E%8C%EC%9D%80_%EC%A3%BD%EC%96%B4%EC%84%9C_%EC%9D%B4%EB%A6%84%EC%9D%84_%EB%82%A8%EA%B8%B4%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "호랑이도 제 말 하면 온다",
+                      "meaning":  "Even the tiger comes when you talk about it: speak of the devil.",
+                      "lang":  "ko",
+                      "roman":  "horangido je mal hamyeon onda",
+                      "source":  "https://en.wiktionary.org/wiki/%ED%98%B8%EB%9E%91%EC%9D%B4%EB%8F%84_%EC%A0%9C_%EB%A7%90_%ED%95%98%EB%A9%B4_%EC%98%A8%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "개구리 올챙이 적 생각 못한다",
+                      "meaning":  "The frog forgets it was once a tadpole: said of someone who does well and forgets their humbler days.",
+                      "lang":  "ko",
+                      "roman":  "gaeguri olchaengi jeok saenggak motanda",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%98%AC%EC%B1%99%EC%9D%B4_%EC%A0%81_%EC%83%9D%EA%B0%81_%EB%AA%BB%ED%95%9C%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "한국말은 끝까지 들어봐야 한다",
+                      "meaning":  "You have to listen to Korean until the very end: hear people out before you respond.",
+                      "lang":  "ko",
+                      "roman":  "hangungmareun kkeutkkaji deureobwaya handa",
+                      "source":  "https://en.wiktionary.org/wiki/%ED%95%9C%EA%B5%AD%EB%A7%90%EC%9D%80_%EB%81%9D%EA%B9%8C%EC%A7%80_%EB%93%A4%EC%96%B4%EB%B4%90%EC%95%BC_%ED%95%9C%EB%8B%A4"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "백문불여일견",
+                      "meaning":  "Seeing is believing.",
+                      "lang":  "ko",
+                      "roman":  "baengmunburyeoilgyeon",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%B0%B1%EB%AC%B8%EB%B6%88%EC%97%AC%EC%9D%BC%EA%B2%AC"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "사필귀정",
+                      "meaning":  "Everything returns to its rightful state: good prevails in the end.",
+                      "lang":  "ko",
+                      "roman":  "sapilgwijeong",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%82%AC%ED%95%84%EA%B7%80%EC%A0%95"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "칠전팔기",
+                      "meaning":  "Tumble seven times, stand up eight: persevere despite repeated failures.",
+                      "lang":  "ko",
+                      "roman":  "chiljeonpalgi",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%B9%A0%EC%A0%84%ED%8C%94%EA%B8%B0"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "대기만성",
+                      "meaning":  "A great talent takes time to mature.",
+                      "lang":  "ko",
+                      "roman":  "daegimanseong",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%8C%80%EA%B8%B0%EB%A7%8C%EC%84%B1"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "까마귀 고기를 먹었나?",
+                      "meaning":  "Did you eat crow meat? A tease for someone who has forgotten something.",
+                      "lang":  "ko",
+                      "roman":  "kkamagwi gogireul meogeonna",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%B9%8C%EB%A7%88%EA%B7%80_%EA%B3%A0%EA%B8%B0%EB%A5%BC_%EB%A8%B9%EC%97%88%EB%82%98"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "마파람에 게 눈 감추듯",
+                      "meaning":  "As fast as a crab hides its eyes in the south wind: said when food is wolfed down.",
+                      "lang":  "ko",
+                      "roman":  "maparame ge nun gamchudeut",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%A7%88%ED%8C%8C%EB%9E%8C%EC%97%90_%EA%B2%8C_%EB%88%88_%EA%B0%90%EC%B6%94%EB%93%AF"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "밑져야 본전이다",
+                      "meaning":  "There's nothing to lose. (said when trying something new)",
+                      "lang":  "ko",
+                      "roman":  "mitjyeoya bonjeonida",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%B0%91%EC%A0%B8%EC%95%BC_%EB%B3%B8%EC%A0%84%EC%9D%B4%EB%8B%A4"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "앓던 이 빠진 것 같다",
+                      "meaning":  "It feels like having an aching tooth pulled: relief when a long-standing worry goes away.",
+                      "lang":  "ko",
+                      "roman":  "alteon i ppajin geot gatda",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%95%93%EB%8D%98_%EC%9D%B4_%EB%B9%A0%EC%A7%84_%EA%B2%83_%EA%B0%99%EB%8B%A4"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "아닌 밤중에 홍두깨",
+                      "meaning":  "A wooden roller in the middle of the night: something completely out of the blue.",
+                      "lang":  "ko",
+                      "roman":  "anin bamjunge hongdukkae",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%95%84%EB%8B%8C_%EB%B0%A4%EC%A4%91%EC%97%90_%ED%99%8D%EB%91%90%EA%B9%A8"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "약방에 감초",
+                      "meaning":  "Licorice in a medicine shop: something indispensable.",
+                      "lang":  "ko",
+                      "roman":  "yakbange gamcho",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%95%BD%EB%B0%A9%EC%97%90_%EA%B0%90%EC%B4%88"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "새 발의 피",
+                      "meaning":  "Blood from a bird's foot: a drop in the ocean.",
+                      "lang":  "ko",
+                      "roman":  "sae barui pi",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%83%88_%EB%B0%9C%EC%9D%98_%ED%94%BC"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "하늘의 별 따기",
+                      "meaning":  "Picking a star from the sky: something almost impossible.",
+                      "lang":  "ko",
+                      "roman":  "haneurui byeol ttagi",
+                      "source":  "https://en.wiktionary.org/wiki/%ED%95%98%EB%8A%98%EC%9D%98_%EB%B3%84_%EB%94%B0%EA%B8%B0"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "간에 기별도 안 가다",
+                      "meaning":  "Not even a message reaches the liver: there was far too little food to fill you up.",
+                      "lang":  "ko",
+                      "roman":  "gane gibyeoldo an gada",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%B0%84%EC%97%90_%EA%B8%B0%EB%B3%84%EB%8F%84_%EC%95%88_%EA%B0%80%EB%8B%A4"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "강 건너 불구경",
+                      "meaning":  "Watching a fire from across the river: staying a bystander.",
+                      "lang":  "ko",
+                      "roman":  "gang geonneo bulgugyeong",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%B0%95_%EA%B1%B4%EB%84%88_%EB%B6%88%EA%B5%AC%EA%B2%BD"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "걱정도 팔자",
+                      "meaning":  "Worrying must be your destiny: said of someone who worries for no reason.",
+                      "lang":  "ko",
+                      "roman":  "geokjeongdo palja",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%B1%B1%EC%A0%95%EB%8F%84_%ED%8C%94%EC%9E%90"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "그림의 떡",
+                      "meaning":  "A rice cake in a picture: a prize beyond your reach.",
+                      "lang":  "ko",
+                      "roman":  "geurimui tteok",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%B7%B8%EB%A6%BC%EC%9D%98_%EB%96%A1"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "낙동강 오리알",
+                      "meaning":  "A loner, or someone left out of the group.",
+                      "lang":  "ko",
+                      "roman":  "nakdonggang orial",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%82%99%EB%8F%99%EA%B0%95_%EC%98%A4%EB%A6%AC%EC%95%8C"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "눈에 밟히다",
+                      "meaning":  "To keep coming to mind.",
+                      "lang":  "ko",
+                      "roman":  "nune balpida",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%88%88%EC%97%90_%EB%B0%9F%ED%9E%88%EB%8B%A4"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "다다익선",
+                      "meaning":  "The more, the better.",
+                      "lang":  "ko",
+                      "roman":  "dadaikseon",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%8B%A4%EB%8B%A4%EC%9D%B5%EC%84%A0"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "물 만난 고기",
+                      "meaning":  "A fish that has met water: someone in their element.",
+                      "lang":  "ko",
+                      "roman":  "mul mannan gogi",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%AC%BC_%EB%A7%8C%EB%82%9C_%EA%B3%A0%EA%B8%B0"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "발이 넓다",
+                      "meaning":  "To have wide feet: to know a lot of people.",
+                      "lang":  "ko",
+                      "roman":  "bari neolda",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%B0%9C%EC%9D%B4_%EB%84%93%EB%8B%A4"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "신발도 튀기면 맛있다",
+                      "meaning":  "Even a shoe tastes good deep-fried.",
+                      "lang":  "ko",
+                      "roman":  "sinbaldo twigimyeon masitda",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%8B%A0%EB%B0%9C%EB%8F%84_%ED%8A%80%EA%B8%B0%EB%A9%B4_%EB%A7%9B%EC%9E%88%EB%8B%A4"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "안 봐도 비디오",
+                      "meaning":  "Like a video you don't even need to watch: it's obvious.",
+                      "lang":  "ko",
+                      "roman":  "an bwado bidio",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%95%88_%EB%B4%90%EB%8F%84_%EB%B9%84%EB%94%94%EC%98%A4"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "온실 속의 화초",
+                      "meaning":  "A flower in a greenhouse: an overly sheltered person.",
+                      "lang":  "ko",
+                      "roman":  "onsil sogui hwacho",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%98%A8%EC%8B%A4_%EC%86%8D%EC%9D%98_%ED%99%94%EC%B4%88"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "입이 가볍다",
+                      "meaning":  "To have a light mouth: to say things that should be kept quiet.",
+                      "lang":  "ko",
+                      "roman":  "ibi gabyeopda",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%9E%85%EC%9D%B4_%EA%B0%80%EB%B3%8D%EB%8B%A4"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "천고마비",
+                      "meaning":  "The sky is clear and the horses are well fed.",
+                      "lang":  "ko",
+                      "roman":  "cheongomabi",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%B2%9C%EA%B3%A0%EB%A7%88%EB%B9%84"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "함흥차사",
+                      "meaning":  "A messenger to Hamhung: someone sent on an errand who never seems to come back.",
+                      "lang":  "ko",
+                      "roman":  "hamheungchasa",
+                      "source":  "https://en.wiktionary.org/wiki/%ED%95%A8%ED%9D%A5%EC%B0%A8%EC%82%AC"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "동문서답",
+                      "meaning":  "An irrelevant answer.",
+                      "lang":  "ko",
+                      "roman":  "dongmunseodap",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%8F%99%EB%AC%B8%EC%84%9C%EB%8B%B5"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "새옹지마",
+                      "meaning":  "You never know what fate will bring: human destiny is unpredictable.",
+                      "lang":  "ko",
+                      "roman":  "saeongjima",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%83%88%EC%98%B9%EC%A7%80%EB%A7%88"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "역지사지",
+                      "meaning":  "Seeing things from the other person's point of view.",
+                      "lang":  "ko",
+                      "roman":  "yeokjisaji",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%97%AD%EC%A7%80%EC%82%AC%EC%A7%80"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "우후죽순",
+                      "meaning":  "Like bamboo shoots after rain: springing up in large numbers overnight.",
+                      "lang":  "ko",
+                      "roman":  "uhujuksun",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%9A%B0%ED%9B%84%EC%A3%BD%EC%88%9C"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "유비무환",
+                      "meaning":  "Be prepared and be free of worry.",
+                      "lang":  "ko",
+                      "roman":  "yubimuhwan",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%9C%A0%EB%B9%84%EB%AC%B4%ED%99%98"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "이심전심",
+                      "meaning":  "Understanding each other without words.",
+                      "lang":  "ko",
+                      "roman":  "isimjeonsim",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%9D%B4%EC%8B%AC%EC%A0%84%EC%8B%AC"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "작심삼일",
+                      "meaning":  "A resolution that does not last long.",
+                      "lang":  "ko",
+                      "roman":  "jaksimsamil",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%9E%91%EC%8B%AC%EC%82%BC%EC%9D%BC"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "전화위복",
+                      "meaning":  "A blessing in disguise.",
+                      "lang":  "ko",
+                      "roman":  "jeonhwawibok",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%A0%84%ED%99%94%EC%9C%84%EB%B3%B5"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "청출어람",
+                      "meaning":  "A student who surpasses their teacher.",
+                      "lang":  "ko",
+                      "roman":  "cheongchureoram",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%B2%AD%EC%B6%9C%EC%96%B4%EB%9E%8C"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "화룡점정",
+                      "meaning":  "The finishing touch.",
+                      "lang":  "ko",
+                      "roman":  "hwaryongjeomjeong",
+                      "source":  "https://en.wiktionary.org/wiki/%ED%99%94%EB%A3%A1%EC%A0%90%EC%A0%95"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "안녕하십니까?",
+                      "meaning":  "Hello. (formal; literally \"Are you well?\")",
+                      "lang":  "ko",
+                      "roman":  "annyeonghasimnikka",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%95%88%EB%85%95%ED%95%98%EC%8B%AD%EB%8B%88%EA%B9%8C"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "어떻게 지내세요?",
+                      "meaning":  "How are you?",
+                      "lang":  "ko",
+                      "roman":  "eotteoke jinaeseyo",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%96%B4%EB%96%BB%EA%B2%8C_%EC%A7%80%EB%82%B4%EC%84%B8%EC%9A%94"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "처음 뵙겠습니다",
+                      "meaning":  "Pleased to meet you. (formal and humble)",
+                      "lang":  "ko",
+                      "roman":  "cheoeum boepgetseumnida",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%B2%98%EC%9D%8C_%EB%B5%99%EA%B2%A0%EC%8A%B5%EB%8B%88%EB%8B%A4"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "오래간만입니다",
+                      "meaning":  "Long time no see! (formal)",
+                      "lang":  "ko",
+                      "roman":  "oraeganmanimnida",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%98%A4%EB%9E%98%EA%B0%84%EB%A7%8C%EC%9E%85%EB%8B%88%EB%8B%A4"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "밥 뭇나?",
+                      "meaning":  "Did you eat? A casual \"what's up?\" between friends in the Gyeongsang dialect.",
+                      "lang":  "ko",
+                      "roman":  "bap munna",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%B0%A5_%EB%AD%87%EB%82%98"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "어서 오세요",
+                      "meaning":  "Welcome, please come in. (polite)",
+                      "lang":  "ko",
+                      "roman":  "eoseo oseyo",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%96%B4%EC%84%9C_%EC%98%A4%EC%84%B8%EC%9A%94"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "안녕히 계세요",
+                      "meaning":  "Goodbye. (polite, said by the person leaving to the one staying)",
+                      "lang":  "ko",
+                      "roman":  "annyeonghi gyeseyo",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%95%88%EB%85%95%ED%9E%88_%EA%B3%84%EC%84%B8%EC%9A%94"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "살펴 가세요",
+                      "meaning":  "Goodbye, take care. (polite)",
+                      "lang":  "ko",
+                      "roman":  "salpyeo gaseyo",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%82%B4%ED%8E%B4_%EA%B0%80%EC%84%B8%EC%9A%94"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "잘 가",
+                      "meaning":  "Bye, take care. (informal)",
+                      "lang":  "ko",
+                      "roman":  "jal ga",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%9E%98_%EA%B0%80"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "잘 자",
+                      "meaning":  "Good night, sleep well. (informal)",
+                      "lang":  "ko",
+                      "roman":  "jal ja",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%9E%98_%EC%9E%90"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "안녕히 주무십시오",
+                      "meaning":  "Good night. (very polite, to someone going to sleep)",
+                      "lang":  "ko",
+                      "roman":  "annyeonghi jumusipsio",
+                      "source":  "https://en.wikivoyage.org/wiki/Korean_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "좋은 아침입니다",
+                      "meaning":  "Good morning. (formal)",
+                      "lang":  "ko",
+                      "roman":  "joeun achimimnida",
+                      "source":  "https://en.wikivoyage.org/wiki/Korean_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "새해 복 많이 받으세요",
+                      "meaning":  "Happy New Year! (literally \"please receive much fortune in the new year\")",
+                      "lang":  "ko",
+                      "roman":  "saehae bok mani badeuseyo",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%83%88%ED%95%B4_%EB%B3%B5_%EB%A7%8E%EC%9D%B4_%EB%B0%9B%EC%9C%BC%EC%84%B8%EC%9A%94"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "생일 축하해요!",
+                      "meaning":  "Happy birthday! (polite)",
+                      "lang":  "ko",
+                      "roman":  "saengil chukhahaeyo",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%83%9D%EC%9D%BC_%EC%B6%95%ED%95%98%ED%95%B4%EC%9A%94"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "고맙습니다",
+                      "meaning":  "Thank you. (formal)",
+                      "lang":  "ko",
+                      "roman":  "gomapseumnida",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%B3%A0%EB%A7%99%EC%8A%B5%EB%8B%88%EB%8B%A4"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "잘 먹겠습니다",
+                      "meaning":  "Let's eat! (said before a meal)",
+                      "lang":  "ko",
+                      "roman":  "jal meokgetseumnida",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%9E%98_%EB%A8%B9%EA%B2%A0%EC%8A%B5%EB%8B%88%EB%8B%A4"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "잘 먹었습니다",
+                      "meaning":  "Thank you for the meal. (said after eating)",
+                      "lang":  "ko",
+                      "roman":  "jal meogeotseumnida",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%9E%98_%EB%A8%B9%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "맛있게 드세요",
+                      "meaning":  "Enjoy your meal. (polite)",
+                      "lang":  "ko",
+                      "roman":  "masitge deuseyo",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%A7%9B%EC%9E%88%EA%B2%8C_%EB%93%9C%EC%84%B8%EC%9A%94"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "몸 조심하세요",
+                      "meaning":  "Take care of yourself. (polite)",
+                      "lang":  "ko",
+                      "roman":  "mom josimhaseyo",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%AA%B8_%EC%A1%B0%EC%8B%AC%ED%95%98%EC%84%B8%EC%9A%94"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "사랑해",
+                      "meaning":  "I love you. (informal)",
+                      "lang":  "ko",
+                      "roman":  "saranghae",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%82%AC%EB%9E%91%ED%95%B4"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "파이팅!",
+                      "meaning":  "Good luck! Go for it!",
+                      "lang":  "ko",
+                      "roman":  "paiting",
+                      "source":  "https://en.wiktionary.org/wiki/%ED%8C%8C%EC%9D%B4%ED%8C%85"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "대박!",
+                      "meaning":  "Awesome! (colloquial)",
+                      "lang":  "ko",
+                      "roman":  "daebak",
+                      "source":  "https://en.wiktionary.org/wiki/%EB%8C%80%EB%B0%95"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "아이고!",
+                      "meaning":  "Oh! Ouch! (an expression of surprise)",
+                      "lang":  "ko",
+                      "roman":  "aigo",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%95%84%EC%9D%B4%EA%B3%A0"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "건배!",
+                      "meaning":  "Cheers!",
+                      "lang":  "ko",
+                      "roman":  "geonbae",
+                      "source":  "https://en.wiktionary.org/wiki/%EA%B1%B4%EB%B0%B0"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "이게 뭐예요?",
+                      "meaning":  "What is this? (polite)",
+                      "lang":  "ko",
+                      "roman":  "ige mwoyeyo",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%9D%B4%EA%B2%8C_%EB%AD%90%EC%98%88%EC%9A%94"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "이름이 뭐예요?",
+                      "meaning":  "What is your name? (polite)",
+                      "lang":  "ko",
+                      "roman":  "ireumi mwoyeyo",
+                      "source":  "https://en.wiktionary.org/wiki/%EC%9D%B4%EB%A6%84%EC%9D%B4_%EB%AD%90%EC%98%88%EC%9A%94"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "천천히 말해 주십시오",
+                      "meaning":  "Please speak slowly. (formal)",
+                      "lang":  "ko",
+                      "roman":  "cheoncheonhi malhae jusipsio",
+                      "source":  "https://en.wikivoyage.org/wiki/Korean_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "화장실이 어디에 있습니까?",
+                      "meaning":  "Where is the toilet? (formal)",
+                      "lang":  "ko",
+                      "roman":  "hwajangsiri eodie itseumnikka",
+                      "source":  "https://en.wikivoyage.org/wiki/Korean_phrasebook"
                   }
               ],
     "facts":  [
@@ -177,6 +1185,182 @@
                   {
                       "text":  "Webtoons, comics made for scrolling online, took off in South Korea in the early 2000s.",
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Korea"
+                  },
+                  {
+                      "text":  "South Korean scientists developed a special low-calorie \"space kimchi\" in 2008 so the country's first astronaut, Yi So-yeon, could take it into orbit.",
+                      "source":  "https://en.wikipedia.org/wiki/Kimchi"
+                  },
+                  {
+                      "text":  "Gimjang is the tradition of making enough kimchi for the whole winter, done over one month from the tenth month of the year.",
+                      "source":  "https://en.wikipedia.org/wiki/Gimjang"
+                  },
+                  {
+                      "text":  "The Korean alphabet hides a diagram: the shapes of five of its basic consonants are based on the human speech organs that make the sounds.",
+                      "source":  "https://en.wikipedia.org/wiki/Hangul"
+                  },
+                  {
+                      "text":  "Korea's alphabet has its own holiday. Hangul Day is celebrated in South Korea on October 9 and was first established in 1926.",
+                      "source":  "https://en.wikipedia.org/wiki/Hangul_Day"
+                  },
+                  {
+                      "text":  "For thousands of years many Koreans have favoured white hanbok, because white was seen as pure and stood for light and the sun.",
+                      "source":  "https://en.wikipedia.org/wiki/Hanbok"
+                  },
+                  {
+                      "text":  "Traditional Korean homes were warmed from below. In the ondol system, hot wood smoke heats the underside of a thick masonry floor.",
+                      "source":  "https://en.wikipedia.org/wiki/Ondol"
+                  },
+                  {
+                      "text":  "Jeju's haenyeo divers typically hold their breath for one to three minutes at a time, using a rapid, whistling breathing technique called sumbisori.",
+                      "source":  "https://en.wikipedia.org/wiki/Haenyeo"
+                  },
+                  {
+                      "text":  "One theory says bibimbap grew out of ancestral rites, when all the food offerings were mixed together in one bowl and eaten.",
+                      "source":  "https://en.wikipedia.org/wiki/Bibimbap"
+                  },
+                  {
+                      "text":  "Can't choose a fried chicken flavour? In Korea you can ask for \"banban\", which means half-half: half seasoned and half plain.",
+                      "source":  "https://en.wikipedia.org/wiki/Korean_fried_chicken"
+                  },
+                  {
+                      "text":  "South Korea's first modern fried chicken franchise, Lims Chicken, opened in 1977 in the basement of a Seoul department store.",
+                      "source":  "https://en.wikipedia.org/wiki/Korean_fried_chicken"
+                  },
+                  {
+                      "text":  "At a Korean first birthday, the baby picks an object from a table to hint at its future. Money stands for wealth, and thread or noodles for a long life.",
+                      "source":  "https://en.wikipedia.org/wiki/Doljanchi"
+                  },
+                  {
+                      "text":  "Dol hareubang, the traditional stone statues of Jeju Island, were placed in front of gates to project power and guard against evil spirits.",
+                      "source":  "https://en.wikipedia.org/wiki/Dol_hareubang"
+                  },
+                  {
+                      "text":  "The world's oldest surviving book printed with movable metal type is Korean: Jikji, a Buddhist work printed in 1377.",
+                      "source":  "https://en.wikipedia.org/wiki/Jikji"
+                  },
+                  {
+                      "text":  "The wooden printing blocks of the Tripitaka Koreana were soaked in sea water for three years, then cut and boiled in salt water.",
+                      "source":  "https://en.wikipedia.org/wiki/Tripitaka_Koreana"
+                  },
+                  {
+                      "text":  "In King Sejong's time Korea measured rain nationwide: he had an identical gauge installed at every provincial office so that governors could record the rainfall.",
+                      "source":  "https://en.wikipedia.org/wiki/Ch'%C5%ADgugi"
+                  },
+                  {
+                      "text":  "In 1993 a Jindo dog named Baekgu was sold to an owner about 300 km away. Seven months later she turned up back at her original home, exhausted.",
+                      "source":  "https://en.wikipedia.org/wiki/Korean_Jindo"
+                  },
+                  {
+                      "text":  "South and North Korea applied together, for the first time, to have ssireum (Korean wrestling) added to UNESCO's Intangible Cultural Heritage lists.",
+                      "source":  "https://en.wikipedia.org/wiki/Ssireum"
+                  },
+                  {
+                      "text":  "Korean bathhouses called jjimjilbang have dome-shaped kiln saunas, some with walls plastered in jade powder, salt or minerals.",
+                      "source":  "https://en.wikipedia.org/wiki/Jjimjilbang"
+                  },
+                  {
+                      "text":  "Seoul removed an expressway to bring back the stream it had covered. The restored Cheonggyecheon was completed in 2005.",
+                      "source":  "https://en.wikipedia.org/wiki/Cheonggyecheon"
+                  },
+                  {
+                      "text":  "The world's first virtual mart for smartphone users opened in a Seoul subway station, Seolleung, in 2011.",
+                      "source":  "https://en.wikipedia.org/wiki/Seoul_Metropolitan_Subway"
+                  },
+                  {
+                      "text":  "On November 11 South Koreans give each other Pepero, chocolate-dipped cookie sticks, because the date 11/11 looks like a row of them.",
+                      "source":  "https://en.wikipedia.org/wiki/Pepero_Day"
+                  },
+                  {
+                      "text":  "South Korea's famous Boryeong Mud Festival was originally dreamed up as a way to market mud cosmetics.",
+                      "source":  "https://en.wikipedia.org/wiki/Boryeong_Mud_Festival"
+                  },
+                  {
+                      "text":  "Dalgona candy gets its crunch from a pinch of baking soda, which releases carbon dioxide and makes melted sugar puff up.",
+                      "source":  "https://en.wikipedia.org/wiki/Dalgona"
+                  },
+                  {
+                      "text":  "Bungeo-ppang pastries are named after a fish but contain no fish at all. The name comes only from their shape.",
+                      "source":  "https://en.wikipedia.org/wiki/Bungeo-ppang"
+                  },
+                  {
+                      "text":  "Koreans fight heat with heat: steaming ginseng chicken soup is especially popular on sambok, three days that are often among the hottest of summer.",
+                      "source":  "https://en.wikipedia.org/wiki/Samgye-tang"
+                  },
+                  {
+                      "text":  "In 2010 a South Korean ministry ran a contest to find an English nickname for the rice wine makgeolli. The winner was \"drunken rice\".",
+                      "source":  "https://en.wikipedia.org/wiki/Makgeolli"
+                  },
+                  {
+                      "text":  "Hahoe Folk Village was laid out by Korean feng shui, giving it the shape of a lotus flower or two interlocking commas.",
+                      "source":  "https://en.wikipedia.org/wiki/Hahoe_Folk_Village"
+                  },
+                  {
+                      "text":  "Gyeongju's ancient observatory, Cheomseongdae, has a body made of 365 pieces of cut granite, one for each day of the year.",
+                      "source":  "https://en.wikipedia.org/wiki/Cheomseongdae"
+                  },
+                  {
+                      "text":  "Korean moon jars have a mouth wider than their base, which makes them look as if they are floating in air.",
+                      "source":  "https://en.wikipedia.org/wiki/Moon_jar"
+                  },
+                  {
+                      "text":  "There is no single \"Arirang\". The Korean folk song exists in about 3,600 variations of 60 different versions.",
+                      "source":  "https://en.wikipedia.org/wiki/Arirang"
+                  },
+                  {
+                      "text":  "The gayageum, a Korean zither, traditionally has 12 strings, though some newer versions have as many as 25.",
+                      "source":  "https://en.wikipedia.org/wiki/Gayageum"
+                  },
+                  {
+                      "text":  "Legend says the crater lake on Hallasan, \"white deer lake\", got its name from otherworldly men who came down from heaven to play with white deer.",
+                      "source":  "https://en.wikipedia.org/wiki/Hallasan"
+                  },
+                  {
+                      "text":  "At the Dano festival, women traditionally washed their hair in water boiled with sweet flag, a plant believed to make it shine.",
+                      "source":  "https://en.wikipedia.org/wiki/Dano_(festival)"
+                  },
+                  {
+                      "text":  "Korean tightrope walking, jultagi, is more than a balancing act: it usually comes with music and storytelling.",
+                      "source":  "https://en.wikipedia.org/wiki/Jultagi"
+                  },
+                  {
+                      "text":  "Restaurants serving naengmyeon, Korea's long cold noodles, often give you scissors to cut them. Traditionally they were left whole as a symbol of long life.",
+                      "source":  "https://en.wikipedia.org/wiki/Naengmyeon"
+                  },
+                  {
+                      "text":  "Japchae is famous for its glass noodles, but the original royal dish had none: it was cooked without noodles or meat.",
+                      "source":  "https://en.wikipedia.org/wiki/Japchae"
+                  },
+                  {
+                      "text":  "April 14 is Black Day in South Korea, when singles who got no gifts on Valentine's Day or White Day meet up in black clothes to eat black bean noodles.",
+                      "source":  "https://en.wikipedia.org/wiki/Black_Day_(South_Korea)"
+                  },
+                  {
+                      "text":  "The first mass-produced portable digital audio player with solid-state memory was South Korean: the MPMan, which debuted in March 1998.",
+                      "source":  "https://en.wikipedia.org/wiki/MPMan"
+                  },
+                  {
+                      "text":  "In the 2015 census, 21.5% of people in South Korea had the surname Kim. That is more than 10 million people.",
+                      "source":  "https://en.wikipedia.org/wiki/Kim_(Korean_surname)"
+                  },
+                  {
+                      "text":  "Koreans traditionally eat seaweed soup on their birthdays, in honour of their mothers.",
+                      "source":  "https://en.wikipedia.org/wiki/Miyeok-guk"
+                  },
+                  {
+                      "text":  "In Korea a magpie is a welcome sight, celebrated as a bird of great good fortune.",
+                      "source":  "https://en.wikipedia.org/wiki/Oriental_magpie"
+                  },
+                  {
+                      "text":  "The straw ropes used in juldarigi, Korea's traditional tug-of-war, can be up to 200 metres long and 1 metre thick.",
+                      "source":  "https://en.wikipedia.org/wiki/Juldarigi"
+                  },
+                  {
+                      "text":  "Korea once supplied its troops with armour made of paper. It was waterproof, kept them warm and protected against arrows and swords.",
+                      "source":  "https://en.wikipedia.org/wiki/Korean_paper"
+                  },
+                  {
+                      "text":  "Korean folklore has dokkaebi, mischievous creatures who may challenge travellers to a wrestling match for the right to pass.",
+                      "source":  "https://en.wikipedia.org/wiki/Dokkaebi"
                   }
               ]
 }

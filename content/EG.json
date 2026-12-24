@@ -21,7 +21,7 @@
                       "original":  "مساء الخير",
                       "meaning":  "Good evening",
                       "lang":  "arz",
-                      "roman":  "masaa\u0027 el-kheer",
+                      "roman":  "masaa' el-kheer",
                       "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
                   },
                   {
@@ -29,7 +29,7 @@
                       "original":  "تصبح على خير",
                       "meaning":  "Good night (to a man)",
                       "lang":  "arz",
-                      "roman":  "tesbah \u0027ala kheer",
+                      "roman":  "tesbah 'ala kheer",
                       "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
                   },
                   {
@@ -45,7 +45,7 @@
                       "original":  "مع السلامة",
                       "meaning":  "Goodbye",
                       "lang":  "arz",
-                      "roman":  "ma\u0027as-salaama",
+                      "roman":  "ma'as-salaama",
                       "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
                   },
                   {
@@ -59,9 +59,9 @@
                   {
                       "type":  "phrase",
                       "original":  "العفو",
-                      "meaning":  "You\u0027re welcome",
+                      "meaning":  "You're welcome",
                       "lang":  "arz",
-                      "roman":  "el-\u0027afw",
+                      "roman":  "el-'afw",
                       "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
                   },
                   {
@@ -91,7 +91,7 @@
                   {
                       "type":  "phrase",
                       "original":  "أنا مش فاهم",
-                      "meaning":  "I don\u0027t understand (male speaker)",
+                      "meaning":  "I don't understand (male speaker)",
                       "lang":  "arz",
                       "roman":  "ana mesh faahem",
                       "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
@@ -101,15 +101,15 @@
                       "original":  "حبل الكذب قصير",
                       "meaning":  "The rope of lying is short.",
                       "lang":  "arz",
-                      "roman":  "habl el-kidb \u0027oseyyar",
+                      "roman":  "habl el-kidb 'oseyyar",
                       "source":  "https://en.wikiquote.org/wiki/Egyptian_proverbs"
                   },
                   {
                       "type":  "saying",
                       "original":  "الوقت كالسيف إن لم تقطعه قطعك",
-                      "meaning":  "Time is like a sword: if you don\u0027t cut it, it cuts you.",
+                      "meaning":  "Time is like a sword: if you don't cut it, it cuts you.",
                       "lang":  "arz",
-                      "roman":  "al-waqt kas-sayf in lam taqta\u0027hu qata\u0027ak",
+                      "roman":  "al-waqt kas-sayf in lam taqta'hu qata'ak",
                       "source":  "https://en.wikiquote.org/wiki/Egyptian_proverbs"
                   },
                   {
@@ -131,9 +131,9 @@
                   {
                       "type":  "saying",
                       "original":  "اللي مايعرف الصقر يشويه",
-                      "meaning":  "Who doesn\u0027t know a falcon will roast it.",
+                      "meaning":  "Who doesn't know a falcon will roast it.",
                       "lang":  "arz",
-                      "roman":  "illi ma ye\u0027raf es-sa\u0027r yeshwih",
+                      "roman":  "illi ma ye'raf es-sa'r yeshwih",
                       "source":  "https://en.wikiquote.org/wiki/Egyptian_proverbs"
                   },
                   {
@@ -141,8 +141,832 @@
                       "original":  "إلى كثروا الرعيان ضاعت الغنم",
                       "meaning":  "With too many shepherds, the sheep get lost.",
                       "lang":  "arz",
-                      "roman":  "ila kutru er-ru\u0027yan da\u0027at el-ghanam",
+                      "roman":  "ila kutru er-ru'yan da'at el-ghanam",
                       "source":  "https://en.wikiquote.org/wiki/Egyptian_proverbs"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "السلام عليكو",
+                      "meaning":  "Hello! (literally \"peace be upon you\")",
+                      "lang":  "arz",
+                      "roman":  "es-salaamu 'aleeku",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "سلام!",
+                      "meaning":  "Bye! (informal; literally \"peace\")",
+                      "lang":  "arz",
+                      "roman":  "salaam",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "الحمد لله",
+                      "meaning":  "Thank God. (the most usual answer to \"how are you?\")",
+                      "lang":  "arz",
+                      "roman":  "el-hamdu lellaah",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "إسمك ايه؟",
+                      "meaning":  "What's your name? (to a man)",
+                      "lang":  "arz",
+                      "roman":  "esmak eeh?",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "لا مؤاخذة",
+                      "meaning":  "Excuse me. (to apologise)",
+                      "lang":  "arz",
+                      "roman":  "la mu'akhza",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "بعد إذنك",
+                      "meaning":  "Excuse me. (polite, to a man)",
+                      "lang":  "arz",
+                      "roman":  "ba'd eznak",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "أنا آسف",
+                      "meaning":  "I'm sorry. (male speaker)",
+                      "lang":  "arz",
+                      "roman":  "ana aasef",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "مش بتكلم عربى كويس",
+                      "meaning":  "I can't speak Arabic well.",
+                      "lang":  "arz",
+                      "roman":  "mesh batkallem 'arabi kwayyes",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "بتتكلم إنجليزى؟",
+                      "meaning":  "Do you speak English? (to a man)",
+                      "lang":  "arz",
+                      "roman":  "betetkallem engeleezi?",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "حاسب!",
+                      "meaning":  "Look out! (to a man)",
+                      "lang":  "arz",
+                      "roman":  "haaseb!",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "أنا تايه",
+                      "meaning":  "I'm lost. (male speaker)",
+                      "lang":  "arz",
+                      "roman":  "ana taayeh",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "فين الحمام؟",
+                      "meaning":  "Where is the toilet?",
+                      "lang":  "arz",
+                      "roman":  "feen el-hammaam?",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "الساعة كام؟",
+                      "meaning":  "What time is it?",
+                      "lang":  "arz",
+                      "roman":  "es-saa'a kaam?",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "أنا محتاج مساعدة",
+                      "meaning":  "I need help. (male speaker)",
+                      "lang":  "arz",
+                      "roman":  "ana mehtaag mosa'da",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "صباح النور",
+                      "meaning":  "Good morning! (the reply to \"sabaah el-kheer\")",
+                      "lang":  "arz",
+                      "roman":  "sabaah en-noor",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "نورت مصر",
+                      "meaning":  "You've lit up Egypt! (a welcome to a visitor)",
+                      "lang":  "arz",
+                      "roman":  "nawwart masr",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "خطوة عزيزة",
+                      "meaning":  "A dear step! (thanking a guest for visiting)",
+                      "lang":  "arz",
+                      "roman":  "khatwa 'azeeza",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "فرصة سعيدة",
+                      "meaning":  "Nice to meet you. (literally \"happy chance\")",
+                      "lang":  "arz",
+                      "roman":  "forsa sa'eeda",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "أنا الأسعد",
+                      "meaning":  "I am happier! (the reply to \"nice to meet you\")",
+                      "lang":  "arz",
+                      "roman":  "ana l-as'ad",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "حمد لله عالسلامة",
+                      "meaning":  "Thank God for your safety. (to someone back from a trip or over an illness)",
+                      "lang":  "arz",
+                      "roman":  "hamdella 'as-salaama",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "تروح وتيجي بالسلامة",
+                      "meaning":  "Go and come back safely. (to someone setting off on a trip)",
+                      "lang":  "arz",
+                      "roman":  "teroh we-teegi bes-salaama",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "كل سنة وانت طيب",
+                      "meaning":  "May you be well every year. (for birthdays and holidays, to a man)",
+                      "lang":  "arz",
+                      "roman":  "kolle sana wenta tayyeb",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "رمضان كريم",
+                      "meaning":  "Happy Ramadan! (literally \"generous Ramadan\")",
+                      "lang":  "arz",
+                      "roman":  "ramadaan kareem",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "ألف مبروك!",
+                      "meaning":  "A thousand congratulations!",
+                      "lang":  "arz",
+                      "roman":  "alf mabrook!",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "سلامتك",
+                      "meaning":  "Get well soon. (to a man)",
+                      "lang":  "arz",
+                      "roman":  "salamtak",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "نعيما",
+                      "meaning":  "Said to someone fresh from a haircut, bath or shower.",
+                      "lang":  "arz",
+                      "roman":  "na'eeman",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "ايه الأخبار؟",
+                      "meaning":  "How are things?",
+                      "lang":  "arz",
+                      "roman":  "eeh el-akhbaar?",
+                      "source":  "https://talkinarabic.com/egyptian/phrases/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "عامل ايه؟",
+                      "meaning":  "How are you doing? (to a man)",
+                      "lang":  "arz",
+                      "roman":  "'aamel eeh?",
+                      "source":  "https://talkinarabic.com/egyptian/phrases/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "كتر خيرك",
+                      "meaning":  "Thank you. (literally \"may your good fortune increase\", to a man)",
+                      "lang":  "arz",
+                      "roman":  "kattar kheerak",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "تسلم ايدك",
+                      "meaning":  "Bless your hand! (thanking a man for cooking or for a gift)",
+                      "lang":  "arz",
+                      "roman":  "teslam eedak",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "بالهنا والشفا",
+                      "meaning":  "Enjoy your meal! (literally \"with pleasure and health\")",
+                      "lang":  "arz",
+                      "roman":  "bel-hana wesh-shefa",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "دايما عامر",
+                      "meaning":  "May you always prosper. (a guest thanking the host after a meal)",
+                      "lang":  "arz",
+                      "roman":  "dayman 'aamer",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "على العين والراس",
+                      "meaning":  "On my eye and my head: with great pleasure. (agreeing to a request)",
+                      "lang":  "arz",
+                      "roman":  "'al-'een wer-raas",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "من عيني دي وعيني دي",
+                      "meaning":  "From this eye and this eye: gladly. (agreeing to a request)",
+                      "lang":  "arz",
+                      "roman":  "men 'eeni di we-'eeni di",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "غالي والطلب رخيص",
+                      "meaning":  "You are precious and the request is cheap. (agreeing to a request)",
+                      "lang":  "arz",
+                      "roman":  "ghaali wet-talab rekhees",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "ده من ذوقك",
+                      "meaning":  "That's from your good taste. (a modest reply to a compliment, to a man)",
+                      "lang":  "arz",
+                      "roman":  "da men zo'ak",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "ربنا يوفقك",
+                      "meaning":  "May God make you succeed: good luck! (to a man)",
+                      "lang":  "arz",
+                      "roman":  "rabbena ywaffa'ak",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "عقبالك",
+                      "meaning":  "May you be next! (wishing a man the same good fortune)",
+                      "lang":  "arz",
+                      "roman":  "'o'baalak",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "اتفضل",
+                      "meaning":  "Please, go ahead. (inviting a man to sit, come in or take something)",
+                      "lang":  "arz",
+                      "roman":  "etfaddal",
+                      "source":  "https://learnarabicwithahmed.blogspot.com/2013/05/greetings-and-polite-expressions-in.html"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "معلش",
+                      "meaning":  "Sorry about that. (for small mishaps)",
+                      "lang":  "arz",
+                      "roman":  "ma'lesh",
+                      "source":  "https://talkinarabic.com/egyptian/phrases/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "خلاص!",
+                      "meaning":  "It's done!",
+                      "lang":  "arz",
+                      "roman":  "khalaas!",
+                      "source":  "https://talkinarabic.com/egyptian/phrases/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "مش عارف",
+                      "meaning":  "I don't know. (male speaker)",
+                      "lang":  "arz",
+                      "roman":  "mesh 'aaref",
+                      "source":  "https://talkinarabic.com/egyptian/phrases/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "كتير أوي!",
+                      "meaning":  "Too much! (when haggling)",
+                      "lang":  "arz",
+                      "roman":  "keteer awi!",
+                      "source":  "https://talkinarabic.com/egyptian/phrases/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "بكام دا؟",
+                      "meaning":  "How much is this?",
+                      "lang":  "arz",
+                      "roman":  "bekaam da?",
+                      "source":  "https://talkinarabic.com/egyptian/phrases/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "ممكن آخد صورة؟",
+                      "meaning":  "May I take a photo?",
+                      "lang":  "arz",
+                      "roman":  "momken aakhod soora?",
+                      "source":  "https://talkinarabic.com/egyptian/phrases/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "أنا بس بتفرج",
+                      "meaning":  "I'm just looking.",
+                      "lang":  "arz",
+                      "roman":  "ana bas batfarrag",
+                      "source":  "https://talkinarabic.com/egyptian/phrases/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "لبس البوصة تبقى عروسة",
+                      "meaning":  "Dress up a stick and it becomes a doll.",
+                      "lang":  "arz",
+                      "roman":  "labbes el-boosa teb'a 'aroosa",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-1-%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "قليل البخت يلاقي العظم في الفتة",
+                      "meaning":  "The unlucky person finds bones even in fatta (an Egyptian dish).",
+                      "lang":  "arz",
+                      "roman":  "'aleel el-bakht yelaa'i el-'adm fel-fatta",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-1-%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "إن كان حبيبك عسل ما تلحسوش كله",
+                      "meaning":  "If your friend is honey, don't lick it all up.",
+                      "lang":  "arz",
+                      "roman":  "en kaan habeebak 'asal ma telhasoosh kollo",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-1-%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "ملقوش في الورد عيب قالوله يا أحمر الخدين",
+                      "meaning":  "They found no fault in the rose, so they called it red-cheeked. Some people will criticise anything.",
+                      "lang":  "arz",
+                      "roman":  "mal'oosh fel-ward 'eeb 'aloolo ya ahmar el-khaddeen",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-1-%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "على قد لحافك مد رجليك",
+                      "meaning":  "Stretch your legs only as far as your quilt goes.",
+                      "lang":  "arz",
+                      "roman":  "'ala add lehaafak medd regleek",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-1-%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "إن كبر ابنك خاويه",
+                      "meaning":  "When your son grows up, treat him as a brother.",
+                      "lang":  "arz",
+                      "roman":  "en keber ebnak khaweeh",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-1-%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "يصوم يصوم ويفطر على بصلة",
+                      "meaning":  "He fasts and fasts, then breaks it with an onion: a small reward for a long effort.",
+                      "lang":  "arz",
+                      "roman":  "yesoom yesoom we-yeftar 'ala basala",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-2-%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "ابعد حبة تزيد محبة",
+                      "meaning":  "Go away for a while and you'll be loved more.",
+                      "lang":  "arz",
+                      "roman":  "eb'ed habba tezeed mahabba",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-2-%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "الكذب مالوش رجلين",
+                      "meaning":  "Lies have no legs.",
+                      "lang":  "arz",
+                      "roman":  "el-kedb maloosh regleen",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-2-%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "القرش الأبيض ينفع في اليوم الأسود",
+                      "meaning":  "A white piaster is useful on a black day: save for hard times.",
+                      "lang":  "arz",
+                      "roman":  "el-'ersh el-abyad yenfa' fel-yoom el-eswed",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-2-%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "المركب اللي فيها ريسين تغرق",
+                      "meaning":  "A boat with two captains sinks.",
+                      "lang":  "arz",
+                      "roman":  "el-markeb elli feeha rayyeseen teghra'",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-2-%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "عصفور في اليد أحسن من عشرة على الشجرة",
+                      "meaning":  "A bird in the hand is better than ten on the tree.",
+                      "lang":  "arz",
+                      "roman":  "'asfoor fel-yadd ahsan men 'ashara 'ash-shagara",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-2-%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "ابن الوز عوام",
+                      "meaning":  "The son of a goose is a good swimmer: like father, like son.",
+                      "lang":  "arz",
+                      "roman":  "ebn el-wezz 'awwaam",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-2-%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "في الوش مراية وفي القفا سلاية",
+                      "meaning":  "A mirror to your face and a thorn behind your back. Said of a two-faced person.",
+                      "lang":  "arz",
+                      "roman":  "fel-wesh meraaya we-fel-'afa sellaaya",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-3/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "ابعد عن الشر وغني له",
+                      "meaning":  "Keep away from evil and sing to it.",
+                      "lang":  "arz",
+                      "roman":  "eb'ed 'an esh-sharr we-ghannee-lo",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-3/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "البعيد عن العين بعيد عن القلب",
+                      "meaning":  "Far from the eye, far from the heart.",
+                      "lang":  "arz",
+                      "roman":  "el-be'eed 'an el-'een be'eed 'an el-'alb",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-3/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "هذا الشبل من ذاك الأسد",
+                      "meaning":  "This cub is from that lion: children take after their parents.",
+                      "lang":  "ar",
+                      "roman":  "haaza esh-shebl men zaak al-asad",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-3/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "إن غاب القط العب يا فار",
+                      "meaning":  "When the cat's away, play, mouse!",
+                      "lang":  "arz",
+                      "roman":  "en ghaab el-'ott el'ab ya faar",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-4/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "باب النجار مخلع",
+                      "meaning":  "The carpenter's own door is loose.",
+                      "lang":  "arz",
+                      "roman":  "baab en-naggaar mekhalla'",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-4/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "الباب اللي ييجي منه الريح سده واستريح",
+                      "meaning":  "If the wind comes in through a door, shut it and relax.",
+                      "lang":  "arz",
+                      "roman":  "el-baab elli yeegi menno er-reeh, seddo we-stareeh",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-4/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "اللي يتلسع من الشوربة ينفخ في الزبادي",
+                      "meaning":  "Whoever gets burned by soup blows on yogurt: once bitten, twice shy.",
+                      "lang":  "arz",
+                      "roman":  "elli yetlese' men esh-shorba yenfokh fez-zabaadi",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-4/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "مفيش دخان من غير نار",
+                      "meaning":  "There's no smoke without fire.",
+                      "lang":  "arz",
+                      "roman":  "mafeesh dokhkhaan men gheer naar",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-4/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "خد من التل يختل",
+                      "meaning":  "Keep taking from the hill and it will shake.",
+                      "lang":  "arz",
+                      "roman":  "khod men et-tall yekhtall",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-4/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "سكتنا له دخل بحماره",
+                      "meaning":  "We let him in, and he brought his donkey along. Said of someone who takes advantage.",
+                      "lang":  "arz",
+                      "roman":  "saketna lo, dakhal be-homaaro",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-4/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "اللي فات قديمه تاه",
+                      "meaning":  "Whoever forgets their past is lost.",
+                      "lang":  "arz",
+                      "roman":  "elli faat 'adeemo taah",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-5/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "القرد في عين أمه غزال",
+                      "meaning":  "In his mother's eyes, the monkey is a gazelle.",
+                      "lang":  "arz",
+                      "roman":  "el-'erd fe 'een ommo ghazaal",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-5/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "جه يكحلها عماها",
+                      "meaning":  "He came to put kohl on her eye and blinded it: his help made things worse.",
+                      "lang":  "arz",
+                      "roman":  "geh yekahhalha 'amaaha",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-5/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "العين بصيرة والإيد قصيرة",
+                      "meaning":  "The eye can see, but the hand is too short.",
+                      "lang":  "arz",
+                      "roman":  "el-'een baseera wel-eed 'aseera",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-5/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "اللي بيته من قزاز ما يحدفش الناس بالطوب",
+                      "meaning":  "If your house is glass, don't throw bricks at people.",
+                      "lang":  "arz",
+                      "roman":  "elli beeto men 'ezaaz ma yehdefsh en-naas bet-toob",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-5/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "أسمع كلامك أصدقك، أشوف أمورك أستعجب",
+                      "meaning":  "When I hear your words I believe you; when I see what you do, I'm amazed.",
+                      "lang":  "arz",
+                      "roman":  "asma' kalaamak asadda'ak, ashoof omoorak asta'geb",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-6/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "إذا كان الكلام من فضة فالسكوت من ذهب",
+                      "meaning":  "If speech is silver, silence is gold.",
+                      "lang":  "ar",
+                      "roman":  "iza kaan al-kalaam min fidda fas-sukoot min zahab",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-6/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "بعد ما شاب ودوه الكتاب",
+                      "meaning":  "After he went grey, they sent him to school.",
+                      "lang":  "arz",
+                      "roman":  "ba'd ma shaab waddooh el-kottaab",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-6/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "الفاضي يعمل قاضي",
+                      "meaning":  "Someone with nothing to do acts the judge.",
+                      "lang":  "arz",
+                      "roman":  "el-faadi ye'mel 'aadi",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-6/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "في التأني السلامة وفي العجلة الندامة",
+                      "meaning":  "There is safety in taking your time, and regret in haste.",
+                      "lang":  "ar",
+                      "roman":  "fit-ta'anni as-salaama wa fil-'agala an-nadaama",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-6/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "يا خبر بفلوس بكرة يبقى ببلاش",
+                      "meaning":  "News that costs money today will be free tomorrow.",
+                      "lang":  "arz",
+                      "roman":  "ya khabar be-foloos, bokra yeb'a be-balaash",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-6/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "الغزالة الشاطرة تغزل برجل حمار",
+                      "meaning":  "A skilled spinner can spin even with a donkey's leg.",
+                      "lang":  "arz",
+                      "roman":  "el-ghazzaala esh-shatra teghzel be-regl homaar",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-7/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "تمخض الجمل وولد فأرا",
+                      "meaning":  "The camel went into labour and gave birth to a mouse.",
+                      "lang":  "ar",
+                      "roman":  "tamakhkhad al-gamal wa walad fa'ran",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-7/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "نقولوا طور يقولوا احلبوه",
+                      "meaning":  "We tell them it's a bull, and they say \"milk it\".",
+                      "lang":  "arz",
+                      "roman":  "ne'ooloo toor ye'ooloo ehlebooh",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-7/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "يموت الزمار وصباعه بيلعب",
+                      "meaning":  "The piper dies with his finger still playing: old habits stay for life.",
+                      "lang":  "arz",
+                      "roman":  "yemoot ez-zammaar we-sobaa'o beyel'ab",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-7/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "الزن على الودان أمر من السحر",
+                      "meaning":  "Buzzing in someone's ears is worse than magic: nagging works.",
+                      "lang":  "arz",
+                      "roman":  "ez-zann 'ala el-wedaan amarr men es-sehr",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-7/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "الغايب حجته معاه",
+                      "meaning":  "The absent person has their excuse with them.",
+                      "lang":  "arz",
+                      "roman":  "el-ghaayeb heggeto ma'aah",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-7/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "اللي فات مات",
+                      "meaning":  "What's past is dead: let it go.",
+                      "lang":  "arz",
+                      "roman":  "elli faat maat",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-7/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "الصبر مفتاح الفرج",
+                      "meaning":  "Patience is the key to relief.",
+                      "lang":  "arz",
+                      "roman":  "es-sabr moftaah el-farag",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-7/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "حبيبك يبلع لك الزلط وعدوك يتمنى لك الغلط",
+                      "meaning":  "Someone who loves you swallows pebbles for you; your enemy waits for your mistakes.",
+                      "lang":  "arz",
+                      "roman":  "habeebak yebla' lak ez-zalat we-'adowwak yetmanna lak el-ghalat",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-9/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "يدي الحلق للي بلا ودان",
+                      "meaning":  "Earrings go to the one without ears: good things land with those who can't use them.",
+                      "lang":  "arz",
+                      "roman":  "yeddi el-hala' lelli bala wedaan",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-1-%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "جيت لك يا عبد المعين تعيني، لقيتك يا عبد المعين عاوز تنعان",
+                      "meaning":  "I came to you for help, Abdel Moeen, and found that you need help yourself.",
+                      "lang":  "arz",
+                      "roman":  "geet lak ya 'abd el-mo'een te'eenni, la'eetak ya 'abd el-mo'een 'aawez ten'aan",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-9/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "اشتري الجار قبل الدار",
+                      "meaning":  "Choose the neighbour before the house.",
+                      "lang":  "arz",
+                      "roman":  "eshteri el-gaar 'abl ed-daar",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-10/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "ضربني وبكى وسبقني واشتكى",
+                      "meaning":  "He hit me and cried, then ran ahead of me to complain.",
+                      "lang":  "arz",
+                      "roman":  "darabni we-baka, we-saba'ni we-shtaka",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-10/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "المال السايب يعلم السرقة",
+                      "meaning":  "Money left lying around teaches people to steal.",
+                      "lang":  "arz",
+                      "roman":  "el-maal es-saayeb ye'allem es-ser'a",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-10/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "الرفيق قبل الطريق",
+                      "meaning":  "Choose your companion before the road.",
+                      "lang":  "arz",
+                      "roman":  "er-rafee' 'abl et-taree'",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-10/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "قالوا الجمل طلع النخلة، آدي الجمل وآدي النخلة",
+                      "meaning":  "They said the camel climbed the palm tree. Well, here's the camel and here's the palm: prove it.",
+                      "lang":  "arz",
+                      "roman":  "'aaloo el-gamal tele' en-nakhla, aadi el-gamal we-aadi en-nakhla",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-10/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "كل عقدة ولها حلال",
+                      "meaning":  "Every knot has someone who can untie it.",
+                      "lang":  "arz",
+                      "roman":  "kolle 'o'da we-laha hallaal",
+                      "source":  "https://blogs.transparent.com/arabic/egyptian-proverbs-10/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "اللي ايده في المية مش زي اللي ايده في النار",
+                      "meaning":  "The one with a hand in water is not like the one with a hand in fire.",
+                      "lang":  "arz",
+                      "roman":  "elli eedo fel-mayya mesh zayy elli eedo fen-naar",
+                      "source":  "https://industryarabic.com/arabic-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "الدنيا زي الغازية، ترقص لكل واحد شوية",
+                      "meaning":  "The world is like a belly dancer: it dances a little while for everyone.",
+                      "lang":  "arz",
+                      "roman":  "ed-donya zayy el-ghazeyya, tor'os le-kolle waahed shewayya",
+                      "source":  "https://industryarabic.com/arabic-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "لولا اختلاف النظر لبارت السلع",
+                      "meaning":  "If opinions didn't differ, goods would go unsold.",
+                      "lang":  "ar",
+                      "roman":  "lawla ikhtilaaf an-nazar la-baarat as-sila'",
+                      "source":  "https://industryarabic.com/arabic-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "اللي ما يعرفش يقول عدس",
+                      "meaning":  "The one who doesn't know says \"lentils\".",
+                      "lang":  "arz",
+                      "roman":  "elli ma ye'rafsh ye'ool 'ads",
+                      "source":  "https://industryarabic.com/arabic-proverbs/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "رجع بخفي حنين",
+                      "meaning":  "He came back empty-handed.",
+                      "lang":  "ar",
+                      "roman":  "raga'a bi-khuffay Hunayn",
+                      "source":  "https://en.wikiquote.org/wiki/Arabic_proverbs"
                   }
               ],
     "facts":  [
@@ -155,7 +979,7 @@
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_Egypt"
                   },
                   {
-                      "text":  "Al-Azhar in Cairo, founded around 970, is one of the world\u0027s oldest centres of learning.",
+                      "text":  "Al-Azhar in Cairo, founded around 970, is one of the world's oldest centres of learning.",
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_Egypt"
                   },
                   {
@@ -177,6 +1001,182 @@
                   {
                       "text":  "Ancient Egyptian artists used grids to scale drawings and typically showed faces in profile.",
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_Egypt"
+                  },
+                  {
+                      "text":  "Koshary, Egypt's national dish, piles pasta, rice, lentils and chickpeas together under tomato sauce and crispy onions. Its name comes from the Hindi \"khichri\".",
+                      "source":  "https://en.wikipedia.org/wiki/Koshary"
+                  },
+                  {
+                      "text":  "The Great Pyramid of Giza was the tallest structure made by people for more than 3,700 years.",
+                      "source":  "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+                  },
+                  {
+                      "text":  "The Great Pyramid is the oldest of the Seven Wonders of the Ancient World, and the only one still largely intact.",
+                      "source":  "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+                  },
+                  {
+                      "text":  "Napoleon's cannons did not shoot off the Sphinx's nose. That is a myth: the face shows signs of deliberate work with rods or chisels.",
+                      "source":  "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza"
+                  },
+                  {
+                      "text":  "The Suez Canal has no locks, so seawater flows freely through it.",
+                      "source":  "https://en.wikipedia.org/wiki/Suez_Canal"
+                  },
+                  {
+                      "text":  "The Cairo Metro, opened in 1987, was the first full metro system in Africa and the Middle East.",
+                      "source":  "https://en.wikipedia.org/wiki/Cairo_Metro"
+                  },
+                  {
+                      "text":  "Ancient Egyptians prized cats for killing venomous snakes and the rodents and birds that damaged crops.",
+                      "source":  "https://en.wikipedia.org/wiki/Cats_in_ancient_Egypt"
+                  },
+                  {
+                      "text":  "Papyrus was not just for writing. Ancient Egyptians also made boats, mats, rope, sandals and baskets from the plant.",
+                      "source":  "https://en.wikipedia.org/wiki/Papyrus"
+                  },
+                  {
+                      "text":  "Senet was a board game in ancient Egypt, but it fell out of use in the Roman period. Its original rules can now only be guessed at.",
+                      "source":  "https://en.wikipedia.org/wiki/Senet"
+                  },
+                  {
+                      "text":  "Whale skeletons lie in the Egyptian desert at Wadi al Hitan. The fossils show how whales went from living on land to living in the sea.",
+                      "source":  "https://en.wikipedia.org/wiki/Wadi_al_Hitan"
+                  },
+                  {
+                      "text":  "Egypt's White Desert is full of large white chalk formations, shaped by wind and sand.",
+                      "source":  "https://en.wikipedia.org/wiki/White_Desert_National_Park"
+                  },
+                  {
+                      "text":  "In medieval Cairo, ful beans were simmered overnight in huge pots on the leftover embers of a public bathhouse.",
+                      "source":  "https://en.wikipedia.org/wiki/Ful_medames"
+                  },
+                  {
+                      "text":  "On Sham Ennessim, the spring holiday, Egyptians of all religions head outdoors for picnics and colour boiled eggs.",
+                      "source":  "https://en.wikipedia.org/wiki/Sham_Ennessim"
+                  },
+                  {
+                      "text":  "The fanous, the lantern now seen across the Muslim world at Ramadan, comes from Egypt.",
+                      "source":  "https://en.wikipedia.org/wiki/Fanous"
+                  },
+                  {
+                      "text":  "Tahtib is a folk dance with a wooden stick that began as a martial art. Its old name means \"the art of being straight and honest through the use of the stick\".",
+                      "source":  "https://en.wikipedia.org/wiki/Tahtib"
+                  },
+                  {
+                      "text":  "The giant temples of Abu Simbel no longer stand where they were carved. In 1968 the whole complex was moved to higher ground so that Lake Nasser would not cover it.",
+                      "source":  "https://en.wikipedia.org/wiki/Abu_Simbel"
+                  },
+                  {
+                      "text":  "Karnak's Great Hypostyle Hall is a stone forest of 134 massive columns in 16 rows.",
+                      "source":  "https://en.wikipedia.org/wiki/Karnak"
+                  },
+                  {
+                      "text":  "The Rosetta Stone carries the same decree in hieroglyphs, Demotic and Greek, which made it the key to reading ancient Egyptian.",
+                      "source":  "https://en.wikipedia.org/wiki/Rosetta_Stone"
+                  },
+                  {
+                      "text":  "The last stones of the ancient Lighthouse of Alexandria were reused to build the Citadel of Qaitbay, on the same spot.",
+                      "source":  "https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria"
+                  },
+                  {
+                      "text":  "Alexandria's modern library, opened in 2002 to honour the ancient one, has shelf space for eight million books.",
+                      "source":  "https://en.wikipedia.org/wiki/Bibliotheca_Alexandrina"
+                  },
+                  {
+                      "text":  "The novelist Naguib Mahfouz won the 1988 Nobel Prize in Literature. He wrote 35 novels, and every one is set in Egypt.",
+                      "source":  "https://en.wikipedia.org/wiki/Naguib_Mahfouz"
+                  },
+                  {
+                      "text":  "The singer Umm Kulthum gave a concert on the first Thursday of every month for forty years.",
+                      "source":  "https://en.wikipedia.org/wiki/Umm_Kulthum"
+                  },
+                  {
+                      "text":  "The singer Umm Kulthum was such an icon that she was dubbed \"Egypt's Fourth Pyramid\".",
+                      "source":  "https://en.wikipedia.org/wiki/Umm_Kulthum"
+                  },
+                  {
+                      "text":  "Egyptian blue, made in ancient Egypt from silica, lime, copper and an alkali, is considered the first synthetic pigment.",
+                      "source":  "https://en.wikipedia.org/wiki/Egyptian_blue"
+                  },
+                  {
+                      "text":  "In Egypt, weddings are traditionally toasted with a glass of karkadé, a deep red hibiscus tea.",
+                      "source":  "https://en.wikipedia.org/wiki/Hibiscus_tea"
+                  },
+                  {
+                      "text":  "Feluccas, traditional wooden sailing boats, still carry people along the Nile in cities like Aswan and Luxor.",
+                      "source":  "https://en.wikipedia.org/wiki/Felucca"
+                  },
+                  {
+                      "text":  "Ancient Egypt ran on bread and beer: they were the staples of the diet.",
+                      "source":  "https://en.wikipedia.org/wiki/Ancient_Egyptian_cuisine"
+                  },
+                  {
+                      "text":  "Khayamiya, the colourful patterned cloth that decorates the inside of Egyptian tents, is stitched by hand by tentmakers sitting cross-legged.",
+                      "source":  "https://en.wikipedia.org/wiki/Khayamiya"
+                  },
+                  {
+                      "text":  "The Cairo Tower's open latticework is meant to look like a lotus plant, a symbol of ancient Egypt.",
+                      "source":  "https://en.wikipedia.org/wiki/Cairo_Tower"
+                  },
+                  {
+                      "text":  "The Grand Egyptian Museum near the pyramids displays the complete Tutankhamun collection, 5,398 pieces in all.",
+                      "source":  "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum"
+                  },
+                  {
+                      "text":  "Saint Catherine's in Sinai, built in the sixth century, is the world's oldest continuously inhabited Christian monastery.",
+                      "source":  "https://en.wikipedia.org/wiki/Saint_Catherine's_Monastery"
+                  },
+                  {
+                      "text":  "Eratosthenes, chief librarian at Alexandria, was the first person known to work out the size of the Earth. He also coined the word \"geography\".",
+                      "source":  "https://en.wikipedia.org/wiki/Eratosthenes"
+                  },
+                  {
+                      "text":  "Ancient Egyptians tracked the Nile's flood with nilometers, such as a staircase leading down into the river. Too little water meant poor fields, and too much meant damage.",
+                      "source":  "https://en.wikipedia.org/wiki/Nilometer"
+                  },
+                  {
+                      "text":  "A ship buried beside the Great Pyramid around 2500 BC is the world's oldest intact ship. It has been said it could still sail today.",
+                      "source":  "https://en.wikipedia.org/wiki/Khufu_ship"
+                  },
+                  {
+                      "text":  "In Egypt falafel is usually made with fava beans, while in the Levant it is typically made with chickpeas.",
+                      "source":  "https://en.wikipedia.org/wiki/Falafel"
+                  },
+                  {
+                      "text":  "Feteer meshaltet, a pastry of many thin layers of dough and ghee, is a symbol of hospitality in Egypt and is traditionally offered to guests.",
+                      "source":  "https://en.wikipedia.org/wiki/Feteer_meshaltet"
+                  },
+                  {
+                      "text":  "Kahk, Egypt's festive biscuits, were being made about 3,500 years ago. Tomb paintings show the recipe, and some were stamped with a sun disk.",
+                      "source":  "https://en.wikipedia.org/wiki/Kahk"
+                  },
+                  {
+                      "text":  "The Bent Pyramid changes angle partway up, from 54 degrees to 43. Its builders may have feared that it would collapse.",
+                      "source":  "https://en.wikipedia.org/wiki/Bent_Pyramid"
+                  },
+                  {
+                      "text":  "The Step Pyramid of Djoser, from the 27th century BC, was the first pyramid ever built in Egypt.",
+                      "source":  "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+                  },
+                  {
+                      "text":  "Tutankhamun was buried with a dagger whose iron blade is believed to come from a meteorite.",
+                      "source":  "https://en.wikipedia.org/wiki/Tutankhamun's_meteoric_iron_dagger"
+                  },
+                  {
+                      "text":  "The Egyptian Mau is one of the few cat breeds with naturally spotted coats. The spots are only on the tips of the hairs.",
+                      "source":  "https://en.wikipedia.org/wiki/Egyptian_Mau"
+                  },
+                  {
+                      "text":  "Egypt was the first country outside Europe and the Americas to take part in football's World Cup.",
+                      "source":  "https://en.wikipedia.org/wiki/Egypt_national_football_team"
+                  },
+                  {
+                      "text":  "Most of the world's living writing systems, including the Latin alphabet, can be traced back to Egyptian hieroglyphs.",
+                      "source":  "https://en.wikipedia.org/wiki/Egyptian_hieroglyphs"
+                  },
+                  {
+                      "text":  "Twice a year, on 22 October and 22 February, sunlight is believed to reach deep into Abu Simbel's great temple and light up statues on the back wall.",
+                      "source":  "https://en.wikipedia.org/wiki/Abu_Simbel"
                   }
               ]
 }

@@ -43,7 +43,7 @@
                   {
                       "type":  "phrase",
                       "original":  "Tôi khoẻ, cảm ơn.",
-                      "meaning":  "I\u0027m fine, thank you.",
+                      "meaning":  "I'm fine, thank you.",
                       "lang":  "vi",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Vietnamese_phrasebook"
@@ -67,7 +67,7 @@
                   {
                       "type":  "phrase",
                       "original":  "Không sao đâu.",
-                      "meaning":  "No problem / you\u0027re welcome.",
+                      "meaning":  "No problem / you're welcome.",
                       "lang":  "vi",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Vietnamese_phrasebook"
@@ -91,7 +91,7 @@
                   {
                       "type":  "saying",
                       "original":  "Có chí thì nên.",
-                      "meaning":  "Where there\u0027s a will, there\u0027s a way.",
+                      "meaning":  "Where there's a will, there's a way.",
                       "lang":  "vi",
                       "roman":  "",
                       "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
@@ -99,7 +99,7 @@
                   {
                       "type":  "saying",
                       "original":  "Có công mài sắt có ngày nên kim.",
-                      "meaning":  "Keep grinding the iron and one day you\u0027ll have a needle.",
+                      "meaning":  "Keep grinding the iron and one day you'll have a needle.",
                       "lang":  "vi",
                       "roman":  "",
                       "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
@@ -151,6 +151,1014 @@
                       "lang":  "vi",
                       "roman":  "",
                       "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cái khó ló cái khôn.",
+                      "meaning":  "Adversity is the mother of wisdom.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cẩn tắc vô ưu.",
+                      "meaning":  "Good watch prevents misfortune.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Càng đông càng vui.",
+                      "meaning":  "The more, the merrier.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c%C3%A0ng_%C4%91%C3%B4ng_c%C3%A0ng_vui"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cha nào, con nấy.",
+                      "meaning":  "Like father, like son.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chín người, mười ý.",
+                      "meaning":  "Nine people, ten ideas: the more people you include, the more opinions you get.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chở củi về rừng.",
+                      "meaning":  "Carrying firewood back to the forest: doing something unnecessary.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chó sủa là chó không cắn.",
+                      "meaning":  "Barking dogs seldom bite.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chim sợ cành cong.",
+                      "meaning":  "Once bitten, twice shy.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Có còn hơn không.",
+                      "meaning":  "Something is better than nothing.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Có thực mới vực được đạo.",
+                      "meaning":  "You need food before you can achieve anything.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cười người hôm trước, hôm sau người cười.",
+                      "meaning":  "Laugh at others today, and tomorrow others will laugh at you.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Dục tốc bất đạt.",
+                      "meaning":  "Haste makes waste.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Dĩ hoà vi quý.",
+                      "meaning":  "Making peace is to be treasured.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Đi một ngày đàng, học một sàng khôn.",
+                      "meaning":  "Travel widens your horizons.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gậy ông đập lưng ông.",
+                      "meaning":  "Using the old man's own cane to hit his back: hoist with his own petard.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Hữu xạ tự nhiên hương.",
+                      "meaning":  "A good product needs no advertising.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Không có lửa sao có khói.",
+                      "meaning":  "There is no smoke without fire.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Không vào hang cọp sao bắt được cọp con.",
+                      "meaning":  "You can't catch a tiger cub without going into the cave.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Một giọt máu đào hơn ao nước lã.",
+                      "meaning":  "Blood is thicker than water.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Máu chảy, ruột mềm.",
+                      "meaning":  "When blood is shed, the heart aches: family feel each other's pain.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Muộn còn hơn không.",
+                      "meaning":  "Better late than never.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mưu sự tại nhân, thành sự tại thiên.",
+                      "meaning":  "Man proposes, God disposes: things seldom turn out as planned.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Một câu nhịn chín câu lành.",
+                      "meaning":  "Better a lean peace than a fat victory.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nói dễ, làm khó.",
+                      "meaning":  "Easier said than done.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No bụng đói con mắt.",
+                      "meaning":  "Your eyes are bigger than your belly.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ngưu tầm ngưu, mã tầm mã.",
+                      "meaning":  "Birds of a feather flock together.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nói trước bước không qua.",
+                      "meaning":  "Don't count your chickens before they're hatched.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tai vách, mạch rừng.",
+                      "meaning":  "Walls have ears.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tay làm hàm nhai.",
+                      "meaning":  "The hand works so the mouth can chew.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tham thì thâm.",
+                      "meaning":  "Grasp all, lose all.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Thấy đỏ tưởng chín.",
+                      "meaning":  "Mistaking red for ripe.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tiền nào của đó.",
+                      "meaning":  "You get what you pay for.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Xa mặt, cách lòng.",
+                      "meaning":  "Out of sight, out of mind.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Việc gì làm được hôm nay chớ để ngày mai.",
+                      "meaning":  "Make hay while the sun shines.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tư tưởng lớn gặp nhau.",
+                      "meaning":  "Great minds think alike.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chủ vắng nhà, gà vọc niêu tôm.",
+                      "meaning":  "When the owner is away, the chicken pecks at the pot of shrimp: when the cat's away, the mice will play.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ch%E1%BB%A7_v%E1%BA%AFng_nh%C3%A0,_g%C3%A0_v%E1%BB%8Dc_ni%C3%AAu_t%C3%B4m"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bán anh em xa mua láng giềng gần.",
+                      "meaning":  "Neighbours are better than relatives who live far away.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/b%C3%A1n_anh_em_xa_mua_l%C3%A1ng_gi%E1%BB%81ng_g%E1%BA%A7n"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chim có tổ, người có tông.",
+                      "meaning":  "Never forget your ancestry.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chim_c%C3%B3_t%E1%BB%95,_ng%C6%B0%E1%BB%9Di_c%C3%B3_t%C3%B4ng"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Con nhà tông không giống lông cũng giống cánh.",
+                      "meaning":  "The apple doesn't fall far from the tree.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/con_nh%C3%A0_t%C3%B4ng_kh%C3%B4ng_gi%E1%BB%91ng_l%C3%B4ng_c%C5%A9ng_gi%E1%BB%91ng_c%C3%A1nh"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Đêm tháng năm chưa nằm đã sáng, ngày tháng mười chưa cười đã tối.",
+                      "meaning":  "On fifth-month nights the sun is up before you can rest; on tenth-month days it sets before you can have fun.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C4%91%C3%AAm_th%C3%A1ng_n%C4%83m_ch%C6%B0a_n%E1%BA%B1m_%C4%91%C3%A3_s%C3%A1ng,_ng%C3%A0y_th%C3%A1ng_m%C6%B0%E1%BB%9Di_ch%C6%B0a_c%C6%B0%E1%BB%9Di_%C4%91%C3%A3_t%E1%BB%91i"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Đi đêm lắm có ngày gặp ma.",
+                      "meaning":  "Keep wandering at night and one day you'll meet a ghost: keep misbehaving and you'll be caught.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C4%91i_%C4%91%C3%AAm_l%E1%BA%AFm_c%C3%B3_ng%C3%A0y_g%E1%BA%B7p_ma"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Đói cho sạch, rách cho thơm.",
+                      "meaning":  "Stay decent and honourable, even in hardship.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C4%91%C3%B3i_cho_s%E1%BA%A1ch,_r%C3%A1ch_cho_th%C6%A1m"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Đứng núi này trông núi nọ.",
+                      "meaning":  "Standing on one mountain, gazing at another: the grass is always greener on the other side.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C4%91%E1%BB%A9ng_n%C3%BAi_n%C3%A0y_tr%C3%B4ng_n%C3%BAi_n%E1%BB%8D"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Giang sơn dễ đổi, bản tính khó dời.",
+                      "meaning":  "Changing a country's borders is easy; changing a person's character is hard.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/giang_s%C6%A1n_d%E1%BB%85_%C4%91%E1%BB%95i,_b%E1%BA%A3n_t%C3%ADnh_kh%C3%B3_d%E1%BB%9Di"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gừng càng già càng cay.",
+                      "meaning":  "The older a person gets, the wiser they are.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/g%E1%BB%ABng_c%C3%A0ng_gi%C3%A0_c%C3%A0ng_cay"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Khéo ăn thì no, khéo co thì ấm.",
+                      "meaning":  "Manage what you have skilfully and even a little will be enough.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kh%C3%A9o_%C4%83n_th%C3%AC_no,_kh%C3%A9o_co_th%C3%AC_%E1%BA%A5m"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Khôn ba năm, dại một giờ.",
+                      "meaning":  "One foolish hour can undo three years of being smart.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kh%C3%B4n_ba_n%C4%83m,_d%E1%BA%A1i_m%E1%BB%99t_gi%E1%BB%9D"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Lá lành đùm lá rách.",
+                      "meaning":  "Healthy leaves wrap the torn ones: the strong protect the weak.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/l%C3%A1_l%C3%A0nh_%C4%91%C3%B9m_l%C3%A1_r%C3%A1ch"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Lạt mềm buộc chặt.",
+                      "meaning":  "Gentle affection strengthens a bond.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/l%E1%BA%A1t_m%E1%BB%81m_bu%E1%BB%99c_ch%E1%BA%B7t"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Lời chào cao hơn mâm cỗ.",
+                      "meaning":  "Always be courteous, whatever the situation.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/l%E1%BB%9Di_ch%C3%A0o_cao_h%C6%A1n_m%C3%A2m_c%E1%BB%97"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Lửa thử vàng, gian nan thử sức.",
+                      "meaning":  "Fire tests gold; hardship tests strength.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/l%E1%BB%ADa_th%E1%BB%AD_v%C3%A0ng,_gian_nan_th%E1%BB%AD_s%E1%BB%A9c"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mỗi cây mỗi hoa, mỗi nhà mỗi cảnh.",
+                      "meaning":  "Different trees have different flowers; different families have different situations.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%E1%BB%97i_c%C3%A2y_m%E1%BB%97i_hoa,_m%E1%BB%97i_nh%C3%A0_m%E1%BB%97i_c%E1%BA%A3nh"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Năng nhặt chặt bị.",
+                      "meaning":  "Keep picking things up and your bag will soon be full: small savings add up.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/n%C4%83ng_nh%E1%BA%B7t_ch%E1%BA%B7t_b%E1%BB%8B"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nhà sạch thì mát, bát sạch ngon cơm.",
+                      "meaning":  "A clean house feels fresh; a clean bowl makes the rice taste good.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nh%C3%A0_s%E1%BA%A1ch_th%C3%AC_m%C3%A1t,_b%C3%A1t_s%E1%BA%A1ch_ngon_c%C6%A1m"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nhập gia tuỳ tục.",
+                      "meaning":  "When you join a family, follow its customs: when in Rome, do as the Romans do.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nh%E1%BA%ADp_gia_tu%E1%BB%B3_t%E1%BB%A5c"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Núi cao còn có núi cao hơn.",
+                      "meaning":  "For every high mountain there is an even higher one: don't be smug.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/n%C3%BAi_cao_c%C3%B2n_c%C3%B3_n%C3%BAi_cao_h%C6%A1n"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Thuận vợ thuận chồng, tát Biển Đông cũng cạn.",
+                      "meaning":  "A couple living in harmony can achieve great things.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/thu%E1%BA%ADn_v%E1%BB%A3_thu%E1%BA%ADn_ch%E1%BB%93ng,_t%C3%A1t_Bi%E1%BB%83n_%C4%90%C3%B4ng_c%C5%A9ng_c%E1%BA%A1n"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Thùng rỗng kêu to.",
+                      "meaning":  "Empty vessels make the most sound.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/th%C3%B9ng_r%E1%BB%97ng_k%C3%AAu_to"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Thương người như thể thương thân.",
+                      "meaning":  "Love others as much as yourself.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/th%C6%B0%C6%A1ng_ng%C6%B0%E1%BB%9Di_nh%C6%B0_th%E1%BB%83_th%C6%B0%C6%A1ng_th%C3%A2n"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tiên học lễ, hậu học văn.",
+                      "meaning":  "First learn manners, then learn literature.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ti%C3%AAn_h%E1%BB%8Dc_l%E1%BB%85,_h%E1%BA%ADu_h%E1%BB%8Dc_v%C4%83n"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Trăm nghe không bằng mắt thấy.",
+                      "meaning":  "Seeing is believing.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tr%C4%83m_nghe_kh%C3%B4ng_b%E1%BA%B1ng_m%E1%BA%AFt_th%E1%BA%A5y"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Vạn sự khởi đầu nan.",
+                      "meaning":  "Getting started is the hardest part.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/v%E1%BA%A1n_s%E1%BB%B1_kh%E1%BB%9Fi_%C4%91%E1%BA%A7u_nan"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Vắng mợ chợ vẫn đông.",
+                      "meaning":  "Nobody is indispensable.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/v%E1%BA%AFng_m%E1%BB%A3_ch%E1%BB%A3_v%E1%BA%ABn_%C4%91%C3%B4ng"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Còn nước còn tát.",
+                      "meaning":  "As long as there's water left, keep bailing: while there's hope, do your utmost.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c%C3%B2n_n%C6%B0%E1%BB%9Bc_c%C3%B2n_t%C3%A1t"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Đất lành chim đậu.",
+                      "meaning":  "Birds settle on good land: people go where life is good.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C4%91%E1%BA%A5t_l%C3%A0nh_chim_%C4%91%E1%BA%ADu"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Miếng trầu là đầu câu chuyện.",
+                      "meaning":  "Betel is a conversation starter.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mi%E1%BA%BFng_tr%E1%BA%A7u_l%C3%A0_%C4%91%E1%BA%A7u_c%C3%A2u_chuy%E1%BB%87n"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao.",
+                      "meaning":  "Unity is strength.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%E1%BB%99t_c%C3%A2y_l%C3%A0m_ch%E1%BA%B3ng_n%C3%AAn_non,_ba_c%C3%A2y_ch%E1%BB%A5m_l%E1%BA%A1i_n%C3%AAn_h%C3%B2n_n%C3%BAi_cao"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Muốn ăn thì lăn vào bếp.",
+                      "meaning":  "If you're hungry, go and cook for yourself instead of waiting for others.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mu%E1%BB%91n_%C4%83n_th%C3%AC_l%C4%83n_v%C3%A0o_b%E1%BA%BFp"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Phong ba bão táp không bằng ngữ pháp Việt Nam.",
+                      "meaning":  "Storms are nothing compared to Vietnamese grammar. (a joke about how hard it is to learn)",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/phong_ba_b%C3%A3o_t%C3%A1p_kh%C3%B4ng_b%E1%BA%B1ng_ng%E1%BB%AF_ph%C3%A1p_Vi%E1%BB%87t_Nam"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Sai một li đi một dặm.",
+                      "meaning":  "Small errors can have a huge impact.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sai_m%E1%BB%99t_li_%C4%91i_m%E1%BB%99t_d%E1%BA%B7m"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tốt gỗ hơn tốt nước sơn.",
+                      "meaning":  "Good wood is better than good paint: beauty is only skin deep.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/t%E1%BB%91t_g%E1%BB%97_h%C6%A1n_t%E1%BB%91t_n%C6%B0%E1%BB%9Bc_s%C6%A1n"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tre già măng mọc.",
+                      "meaning":  "When the bamboo grows old, young shoots spring up: a new generation takes over.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tre_gi%C3%A0_m%C4%83ng_m%E1%BB%8Dc"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Trèo cao té đau.",
+                      "meaning":  "The bigger they are, the harder they fall. (southern Vietnam)",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tr%C3%A8o_cao_t%C3%A9_%C4%91au"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Uống nước nhớ nguồn.",
+                      "meaning":  "When you drink water, remember its source: be grateful to those who helped you.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/u%E1%BB%91ng_n%C6%B0%E1%BB%9Bc_nh%E1%BB%9B_ngu%E1%BB%93n"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ăn quả nhớ kẻ trồng cây.",
+                      "meaning":  "When you eat the fruit, remember who planted the tree.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C4%83n_qu%E1%BA%A3_nh%E1%BB%9B_k%E1%BA%BB_tr%E1%BB%93ng_c%C3%A2y"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Không thầy đố mày làm nên.",
+                      "meaning":  "Without a teacher, I dare you to make anything of yourself: appreciate your teachers.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kh%C3%B4ng_th%E1%BA%A7y_%C4%91%E1%BB%91_m%C3%A0y_l%C3%A0m_n%C3%AAn"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nói có sách, mách có chứng.",
+                      "meaning":  "Always back up your claims with evidence.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/n%C3%B3i_c%C3%B3_s%C3%A1ch,_m%C3%A1ch_c%C3%B3_ch%E1%BB%A9ng"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cần cù bù thông minh.",
+                      "meaning":  "Hard work beats talent alone.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c%E1%BA%A7n_c%C3%B9_b%C3%B9_th%C3%B4ng_minh"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Một công đôi việc.",
+                      "meaning":  "Killing two birds with one stone.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%E1%BB%99t_c%C3%B4ng_%C4%91%C3%B4i_vi%E1%BB%87c"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bán chạy như tôm tươi.",
+                      "meaning":  "Selling like fresh prawns: selling like hot cakes.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/b%C3%A1n_ch%E1%BA%A1y_nh%C6%B0_t%C3%B4m_t%C6%B0%C6%A1i"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bé hạt tiêu.",
+                      "meaning":  "Little body, great mind.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/b%C3%A9_h%E1%BA%A1t_ti%C3%AAu"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Căng da bụng, chùng da mắt.",
+                      "meaning":  "A full belly makes you sleepy.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c%C4%83ng_da_b%E1%BB%A5ng,_ch%C3%B9ng_da_m%E1%BA%AFt"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cầm đèn chạy trước ô tô.",
+                      "meaning":  "To jump the gun, to get ahead of yourself.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c%E1%BA%A7m_%C4%91%C3%A8n_ch%E1%BA%A1y_tr%C6%B0%E1%BB%9Bc_%C3%B4_t%C3%B4"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cây nhà lá vườn.",
+                      "meaning":  "Homegrown.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c%C3%A2y_nh%C3%A0_l%C3%A1_v%C6%B0%E1%BB%9Dn"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chân ướt chân ráo.",
+                      "meaning":  "One foot wet, one foot dry: newly arrived.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ch%C3%A2n_%C6%B0%E1%BB%9Bt_ch%C3%A2n_r%C3%A1o"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dễ như trở bàn tay.",
+                      "meaning":  "As easy as turning your hand over.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/d%E1%BB%85_nh%C6%B0_tr%E1%BB%9F_b%C3%A0n_tay"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Đàn gảy tai trâu.",
+                      "meaning":  "Playing music to a water buffalo: talking to someone who won't listen.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%C4%91%C3%A0n_g%E1%BA%A3y_tai_tr%C3%A2u"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ếch ngồi đáy giếng.",
+                      "meaning":  "A frog at the bottom of a well: someone who judges the world out of ignorance.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%E1%BA%BFch_ng%E1%BB%93i_%C4%91%C3%A1y_gi%E1%BA%BFng"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Lo bò trắng răng.",
+                      "meaning":  "Worrying that a cow's teeth are white: worrying for nothing.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/lo_b%C3%B2_tr%E1%BA%AFng_r%C4%83ng"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mò kim đáy bể.",
+                      "meaning":  "Groping for a needle at the bottom of the sea.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%C3%B2_kim_%C4%91%C3%A1y_b%E1%BB%83"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Như cá gặp nước.",
+                      "meaning":  "To be in your element.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nh%C6%B0_c%C3%A1_g%E1%BA%B7p_n%C6%B0%E1%BB%9Bc"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Nước đến chân mới nhảy.",
+                      "meaning":  "Only jumping when the water reaches your feet: leaving things too late.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/n%C6%B0%E1%BB%9Bc_%C4%91%E1%BA%BFn_ch%C3%A2n_m%E1%BB%9Bi_nh%E1%BA%A3y"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Rồng đến nhà tôm.",
+                      "meaning":  "The dragon visits the shrimp's home: an important guest has come to a humble one.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/r%E1%BB%93ng_%C4%91%E1%BA%BFn_nh%C3%A0_t%C3%B4m"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Thẳng như ruột ngựa.",
+                      "meaning":  "Straight as a horse's gut: honest and blunt.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/th%E1%BA%B3ng_nh%C6%B0_ru%E1%BB%99t_ng%E1%BB%B1a"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Thầy bói xem voi.",
+                      "meaning":  "Seeing only part of the whole and drawing the wrong conclusion.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/th%E1%BA%A7y_b%C3%B3i_xem_voi"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Quýt làm cam chịu.",
+                      "meaning":  "The tangerine messed up but the orange took the blame.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/qu%C3%BDt_l%C3%A0m_cam_ch%E1%BB%8Bu"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Buôn dưa lê.",
+                      "meaning":  "To sell melons wholesale: to gossip and shoot the breeze.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bu%C3%B4n_d%C6%B0a_l%C3%AA"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Trộm vía!",
+                      "meaning":  "Said before complimenting a baby, in northern Vietnam.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tr%E1%BB%99m_v%C3%ADa"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Trời ơi!",
+                      "meaning":  "Good heavens! Oh my God!",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tr%E1%BB%9Di_%C6%A1i"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cố lên!",
+                      "meaning":  "Go for it! Don't give up!",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c%E1%BB%91_l%C3%AAn"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Vô tư đi!",
+                      "meaning":  "Don't sweat it!",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/v%C3%B4_t%C6%B0"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Từ từ.",
+                      "meaning":  "Slowly. / Slow down, calm down.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/t%E1%BB%AB_t%E1%BB%AB"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dô!",
+                      "meaning":  "Cheers! (a toast when drinking in a group; southern pronunciation spelling)",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/d%C3%B4"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Trăm phần trăm!",
+                      "meaning":  "One hundred percent: let's finish our drinks!",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tr%C4%83m_ph%E1%BA%A7n_tr%C4%83m"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tính tiền!",
+                      "meaning":  "The bill, please!",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/t%C3%ADnh_ti%E1%BB%81n"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Không có gì.",
+                      "meaning":  "You're welcome. / No problem.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kh%C3%B4ng_c%C3%B3_g%C3%AC"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dạ.",
+                      "meaning":  "Yes. (polite and respectful)",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Vietnamese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Vâng.",
+                      "meaning":  "Yes. (polite, northern Vietnam)",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/v%C3%A2ng"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chúc may mắn!",
+                      "meaning":  "Good luck!",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ch%C3%BAc_may_m%E1%BA%AFn"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Anh yêu em.",
+                      "meaning":  "I love you. (said by a man to a woman)",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/anh_y%C3%AAu_em"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Em yêu anh.",
+                      "meaning":  "I love you. (said by a woman to a man)",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/em_y%C3%AAu_anh"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tôi có một câu hỏi.",
+                      "meaning":  "I have a question.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/t%C3%B4i_c%C3%B3_m%E1%BB%99t_c%C3%A2u_h%E1%BB%8Fi"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cái này là gì?",
+                      "meaning":  "What is this?",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/c%C3%A1i_n%C3%A0y_l%C3%A0_g%C3%AC"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tôi không hiểu.",
+                      "meaning":  "I don't understand.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Vietnamese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Nhà vệ sinh ở đâu?",
+                      "meaning":  "Where is the toilet?",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Vietnamese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Xin cứ tự nhiên như ở nhà.",
+                      "meaning":  "Please make yourself at home.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/t%E1%BB%B1_nhi%C3%AAn"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Chúc mừng năm mới!",
+                      "meaning":  "Happy New Year!",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ch%C3%BAc_m%E1%BB%ABng_n%C4%83m_m%E1%BB%9Bi"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Vạn sự như ý!",
+                      "meaning":  "May you have all that you desire!",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/v%E1%BA%A1n_s%E1%BB%B1_nh%C6%B0_%C3%BD"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "An khang thịnh vượng!",
+                      "meaning":  "Wishing you security, good health and prosperity. (a common wish at Tết)",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/an_khang_th%E1%BB%8Bnh_v%C6%B0%E1%BB%A3ng"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Chúc mừng sinh nhật!",
+                      "meaning":  "Happy birthday!",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ch%C3%BAc_m%E1%BB%ABng_sinh_nh%E1%BA%ADt"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Giáng sinh vui vẻ!",
+                      "meaning":  "Merry Christmas!",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Gi%C3%A1ng_sinh_vui_v%E1%BA%BB"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Thượng lộ bình an!",
+                      "meaning":  "Have a safe journey!",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/th%C6%B0%E1%BB%A3ng_l%E1%BB%99_b%C3%ACnh_an"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hoan nghênh!",
+                      "meaning":  "Welcome!",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hoan_ngh%C3%AAnh"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hẹn gặp lại!",
+                      "meaning":  "See you later!",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/h%E1%BA%B9n_g%E1%BA%B7p_l%E1%BA%A1i"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bảo trọng.",
+                      "meaning":  "Take care, be safe.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/b%E1%BA%A3o_tr%E1%BB%8Dng"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bách niên giai lão!",
+                      "meaning":  "May you grow old together! (a wish for a couple)",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/b%C3%A1ch_ni%C3%AAn_giai_l%C3%A3o"
                   }
               ],
     "facts":  [
@@ -185,6 +1193,182 @@
                   {
                       "text":  "Many Vietnamese keep an ancestor altar at home or at work, whatever their religion.",
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_Vietnam"
+                  },
+                  {
+                      "text":  "Vietnamese iced coffee uses sweetened condensed milk because fresh milk was once scarce and spoiled quickly in the tropical heat.",
+                      "source":  "https://en.wikipedia.org/wiki/Vietnamese_iced_coffee"
+                  },
+                  {
+                      "text":  "Hanoi is the birthplace of egg coffee, a drink of robusta coffee with egg yolks, sugar and condensed milk.",
+                      "source":  "https://en.wikipedia.org/wiki/Egg_coffee"
+                  },
+                  {
+                      "text":  "Google celebrated Vietnam's bánh mì with its own Doodle on 24 March 2020.",
+                      "source":  "https://en.wikipedia.org/wiki/B%C3%A1nh_m%C3%AC"
+                  },
+                  {
+                      "text":  "Phở has its own day. The first Day of Pho was held in Ho Chi Minh City on December 12, 2017.",
+                      "source":  "https://en.wikipedia.org/wiki/Pho"
+                  },
+                  {
+                      "text":  "Vietnamese water puppetry began in rice paddies, with the puppeteers standing in waist-deep water, hidden by a pagoda built on top.",
+                      "source":  "https://en.wikipedia.org/wiki/Water_puppetry"
+                  },
+                  {
+                      "text":  "The cave Hang Sơn Đoòng is so big that a Boeing 747 could fly through it without its wings touching the sides.",
+                      "source":  "https://en.wikipedia.org/wiki/Hang_S%C6%A1n_%C4%90o%C3%B2ng"
+                  },
+                  {
+                      "text":  "The entrance to the giant cave Sơn Đoòng was found in 1990 by a local man, Hồ Khanh, who was out searching for agarwood, a valuable timber.",
+                      "source":  "https://en.wikipedia.org/wiki/Hang_S%C6%A1n_%C4%90o%C3%B2ng"
+                  },
+                  {
+                      "text":  "Legend says the islands of Hạ Long Bay were made from jewels and jade spat out by a family of dragons sent by the gods to protect the country.",
+                      "source":  "https://en.wikipedia.org/wiki/H%E1%BA%A1_Long_Bay"
+                  },
+                  {
+                      "text":  "Hạ Long Bay has 1,969 islets, most of them made of limestone.",
+                      "source":  "https://en.wikipedia.org/wiki/H%E1%BA%A1_Long_Bay"
+                  },
+                  {
+                      "text":  "The old trading port of Hội An has a wooden Japanese bridge that dates from the start of the 17th century.",
+                      "source":  "https://en.wikipedia.org/wiki/H%E1%BB%99i_An_Ancient_Town"
+                  },
+                  {
+                      "text":  "In legend, a prince won the throne by making two rice cakes for his father: bánh chưng for the earth and bánh giầy for the sky.",
+                      "source":  "https://en.wikipedia.org/wiki/B%C3%A1nh_ch%C6%B0ng"
+                  },
+                  {
+                      "text":  "At Tết, the first visitor of the year is believed to decide a family's luck for the whole year, so people don't drop in on the first day without an invitation.",
+                      "source":  "https://en.wikipedia.org/wiki/T%E1%BA%BFt"
+                  },
+                  {
+                      "text":  "Vietnam has a Year of the Cat. Its zodiac swaps the Chinese rabbit for a cat and the ox for a water buffalo.",
+                      "source":  "https://en.wikipedia.org/wiki/Vietnamese_zodiac"
+                  },
+                  {
+                      "text":  "The saola, a forest animal nicknamed the \"Asian unicorn\", was only described by science in 1993, after remains were found in Vietnam.",
+                      "source":  "https://en.wikipedia.org/wiki/Saola"
+                  },
+                  {
+                      "text":  "The island of Phú Quốc is famous for two traditional products: fish sauce and black pepper.",
+                      "source":  "https://en.wikipedia.org/wiki/Ph%C3%BA_Qu%E1%BB%91c"
+                  },
+                  {
+                      "text":  "The trống cơm, or \"rice drum\", gets its name from the cooked rice that is smeared on its surface to tune it.",
+                      "source":  "https://en.wikipedia.org/wiki/Tr%E1%BB%91ng_c%C6%A1m"
+                  },
+                  {
+                      "text":  "The đàn bầu is a Vietnamese zither with just one string. An electric guitar string has replaced the traditional silk one.",
+                      "source":  "https://en.wikipedia.org/wiki/%C4%90%C3%A0n_b%E1%BA%A7u"
+                  },
+                  {
+                      "text":  "Vietnam's ancient Đông Sơn drums were cast in bronze, stood up to a metre high and could weigh as much as 100 kg.",
+                      "source":  "https://en.wikipedia.org/wiki/Dong_Son_drum"
+                  },
+                  {
+                      "text":  "Đông Hồ folk prints are mainly bought to hang at Tết, so they are often funny and cheerful, with bright reds, yellows and whites.",
+                      "source":  "https://en.wikipedia.org/wiki/%C4%90%C3%B4ng_H%E1%BB%93_painting"
+                  },
+                  {
+                      "text":  "Hanoi's Temple of Literature honoured top scholars in stone: Emperor Lê Thánh Tông had 116 steles carved with turtles to celebrate talent and encourage study.",
+                      "source":  "https://en.wikipedia.org/wiki/Temple_of_Literature,_Hanoi"
+                  },
+                  {
+                      "text":  "Hanoi's One Pillar Pagoda is a wooden temple balanced on a single stone pillar and designed to look like a lotus blossom.",
+                      "source":  "https://en.wikipedia.org/wiki/One_Pillar_Pagoda"
+                  },
+                  {
+                      "text":  "Early birds do best at the Cái Răng floating market in the Mekong Delta: it opens around 2 to 3 am and is busiest from 4 to 6 am.",
+                      "source":  "https://en.wikipedia.org/wiki/C%C3%A1i_R%C4%83ng_Floating_Market"
+                  },
+                  {
+                      "text":  "Fansipan is nicknamed \"the Roof of Indochina\" because it is the highest mountain in Vietnam, Laos and Cambodia.",
+                      "source":  "https://en.wikipedia.org/wiki/Fansipan"
+                  },
+                  {
+                      "text":  "The giant hands that seem to hold up the Golden Bridge near Da Nang look like stone but are made of fibreglass and wire mesh.",
+                      "source":  "https://en.wikipedia.org/wiki/Golden_Bridge_(Vietnam)"
+                  },
+                  {
+                      "text":  "Da Nang has a bridge shaped like a dragon, built to breathe fire and water on Saturday and Sunday nights.",
+                      "source":  "https://en.wikipedia.org/wiki/Dragon_Bridge_(Da_Nang)"
+                  },
+                  {
+                      "text":  "Quan họ folk singing works like a musical conversation: women and men take turns singing challenges and responses.",
+                      "source":  "https://en.wikipedia.org/wiki/Quan_h%E1%BB%8D"
+                  },
+                  {
+                      "text":  "The Vietnamese alphabet has 29 letters. Marks can even stack twice on a single letter, as in \"nhất\", which means \"first\".",
+                      "source":  "https://en.wikipedia.org/wiki/Vietnamese_alphabet"
+                  },
+                  {
+                      "text":  "By some estimates, 30 to 39 percent of Vietnamese people share one surname: Nguyễn.",
+                      "source":  "https://en.wikipedia.org/wiki/Nguyen"
+                  },
+                  {
+                      "text":  "In Vietnam people go by their personal names, not their family names, even in formal situations.",
+                      "source":  "https://en.wikipedia.org/wiki/Nguyen"
+                  },
+                  {
+                      "text":  "Fresh spring rolls change name as you travel: gỏi cuốn (salad rolls) in southern Vietnam, nem cuốn (nem rolls) in the north.",
+                      "source":  "https://en.wikipedia.org/wiki/G%E1%BB%8Fi_cu%E1%BB%91n"
+                  },
+                  {
+                      "text":  "Local legend says real cao lầu noodles need water from the ancient Bá Lễ well in Hội An, which is why the dish is rarely found elsewhere.",
+                      "source":  "https://en.wikipedia.org/wiki/Cao_l%E1%BA%A7u"
+                  },
+                  {
+                      "text":  "The crispy crepe bánh xèo is named after its own sizzle: xèo is the sound the batter makes when it hits the hot pan.",
+                      "source":  "https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o"
+                  },
+                  {
+                      "text":  "In Hanoi, bún chả (grilled pork with noodles) is traditionally a lunchtime dish.",
+                      "source":  "https://en.wikipedia.org/wiki/Bun_cha"
+                  },
+                  {
+                      "text":  "On Hanoi's Train Street, a train squeezes past the buildings several times a day, taking up almost the full width of the street.",
+                      "source":  "https://en.wikipedia.org/wiki/Hanoi_Train_Street"
+                  },
+                  {
+                      "text":  "With limited resources on Cát Bà Island, the Cat Ba langur has developed an unusual ability: it can safely drink salt water.",
+                      "source":  "https://en.wikipedia.org/wiki/Cat_Ba_langur"
+                  },
+                  {
+                      "text":  "Vietnam has its own martial art, Vovinam, founded in 1938 by Nguyễn Lộc. The name comes from the Vietnamese for \"Vietnamese martial arts\".",
+                      "source":  "https://en.wikipedia.org/wiki/Vovinam"
+                  },
+                  {
+                      "text":  "Children in Vietnam play ô ăn quan, a board game that needs only a grid drawn on the ground and some stones or fruit seeds.",
+                      "source":  "https://en.wikipedia.org/wiki/%C3%94_%C4%83n_quan"
+                  },
+                  {
+                      "text":  "Hanoi's Hoàn Kiếm means \"Lake of the Returned Sword\". Legend says a golden turtle god surfaced there to ask an emperor for his magic sword.",
+                      "source":  "https://en.wikipedia.org/wiki/Ho%C3%A0n_Ki%E1%BA%BFm_Lake"
+                  },
+                  {
+                      "text":  "Bia hơi, or \"fresh beer\", is brewed daily, and bars get a new batch every day in steel barrels.",
+                      "source":  "https://en.wikipedia.org/wiki/Bia_h%C6%A1i"
+                  },
+                  {
+                      "text":  "The classic Vietnamese poem The Tale of Kiều runs to 3,254 verses, all written in the \"six-eight\" meter called lục bát.",
+                      "source":  "https://en.wikipedia.org/wiki/The_Tale_of_Kieu"
+                  },
+                  {
+                      "text":  "Vietnam has its own round basket boats, woven from bamboo and waterproofed with resin and coconut oil.",
+                      "source":  "https://en.wikipedia.org/wiki/Coracle"
+                  },
+                  {
+                      "text":  "Nearly 30 years after it was last seen, the Vietnam mouse-deer was confirmed alive by a study published in 2019.",
+                      "source":  "https://en.wikipedia.org/wiki/Vietnam_mouse-deer"
+                  },
+                  {
+                      "text":  "Da Lat is nicknamed the \"City of Eternal Spring\" for its mild weather all year round.",
+                      "source":  "https://en.wikipedia.org/wiki/Da_Lat"
+                  },
+                  {
+                      "text":  "The Hải Vân Pass, or \"ocean cloud pass\", is named after the mists that rise from the sea.",
+                      "source":  "https://en.wikipedia.org/wiki/H%E1%BA%A3i_V%C3%A2n_Pass"
                   }
               ]
 }

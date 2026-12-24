@@ -159,6 +159,998 @@
                       "lang":  "pt-BR",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Brazilian_Portuguese_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A cavalo dado não se olha os dentes.",
+                      "meaning":  "Don't look a gift horse in the mouth.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_cavalo_dado_não_se_olha_os_dentes"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A esperança é a última que morre.",
+                      "meaning":  "Hope is the last to die: never lose hope.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_esperança_é_a_última_que_morre"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A fome é o melhor tempero.",
+                      "meaning":  "Hunger is the best seasoning.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_fome_é_o_melhor_tempero"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A grama do vizinho é sempre mais verde.",
+                      "meaning":  "The neighbour's grass is always greener.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_grama_do_vizinho_é_sempre_mais_verde"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "À noite todo gato é pardo.",
+                      "meaning":  "In the dark, all cats are grey.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/à_noite_todo_gato_é_pardo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A união faz a força.",
+                      "meaning":  "Unity makes strength: many hands make light work.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_união_faz_a_força"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Achado não é roubado.",
+                      "meaning":  "A found object is not stolen: finders keepers.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/achado_não_é_roubado"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Amanhã é outro dia.",
+                      "meaning":  "Tomorrow is another day.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/amanhã_é_outro_dia"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Antes só do que mal acompanhado.",
+                      "meaning":  "Better alone than in bad company.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/antes_só_do_que_mal_acompanhado"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "As paredes têm ouvidos.",
+                      "meaning":  "The walls have ears.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/as_paredes_têm_ouvidos"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cão que ladra não morde.",
+                      "meaning":  "Barking dogs seldom bite: big threats are rarely carried out.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cão_que_ladra_não_morde"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Em casa de ferreiro, o espeto é de pau.",
+                      "meaning":  "At the blacksmith's house, the skewer is made of wood: the shoemaker's children go barefoot.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/em_casa_de_ferreiro,_o_espeto_é_de_pau"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "De graça, até injeção na testa.",
+                      "meaning":  "If it's free, even an injection in the forehead: anything free is worth having.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/de_graça_até_injeção_na_testa"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Deus ajuda quem cedo madruga.",
+                      "meaning":  "God helps those who rise early: the early bird gets the worm.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Deus_ajuda_quem_cedo_madruga"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Deus escreve certo por linhas tortas.",
+                      "meaning":  "God writes straight with crooked lines.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Deus_escreve_certo_por_linhas_tortas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Devagar se vai ao longe.",
+                      "meaning":  "Slowly, you go far: slow and steady wins the race.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/devagar_se_vai_ao_longe"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Diga-me com quem andas e eu te direi quem és.",
+                      "meaning":  "Tell me who you go around with and I'll tell you who you are.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/diga-me_com_quem_andas_e_eu_te_direi_quem_és"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Dinheiro não cresce em árvores.",
+                      "meaning":  "Money doesn't grow on trees.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dinheiro_não_cresce_em_árvores"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "É mais fácil dizer do que fazer.",
+                      "meaning":  "Easier said than done.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/é_mais_fácil_dizer_do_que_fazer"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "É melhor prevenir do que remediar.",
+                      "meaning":  "Better safe than sorry.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/é_melhor_prevenir_do_que_remediar"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Em time que está ganhando, não se mexe.",
+                      "meaning":  "Don't change a winning team: if it isn't broken, don't fix it.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/em_time_que_está_ganhando,_não_se_mexe"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Fazer o bem sem olhar a quem.",
+                      "meaning":  "Do good without minding who it is for.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/fazer_o_bem_sem_ver_a_quem"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Filho de peixe, peixinho é.",
+                      "meaning":  "The child of a fish is a little fish: the apple doesn't fall far from the tree.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/filho_de_peixe,_peixinho_é"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gato escaldado de água fria tem medo.",
+                      "meaning":  "A scalded cat fears cold water: once bitten, twice shy.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gato_escaldado_de_água_fria_tem_medo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gosto não se discute.",
+                      "meaning":  "There's no accounting for taste.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gosto_não_se_discute"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Há males que vêm para o bem.",
+                      "meaning":  "Some bad things come for the good: a setback may turn out well later.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/há_males_que_vêm_para_o_bem"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Há um chinelo velho para todo pé cansado.",
+                      "meaning":  "There's an old slipper for every tired foot: every Jack has his Jill.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/há_um_chinelo_velho_para_todo_pé_cansado"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mais vale um pássaro na mão do que dois voando.",
+                      "meaning":  "A bird in the hand is worth more than two in flight.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mais_vale_um_pássaro_na_mão_do_que_dois_voando"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mentira tem perna curta.",
+                      "meaning":  "Lies have short legs: you can't get away with one.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mentira_tem_perna_curta"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Não existe almoço grátis.",
+                      "meaning":  "There's no such thing as a free lunch.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/não_existe_almoço_grátis"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Não há lugar como nosso lar.",
+                      "meaning":  "There's no place like home.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/não_há_lugar_como_nosso_lar"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ninguém é perfeito.",
+                      "meaning":  "Nobody's perfect.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ninguém_é_perfeito"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nunca é tarde para aprender.",
+                      "meaning":  "It's never too late to learn.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nunca_é_tarde_para_aprender"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "O barato sai caro.",
+                      "meaning":  "Cheap turns out expensive: a bargain can cost you more in the end.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/o_barato_sai_caro"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "O jogo só acaba quando termina.",
+                      "meaning":  "The game is only over when it ends: it ain't over till it's over.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/o_jogo_só_acaba_quando_termina"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "O mundo dá voltas.",
+                      "meaning":  "The world goes around: what goes around comes around.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/o_mundo_dá_voltas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "O peixe morre pela boca.",
+                      "meaning":  "The fish dies by its mouth: what you say can do you harm.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/o_peixe_morre_pela_boca"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "O que conta é a intenção.",
+                      "meaning":  "It's the thought that counts.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/o_que_conta_é_a_intenção"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "O que os olhos não veem, o coração não sente.",
+                      "meaning":  "What the eyes don't see, the heart doesn't feel.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/o_que_os_olhos_não_veem_o_coração_não_sente"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "O tempo cura tudo.",
+                      "meaning":  "Time heals everything.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/o_tempo_cura_tudo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "O tempo voa.",
+                      "meaning":  "Time flies.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/o_tempo_voa"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Onde há fumaça, há fogo.",
+                      "meaning":  "Where there's smoke, there's fire.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/onde_há_fumo,_há_fogo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Pau que nasce torto nunca se endireita.",
+                      "meaning":  "Wood that grows crooked never straightens: a leopard cannot change its spots.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pau_que_nasce_torto_nunca_se_endireita"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Pedra que rola não cria limo.",
+                      "meaning":  "A rolling stone gathers no moss.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pedra_que_rola_não_cria_limo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Pimenta nos olhos dos outros é refresco.",
+                      "meaning":  "Pepper in other people's eyes is refreshing: misfortunes seem more bearable when they happen to someone else.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pimenta_nos_olhos_dos_outros_é_refresco"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Promessa é dívida.",
+                      "meaning":  "A promise is a debt: said to hold someone to their word.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/promessa_é_dívida"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quando a esmola é demais, o santo desconfia.",
+                      "meaning":  "When the alms are too generous, the saint gets suspicious: too much kindness may want something in return.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quando_a_esmola_é_demais,_o_santo_desconfia"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quando o gato sai, os ratos fazem a festa.",
+                      "meaning":  "When the cat goes out, the mice have a party.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quando_o_gato_sai,_os_ratos_fazem_a_festa"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quando o sol nasce, nasce para todos.",
+                      "meaning":  "When the sun rises, it rises for everyone.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quando_o_sol_nasce,_nasce_para_todos"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quando um burro fala, o outro abaixa a orelha.",
+                      "meaning":  "When one donkey speaks, the other lowers its ears: don't talk over each other.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quando_um_burro_fala,_o_outro_abaixa_a_orelha"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quando um não quer, dois não brigam.",
+                      "meaning":  "When one doesn't want to, two don't fight: it takes two to tangle.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quando_um_não_quer,_dois_não_brigam"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quanto mais, melhor.",
+                      "meaning":  "The more the merrier.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quanto_mais,_melhor"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quem avisa amigo é.",
+                      "meaning":  "Whoever warns you is a friend.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quem_avisa_amigo_é"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quem conta um conto acrescenta um ponto.",
+                      "meaning":  "Whoever tells a tale adds a little detail to it.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quem_conta_um_conto_acrescenta_um_ponto"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quem não arrisca não petisca.",
+                      "meaning":  "Nothing ventured, nothing gained.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quem_não_arrisca_não_petisca"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quem não chora, não mama.",
+                      "meaning":  "The baby that doesn't cry doesn't get milk: the squeaky wheel gets the grease.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quem_não_chora,_não_mama"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quem não tem cão, caça com gato.",
+                      "meaning":  "If you don't have a dog, hunt with a cat: something is better than nothing.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/quem_não_tem_cão,_caça_com_gato"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Rir é o melhor remédio.",
+                      "meaning":  "Laughter is the best medicine.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/rir_é_o_melhor_remédio"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Roupa suja se lava em casa.",
+                      "meaning":  "Dirty laundry gets washed at home: keep family matters private.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/roupa_suja_se_lava_em_casa"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Saco vazio não para em pé.",
+                      "meaning":  "An empty sack can't stand up: you need food to function well.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/saco_vazio_não_para_em_pé"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Todos os caminhos levam a Roma.",
+                      "meaning":  "All roads lead to Rome.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/todos_os_caminhos_levam_a_Roma"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Um dia da caça, outro do caçador.",
+                      "meaning":  "One day for the prey, another for the hunter: every dog has its day.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/um_dia_da_caça,_outro_do_caçador"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Uma andorinha só não faz verão.",
+                      "meaning":  "One swallow doesn't make a summer.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/uma_andorinha_só_não_faz_verão"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Uma imagem vale mais que mil palavras.",
+                      "meaning":  "A picture is worth a thousand words.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/uma_imagem_vale_mais_que_mil_palavras"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Uma mão lava a outra.",
+                      "meaning":  "One hand washes the other: you scratch my back and I'll scratch yours.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/uma_mão_lava_a_outra"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Vivendo e aprendendo.",
+                      "meaning":  "Live and learn.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/vivendo_e_aprendendo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Você colhe o que planta.",
+                      "meaning":  "You reap what you sow.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/você_colhe_o_que_planta"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "E aí?",
+                      "meaning":  "Hi, what's up? (informal)",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/e_aí"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Beleza?",
+                      "meaning":  "What's up? An informal greeting.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/beleza"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Alô?",
+                      "meaning":  "Hello? Used when answering the phone.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/alô"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Até mais.",
+                      "meaning":  "See you later.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/até_mais"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Falou!",
+                      "meaning":  "See you! A familiar way to say bye.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/falou"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bem-vindo!",
+                      "meaning":  "Welcome!",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bem-vindo"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Boa viagem!",
+                      "meaning":  "Enjoy your trip!",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/boa_viagem"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Boas festas!",
+                      "meaning":  "Happy holidays! Said around Christmas and New Year.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/boas_festas"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Feliz ano novo!",
+                      "meaning":  "Happy New Year!",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/feliz_ano_novo"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Feliz Natal!",
+                      "meaning":  "Merry Christmas!",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Feliz_Natal"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Feliz aniversário!",
+                      "meaning":  "Happy birthday!",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/feliz_aniversário"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bons sonhos.",
+                      "meaning":  "Sweet dreams.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bons_sonhos"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Vai com Deus.",
+                      "meaning":  "Take care of yourself. Literally, \"go with God\".",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/vai_com_Deus"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Saudade",
+                      "meaning":  "Longing or nostalgia: the feeling of missing something or someone.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/saudade"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cafuné",
+                      "meaning":  "The act of caressing someone's head.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cafuné"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Valeu!",
+                      "meaning":  "Thanks! (informal)",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/valeu"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Imagina!",
+                      "meaning":  "Don't mention it! A polite reply to a thank you.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/imagina"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Legal!",
+                      "meaning":  "Cool, nice!",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/legal"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Nossa!",
+                      "meaning":  "Goodness! Said in excitement, shock or awe.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nossa"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Uai!",
+                      "meaning":  "A cry of surprise or confusion from the North and Southeast of Brazil.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/uai"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Oxente!",
+                      "meaning":  "A Northeastern cry of surprise, dismay or admiration.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/oxente"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bora!",
+                      "meaning":  "Let's go! (informal)",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bora"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sextou!",
+                      "meaning":  "Thank God it's Friday!",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sextou"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tamo junto!",
+                      "meaning":  "We're together: shows agreement or friendship.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tamo_junto"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Saúde!",
+                      "meaning":  "Cheers! Also said when someone sneezes.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/saúde"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bom apetite!",
+                      "meaning":  "Enjoy your meal!",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bom_apetite"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Boa sorte!",
+                      "meaning":  "Good luck!",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/boa_sorte"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Parabéns!",
+                      "meaning":  "Congratulations! Also happy birthday.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/parabéns"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Eu te amo.",
+                      "meaning":  "I love you.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/eu_te_amo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Já volto.",
+                      "meaning":  "I'll be right back.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/já_volto"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Não se preocupe.",
+                      "meaning":  "Don't worry.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/não_se_preocupe"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Com certeza!",
+                      "meaning":  "Surely! An emphatic yes.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/com_certeza"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Fala sério!",
+                      "meaning":  "No way, come off it!",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/fala_sério"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Aí sim!",
+                      "meaning":  "Now you're talking!",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/aí_sim"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Assino embaixo.",
+                      "meaning":  "I sign below: I definitely agree.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/assino_embaixo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bater papo",
+                      "meaning":  "To chat.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bater_papo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A cereja do bolo",
+                      "meaning":  "The cherry on the cake: something wonderful at the end of something good.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_cereja_do_bolo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Até debaixo d'água",
+                      "meaning":  "Even underwater: always, without exception.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/até_debaixo_d'água"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Aos 45 do segundo tempo",
+                      "meaning":  "In the 45th minute of the second half: at the last minute.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/aos_45_do_segundo_tempo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pagar mico",
+                      "meaning":  "To embarrass yourself in public.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pagar_mico"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pisar em ovos",
+                      "meaning":  "To walk on eggshells: to handle something delicately.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pisar_em_ovos"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Viajar na maionese",
+                      "meaning":  "To travel in the mayonnaise: to talk nonsense.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/viajar_na_maionese"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mamão com açúcar",
+                      "meaning":  "Papaya with sugar: something very easy.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mamão_com_açúcar"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Nem que a vaca tussa!",
+                      "meaning":  "Not even if the cow coughs: not in a million years!",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nem_que_a_vaca_tussa"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Onde Judas perdeu as botas",
+                      "meaning":  "Where Judas lost his boots: in the middle of nowhere.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/onde_Judas_perdeu_as_botas"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Falar pelos cotovelos",
+                      "meaning":  "To talk through your elbows: to talk too much.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/falar_pelos_cotovelos"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Procurar pelo em ovo",
+                      "meaning":  "To look for hair on an egg: to search for faults that aren't there.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/procurar_pelo_em_ovo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Matar dois coelhos com uma cajadada só",
+                      "meaning":  "To kill two rabbits with one blow: to solve two problems at once.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/matar_dois_coelhos_com_uma_cajadada_só"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Fazer tempestade em copo d'água",
+                      "meaning":  "To make a storm in a glass of water: to make a mountain out of a molehill.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/fazer_tempestade_em_copo_d'água"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Encher linguiça",
+                      "meaning":  "To fill sausage: to pad something out or waste time.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/encher_linguiça"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Céu de brigadeiro",
+                      "meaning":  "A brigadier's sky: a clear sky.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/céu_de_brigadeiro"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Acordar com o pé esquerdo",
+                      "meaning":  "To wake up on the left foot: to get up on the wrong side of the bed.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/acordar_com_o_pé_esquerdo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dar um jeito",
+                      "meaning":  "To find a way, or to solve a problem.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dar_um_jeito"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bola pra frente!",
+                      "meaning":  "Ball forward: put the problem behind you, life goes on.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bola_pra_frente"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Jogo de cintura",
+                      "meaning":  "The ability to deal with tricky situations with composure, flexibility and quick wits.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/jogo_de_cintura"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gente boa",
+                      "meaning":  "Said of someone nice, likeable, honest or kind.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gente_boa"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "É a vida.",
+                      "meaning":  "That's life.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/é_a_vida"
                   }
               ],
     "facts":  [
@@ -193,6 +1185,182 @@
                   {
                       "text":  "Many Candomblé and Umbanda places of worship, called terreiros, welcome visitors.",
                       "source":  "https://en.wikivoyage.org/wiki/Brazil"
+                  },
+                  {
+                      "text":  "Brigadeiro, Brazil's chocolate sweet, is named after a political candidate: a member of a Rio family who supported \"the brigadier\" created it and named it after him.",
+                      "source":  "https://en.wikipedia.org/wiki/Brigadeiro"
+                  },
+                  {
+                      "text":  "Coxinha, Brazil's chicken snack, means \"little thigh\", and its teardrop shape is meant to look like a drumstick.",
+                      "source":  "https://en.wikipedia.org/wiki/Coxinha"
+                  },
+                  {
+                      "text":  "The Bauru sandwich is named after a student's nickname. In 1934 he asked the cook at a São Paulo eatery to make it to his own recipe, and he was called Bauru after his home city.",
+                      "source":  "https://en.wikipedia.org/wiki/Bauru_(sandwich)"
+                  },
+                  {
+                      "text":  "The world's largest cashew tree, in Parnamirim, covers about 7,500 square metres.",
+                      "source":  "https://en.wikipedia.org/wiki/Cashew"
+                  },
+                  {
+                      "text":  "The word cashew goes back, through Portuguese, to the Tupi word acajú, said to mean \"nut that produces itself\".",
+                      "source":  "https://en.wikipedia.org/wiki/Cashew"
+                  },
+                  {
+                      "text":  "Agoutis plant Brazil nut trees. These large rodents gnaw open the capsules and bury some of the seeds, and the saplings may wait years for a tree to fall and let the sun in.",
+                      "source":  "https://en.wikipedia.org/wiki/Brazil_nut"
+                  },
+                  {
+                      "text":  "The maned wolf has markings like a red fox, but it is neither a fox nor a wolf. It is the only species in its genus.",
+                      "source":  "https://en.wikipedia.org/wiki/Maned_wolf"
+                  },
+                  {
+                      "text":  "A toco toucan's giant beak works like a radiator: the bird adjusts the blood flow in it to control its body heat.",
+                      "source":  "https://en.wikipedia.org/wiki/Toco_toucan"
+                  },
+                  {
+                      "text":  "Capybaras are superb swimmers and can hold their breath underwater for up to five minutes.",
+                      "source":  "https://en.wikipedia.org/wiki/Capybara"
+                  },
+                  {
+                      "text":  "The golden lion tamarin has a very small home: its natural range lies entirely within the state of Rio de Janeiro.",
+                      "source":  "https://en.wikipedia.org/wiki/Golden_lion_tamarin"
+                  },
+                  {
+                      "text":  "The Amazon river dolphin is the largest river dolphin, and adults turn pink.",
+                      "source":  "https://en.wikipedia.org/wiki/Amazon_river_dolphin"
+                  },
+                  {
+                      "text":  "A giant anteater's tongue can reach 45 cm and flick in and out around 160 times a minute.",
+                      "source":  "https://en.wikipedia.org/wiki/Giant_anteater"
+                  },
+                  {
+                      "text":  "The hyacinth macaw, about a metre from head to tail tip, is the longest parrot of all.",
+                      "source":  "https://en.wikipedia.org/wiki/Hyacinth_macaw"
+                  },
+                  {
+                      "text":  "At Lençóis Maranhenses, the valleys between the sand dunes fill with freshwater lagoons every rainy season.",
+                      "source":  "https://en.wikipedia.org/wiki/Lençóis_Maranhenses_National_Park"
+                  },
+                  {
+                      "text":  "Near Manaus, the dark Rio Negro and the sandy-coloured Amazon run side by side for 6 km without mixing.",
+                      "source":  "https://en.wikipedia.org/wiki/Meeting_of_Waters"
+                  },
+                  {
+                      "text":  "Christ the Redeemer in Rio is the largest Art Deco style sculpture in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue)"
+                  },
+                  {
+                      "text":  "The dome of the opera house in Manaus wears 36,000 ceramic tiles in the colours of the Brazilian flag.",
+                      "source":  "https://en.wikipedia.org/wiki/Amazon_Theatre"
+                  },
+                  {
+                      "text":  "At June's Festa Junina parties, the quadrilha dance is built around a pretend wedding, bride and groom included.",
+                      "source":  "https://en.wikipedia.org/wiki/Festa_Junina"
+                  },
+                  {
+                      "text":  "The cuíca, a Brazilian friction drum, shares its name with an opossum known for its high-pitched cry.",
+                      "source":  "https://en.wikipedia.org/wiki/Cuíca"
+                  },
+                  {
+                      "text":  "Choro music takes its name from the word for \"cry\" or \"lament\", yet it often has a fast and happy rhythm.",
+                      "source":  "https://en.wikipedia.org/wiki/Choro"
+                  },
+                  {
+                      "text":  "Footvolley, which blends the rules of beach volleyball with the ball touches of football, was created in Rio de Janeiro in 1965 by Octavio de Moraes.",
+                      "source":  "https://en.wikipedia.org/wiki/Footvolley"
+                  },
+                  {
+                      "text":  "Cartier's first wristwatch was designed in 1904 for the Brazilian aviator Alberto Santos-Dumont.",
+                      "source":  "https://en.wikipedia.org/wiki/Alberto_Santos-Dumont"
+                  },
+                  {
+                      "text":  "Havaianas flip-flops are named after Hawaii: the name comes from the Portuguese word for \"Hawaiians\".",
+                      "source":  "https://en.wikipedia.org/wiki/Havaianas"
+                  },
+                  {
+                      "text":  "Brazilians have given cachaça many nicknames, including \"heart-opener\", \"tiger breath\" and \"eye-wash\".",
+                      "source":  "https://en.wikipedia.org/wiki/Cachaça"
+                  },
+                  {
+                      "text":  "The arapaima, a huge Amazon fish, has to come up for air: besides gills, it has a swim bladder with lung-like tissue.",
+                      "source":  "https://en.wikipedia.org/wiki/Arapaima"
+                  },
+                  {
+                      "text":  "The electric eel's Tupi name, puraké, means \"the one that numbs\".",
+                      "source":  "https://en.wikipedia.org/wiki/Electric_eel"
+                  },
+                  {
+                      "text":  "The flowers of the giant Amazon water lily start out white, then blush reddish pink after beetles visit.",
+                      "source":  "https://en.wikipedia.org/wiki/Victoria_amazonica"
+                  },
+                  {
+                      "text":  "Many people see an airplane in the street plan of Brasília, but its planner Lúcio Costa said it was a cross adjusted to fit the landscape.",
+                      "source":  "https://en.wikipedia.org/wiki/Brasília"
+                  },
+                  {
+                      "text":  "Locals in Parintins say theirs is the only place in the world where Coca-Cola ads are blue.",
+                      "source":  "https://en.wikipedia.org/wiki/Parintins_Folklore_Festival"
+                  },
+                  {
+                      "text":  "Brazil is the only national team to have played in every edition of the men's football World Cup.",
+                      "source":  "https://en.wikipedia.org/wiki/Brazil_national_football_team"
+                  },
+                  {
+                      "text":  "Frevo, the Carnival dance of Recife, is said to get its name from \"ferver\", to boil, because the music makes dancers feel as if they are boiling.",
+                      "source":  "https://en.wikipedia.org/wiki/Frevo"
+                  },
+                  {
+                      "text":  "A traditional jangada, the sailing raft of Brazilian fishermen, has no nails at all. It is held together with joints and hand-woven ropes.",
+                      "source":  "https://en.wikipedia.org/wiki/Jangada"
+                  },
+                  {
+                      "text":  "The Curupira, a forest guardian of Brazilian folklore, has backwards feet, so its footprints mislead anyone who tries to track it.",
+                      "source":  "https://en.wikipedia.org/wiki/Curupira"
+                  },
+                  {
+                      "text":  "In peteca, a traditional Brazilian sport, players use a hand to hit a kind of shuttlecock over a high net.",
+                      "source":  "https://en.wikipedia.org/wiki/Peteca"
+                  },
+                  {
+                      "text":  "Marta was the first footballer of any gender to score at five World Cups.",
+                      "source":  "https://en.wikipedia.org/wiki/Marta_(footballer)"
+                  },
+                  {
+                      "text":  "Pelé won his first World Cup at just 17, and he is the only player to have won three.",
+                      "source":  "https://en.wikipedia.org/wiki/Pelé"
+                  },
+                  {
+                      "text":  "Samba schools are not really schools: despite the name, they do not offer formal lessons.",
+                      "source":  "https://en.wikipedia.org/wiki/Samba_school"
+                  },
+                  {
+                      "text":  "Ayrton Senna's first go-kart was built by his father with a lawnmower engine.",
+                      "source":  "https://en.wikipedia.org/wiki/Ayrton_Senna"
+                  },
+                  {
+                      "text":  "Jabuticaba fruit grows straight out of the trunk of its tree.",
+                      "source":  "https://en.wikipedia.org/wiki/Plinia_cauliflora"
+                  },
+                  {
+                      "text":  "Rio's Selarón steps are covered in over 2,000 tiles from more than 60 countries.",
+                      "source":  "https://en.wikipedia.org/wiki/Escadaria_Selarón"
+                  },
+                  {
+                      "text":  "Brazil's cordel booklets of folk tales and poems get their name from the strings they are hung on for sale.",
+                      "source":  "https://en.wikipedia.org/wiki/Cordel_literature"
+                  },
+                  {
+                      "text":  "The Saci, a one-legged prankster of Brazilian folklore, wears a magical red cap that lets him vanish, and he grants wishes to anyone who catches him.",
+                      "source":  "https://en.wikipedia.org/wiki/Saci_(folklore)"
+                  },
+                  {
+                      "text":  "Once a month, at full moon, the high tide flows into the streets of old Paraty through special openings in the sea walls.",
+                      "source":  "https://en.wikipedia.org/wiki/Paraty"
+                  },
+                  {
+                      "text":  "The iron and steel used in the Itaipu Dam would be enough to build 380 Eiffel Towers.",
+                      "source":  "https://en.wikipedia.org/wiki/Itaipu_Dam"
                   }
               ]
 }

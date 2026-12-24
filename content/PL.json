@@ -67,7 +67,7 @@
                   {
                       "type":  "phrase",
                       "original":  "Nie ma za co",
-                      "meaning":  "You\u0027re welcome",
+                      "meaning":  "You're welcome",
                       "lang":  "pl",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Polish_phrasebook"
@@ -75,7 +75,7 @@
                   {
                       "type":  "phrase",
                       "original":  "Przepraszam.",
-                      "meaning":  "Excuse me / I\u0027m sorry.",
+                      "meaning":  "Excuse me / I'm sorry.",
                       "lang":  "pl",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Polish_phrasebook"
@@ -83,7 +83,7 @@
                   {
                       "type":  "phrase",
                       "original":  "Nie rozumiem",
-                      "meaning":  "I don\u0027t understand",
+                      "meaning":  "I don't understand",
                       "lang":  "pl",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Polish_phrasebook"
@@ -91,7 +91,7 @@
                   {
                       "type":  "saying",
                       "original":  "Co z jabłoni spadnie, niedaleko upadnie.",
-                      "meaning":  "The apple doesn\u0027t fall far from the tree.",
+                      "meaning":  "The apple doesn't fall far from the tree.",
                       "lang":  "pl",
                       "roman":  "",
                       "source":  "https://en.wikiquote.org/wiki/Polish_proverbs"
@@ -155,7 +155,1007 @@
                   {
                       "type":  "saying",
                       "original":  "Gdzie nie można przeskoczyć, tam trzeba podleźć.",
-                      "meaning":  "If you can\u0027t jump over it, crawl under it.",
+                      "meaning":  "If you can't jump over it, crawl under it.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Polish_proverbs"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Co słychać?",
+                      "meaning":  "How are you? How's it going?",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/co_słychać"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Czołem!",
+                      "meaning":  "Howdy! (It can also mean bye.)",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/czołem"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Do siego roku!",
+                      "meaning":  "Happy New Year! (a literary-sounding wish)",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/do_siego_roku"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Szczęśliwego Nowego Roku!",
+                      "meaning":  "Happy New Year!",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/szczęśliwego_Nowego_Roku"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hej!",
+                      "meaning":  "Hi! Hey!",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hej"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Siema!",
+                      "meaning":  "Hi! Yo! (slang)",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/siema"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sto lat!",
+                      "meaning":  "Happy birthday! Many happy returns!",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sto_lat"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Witaj!",
+                      "meaning":  "Welcome!",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/witaj"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Darzbór!",
+                      "meaning":  "A hunters' greeting and farewell that also wishes good luck.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/darzbór"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Słucham?",
+                      "meaning":  "Hello? (said when answering the phone)",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/słucham"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Na razie!",
+                      "meaning":  "See you later! (informal)",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/na_razie"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Miłego dnia!",
+                      "meaning":  "Have a nice day!",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/miłego_dnia"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Miło mi cię poznać.",
+                      "meaning":  "Nice to meet you. (informal)",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/miło_mi_cię_poznać"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Pa pa!",
+                      "meaning":  "Bye-bye!",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pa_pa"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Piona!",
+                      "meaning":  "Give me five! High five! (slang)",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/piona"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Słodkich snów!",
+                      "meaning":  "Sweet dreams!",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/słodkich_snów"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Jak masz na imię?",
+                      "meaning":  "What's your name? (informal)",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/jak_masz_na_imię"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Wszystkiego najlepszego!",
+                      "meaning":  "All the best!",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/wszystkiego_najlepszego"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Na zdrowie!",
+                      "meaning":  "Cheers! (before sharing a drink)",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/na_zdrowie"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Do dna!",
+                      "meaning":  "Bottoms up!",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/do_dna"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Smacznego!",
+                      "meaning":  "Enjoy your meal!",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/smacznego"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Powodzenia!",
+                      "meaning":  "Good luck!",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/powodzenia"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Było przepyszne.",
+                      "meaning":  "It was delicious.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/było_przepyszne"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kocham cię.",
+                      "meaning":  "I love you.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kocham_cię"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mam pytanie.",
+                      "meaning":  "I have a question.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mam_pytanie"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Możesz mi pomóc?",
+                      "meaning":  "Can you help me? (informal)",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/możesz_mi_pomóc"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Która godzina?",
+                      "meaning":  "What time is it?",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/która_godzina"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Reszty nie trzeba.",
+                      "meaning":  "Keep the change.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/reszty_nie_trzeba"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Funduję tę kolejkę.",
+                      "meaning":  "This round of drinks is on me.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/funduję_tę_kolejkę"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Co ty na to?",
+                      "meaning":  "What do you think? (informal)",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/co_ty_na_to"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ile to kosztuje?",
+                      "meaning":  "How much is this?",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Polish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gdzie jest toaleta?",
+                      "meaning":  "Where is the toilet?",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Polish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bułka z masłem.",
+                      "meaning":  "A piece of cake; something very easy.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bułka_z_masłem"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Nie mój cyrk, nie moje małpy.",
+                      "meaning":  "Not my circus, not my monkeys: it's none of my business.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nie_mój_cyrk,_nie_moje_małpy"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Rzucać grochem o ścianę.",
+                      "meaning":  "To preach to deaf ears.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/rzucać_grochem_o_ścianę"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bujać w obłokach.",
+                      "meaning":  "To have your head in the clouds; to daydream.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bujać_w_obłokach"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mieć muchy w nosie.",
+                      "meaning":  "To sulk.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mieć_muchy_w_nosie"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Robić z igły widły.",
+                      "meaning":  "To make a mountain out of a molehill.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/robić_z_igły_widły"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kupować kota w worku.",
+                      "meaning":  "To buy a pig in a poke.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kupować_kota_w_worku"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Spać jak suseł.",
+                      "meaning":  "To sleep like a log; to be fast asleep.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/spać_jak_suseł"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Co ma piernik do wiatraka?",
+                      "meaning":  "What does gingerbread have to do with a windmill? Said when something is beside the point. (humorous)",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/co_ma_piernik_do_wiatraka"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Musztarda po obiedzie.",
+                      "meaning":  "Too little, too late.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/musztarda_po_obiedzie"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Raz kozie śmierć!",
+                      "meaning":  "Here goes nothing!",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/raz_kozie_śmierć"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "O wilku mowa!",
+                      "meaning":  "Speak of the devil!",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/o_wilku_mowa"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Czuć się jak ryba w wodzie.",
+                      "meaning":  "To feel very comfortable and at ease somewhere.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/czuć_się_jak_ryba_w_wodzie"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mieć węża w kieszeni.",
+                      "meaning":  "To be stingy.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mieć_węża_w_kieszeni"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Czeski film.",
+                      "meaning":  "A situation where nobody knows what is going on. (humorous)",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/czeski_film"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kawa na ławę.",
+                      "meaning":  "Straight up, without beating around the bush.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kawa_na_ławę"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Od deski do deski.",
+                      "meaning":  "From cover to cover.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/od_deski_do_deski"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ni z gruszki, ni z pietruszki.",
+                      "meaning":  "Out of the blue.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ni_z_gruszki,_ni_z_pietruszki"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Trzymać język za zębami.",
+                      "meaning":  "To hold your tongue; to keep your lips sealed.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/trzymać_język_za_zębami"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Masło maślane.",
+                      "meaning":  "A humorous name for a phrase that needlessly repeats itself.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/masło_maślane"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cały w skowronkach.",
+                      "meaning":  "Very cheerful; full of the joys of spring.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cały_w_skowronkach"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Koń by się uśmiał.",
+                      "meaning":  "A comment on something nonsensical or absurd.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/koń_by_się_uśmiał"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Burza w szklance wody.",
+                      "meaning":  "A tempest in a teapot.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/burza_w_szklance_wody"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dziesiąta woda po kisielu.",
+                      "meaning":  "A very distant relative.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dziesiąta_woda_po_kisielu"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dusza człowiek.",
+                      "meaning":  "A person with a heart of gold; literally \"soul-person\".",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dusza_człowiek"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Na dwoje babka wróżyła.",
+                      "meaning":  "It could go either way.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/na_dwoje_babka_wróżyła"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Złota rączka.",
+                      "meaning":  "A handyman.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/złota_rączka"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mieć dwie lewe ręce.",
+                      "meaning":  "To be all thumbs; to have two left hands.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mieć_dwie_lewe_ręce"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Święty spokój.",
+                      "meaning":  "Peace and quiet.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/święty_spokój"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cud miód!",
+                      "meaning":  "Finger-lickin' good; literally \"miracle honey\".",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cud_miód"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Coś na ząb.",
+                      "meaning":  "Something to munch on.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/coś_na_ząb"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cała przyjemność po mojej stronie.",
+                      "meaning":  "The pleasure is all mine.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cała_przyjemność_po_mojej_stronie"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ciąg dalszy nastąpi.",
+                      "meaning":  "To be continued.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ciąg_dalszy_nastąpi"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dawno, dawno temu...",
+                      "meaning":  "Once upon a time: the traditional opening of fairy tales.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dawno,_dawno_temu"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Jak dwie krople wody.",
+                      "meaning":  "Like two peas in a pod.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/jak_dwie_krople_wody"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Czuć miętę.",
+                      "meaning":  "To fancy someone or something.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/czuć_miętę"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bratnia dusza.",
+                      "meaning":  "A kindred spirit or soulmate.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bratnia_dusza"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Czapki z głów!",
+                      "meaning":  "Hats off! Congratulations!",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/czapki_z_głów"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Babie lato.",
+                      "meaning":  "Indian summer: a stretch of warm days in autumn.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/babie_lato"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Trzymać kciuki.",
+                      "meaning":  "To keep your fingers crossed for someone.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/trzymać_kciuki"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dobra robota!",
+                      "meaning":  "Well done! Good job!",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dobra_robota"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "W gorącej wodzie kąpany.",
+                      "meaning":  "Impatient, impulsive, hotheaded.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/w_gorącej_wodzie_kąpany"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "W mgnieniu oka.",
+                      "meaning":  "In the blink of an eye.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/w_mgnieniu_oka"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Głodny jak wilk.",
+                      "meaning":  "Hungry as a wolf.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/głodny_jak_wilk"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Stary, ale jary.",
+                      "meaning":  "An oldie but a goodie.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/stary,_ale_jary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Z deszczu pod rynnę.",
+                      "meaning":  "Out of the frying pan and into the fire.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Polish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Apetyt rośnie w miarę jedzenia.",
+                      "meaning":  "Appetite comes with eating: once you start, you don't want to stop.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/apetyt_rośnie_w_miarę_jedzenia"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bez pracy nie ma kołaczy.",
+                      "meaning":  "No pain, no gain.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bez_pracy_nie_ma_kołaczy"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cicha woda brzegi rwie.",
+                      "meaning":  "Still waters run deep.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/cicha_woda_brzegi_rwie"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Co kraj, to obyczaj.",
+                      "meaning":  "Every country has its own customs.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/co_kraj,_to_obyczaj"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Czas leczy rany.",
+                      "meaning":  "Time heals all wounds.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/czas_leczy_rany"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Człowiek uczy się na błędach.",
+                      "meaning":  "You learn from your mistakes.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/człowiek_uczy_się_na_błędach"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Do odważnych świat należy.",
+                      "meaning":  "You must take risks to reach a goal.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/do_odważnych_świat_należy"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Do trzech razy sztuka.",
+                      "meaning":  "Third time's the charm.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/do_trzech_razy_sztuka"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gdy kota nie ma, myszy harcują.",
+                      "meaning":  "When the cat's away, the mice will play.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gdy_kota_nie_ma,_myszy_harcują"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gdy się człowiek spieszy, to się diabeł cieszy.",
+                      "meaning":  "When a man is in a hurry, the devil is merry.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Polish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gdzie kucharek sześć, tam nie ma co jeść.",
+                      "meaning":  "Too many cooks spoil the broth.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gdzie_kucharek_sześć,_tam_nie_ma_co_jeść"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Głową muru nie przebijesz.",
+                      "meaning":  "There's no point in trying to force the impossible.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/głową_muru_nie_przebijesz"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gość w dom, Bóg w dom.",
+                      "meaning":  "A guest in the house is God in the house: welcome guests warmly.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gość_w_dom,_Bóg_w_dom"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Góra z górą się nie zejdzie, a człowiek z człowiekiem zawsze.",
+                      "meaning":  "You can run into someone you know in unexpected places and times.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/góra_z_górą_się_nie_zejdzie,_a_człowiek_z_człowiekiem_zawsze"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Im dalej w las, tym więcej drzew.",
+                      "meaning":  "The more you get involved in something, the more problems you may meet.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/im_dalej_w_las,_tym_więcej_drzew"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Każda pliszka swój ogonek chwali.",
+                      "meaning":  "Everybody likes to extol their own virtues.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/każda_pliszka_swój_ogonek_chwali"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Krowa, która dużo ryczy, mało mleka daje.",
+                      "meaning":  "People who talk the most often don't actually do much.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/krowa,_która_dużo_ryczy,_mało_mleka_daje"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kto nie ryzykuje, ten nie pije szampana.",
+                      "meaning":  "Nothing ventured, nothing gained.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kto_nie_ryzykuje,_ten_nie_pije_szampana"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kto pyta, nie błądzi.",
+                      "meaning":  "Better to ask for advice than to risk a mistake.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kto_pyta,_nie_błądzi"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kto się lubi, ten się czubi.",
+                      "meaning":  "People who often argue in front of others actually like each other.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kto_się_lubi,_ten_się_czubi"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kwiecień plecień, bo przeplata trochę zimy, trochę lata.",
+                      "meaning":  "The weather is very changeable in April.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kwiecień_plecień,_bo_przeplata_trochę_zimy,_trochę_lata"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Lepiej późno niż wcale.",
+                      "meaning":  "Better late than never.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/lepiej_późno_niż_wcale"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Lepszy wróbel w garści niż gołąb na dachu.",
+                      "meaning":  "A sparrow in the hand is better than a pigeon on the roof.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Polish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mowa jest srebrem, a milczenie złotem.",
+                      "meaning":  "Speech is silver, silence is golden.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mowa_jest_srebrem,_a_milczenie_złotem"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Najciemniej jest pod latarnią.",
+                      "meaning":  "The darkest place is under the candlestick.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/najciemniej_jest_pod_latarnią"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nie dziel skóry na niedźwiedziu.",
+                      "meaning":  "Don't share out the skin while it's still on the bear.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Polish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nie mów hop, póki nie przeskoczysz.",
+                      "meaning":  "Don't say \"up\" before you have jumped.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Polish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nie ma tego złego, co by na dobre nie wyszło.",
+                      "meaning":  "Every cloud has a silver lining.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nie_ma_tego_złego,_co_by_na_dobre_nie_wyszło"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nie od razu Kraków zbudowano.",
+                      "meaning":  "Rome wasn't built in a day; the Polish version names Kraków.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nie_od_razu_Kraków_zbudowano"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nie szata zdobi człowieka.",
+                      "meaning":  "Clothes don't make the man.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nie_szata_zdobi_człowieka"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "O gustach się nie dyskutuje.",
+                      "meaning":  "There's no accounting for taste.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/o_gustach_się_nie_dyskutuje"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Pierwsze koty za płoty.",
+                      "meaning":  "The first cats over the fence: the first step is always the hardest.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pierwsze_koty_za_płoty"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Prawdziwych przyjaciół poznaje się w biedzie.",
+                      "meaning":  "A friend in need is a friend indeed.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/prawdziwych_przyjaciół_poznaje_się_w_biedzie"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Raz na wozie, raz pod wozem.",
+                      "meaning":  "You win some, you lose some.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/raz_na_wozie,_raz_pod_wozem"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Stara miłość nie rdzewieje.",
+                      "meaning":  "Old feelings for a person, place or activity do not fade away.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/stara_miłość_nie_rdzewieje"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Strach ma wielkie oczy.",
+                      "meaning":  "Fear makes things look twice as bad as they really are.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/strach_ma_wielkie_oczy"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Szewc bez butów chodzi.",
+                      "meaning":  "The shoemaker's children go barefoot.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/szewc_bez_butów_chodzi"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ściany mają uszy.",
+                      "meaning":  "Walls have ears.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ściany_mają_uszy"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Trafiło się ślepej kurze ziarno.",
+                      "meaning":  "Even a blind squirrel finds a nut once in a while.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/trafiło_się_ślepej_kurze_ziarno"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "W marcu jak w garncu.",
+                      "meaning":  "The weather is very changeable in March.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/w_marcu_jak_w_garncu"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Wszędzie dobrze, ale w domu najlepiej.",
+                      "meaning":  "There's no place like home.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/wszędzie_dobrze,_ale_w_domu_najlepiej"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Wszystko dobre, co się dobrze kończy.",
+                      "meaning":  "All's well that ends well.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/wszystko_dobre,_co_się_dobrze_kończy"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ziarnko do ziarnka, a zbierze się miarka.",
+                      "meaning":  "Every little helps.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ziarnko_do_ziarnka,_a_zbierze_się_miarka"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Złej baletnicy przeszkadza rąbek u spódnicy.",
+                      "meaning":  "A bad dancer blames the hem of her skirt.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Polish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Co dwie głowy, to nie jedna.",
+                      "meaning":  "Two heads are better than one.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/co_dwie_głowy,_to_nie_jedna"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Wchodząc między wrony, krakaj jak i one.",
+                      "meaning":  "When among the crows, caw as the crows do.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Polish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Śpiesz się powoli.",
+                      "meaning":  "Make haste slowly.",
                       "lang":  "pl",
                       "roman":  "",
                       "source":  "https://en.wikiquote.org/wiki/Polish_proverbs"
@@ -183,16 +1183,192 @@
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_Poland"
                   },
                   {
-                      "text":  "Poland\u0027s national dances include the polonaise, mazur, krakowiak, oberek and kujawiak.",
+                      "text":  "Poland's national dances include the polonaise, mazur, krakowiak, oberek and kujawiak.",
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_Poland"
                   },
                   {
-                      "text":  "Kraków has one of Europe\u0027s best-preserved Gothic and Renaissance old urban complexes.",
+                      "text":  "Kraków has one of Europe's best-preserved Gothic and Renaissance old urban complexes.",
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_Poland"
                   },
                   {
                       "text":  "The Polish School of Posters became a celebrated graphic design movement in the mid-20th century.",
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_Poland"
+                  },
+                  {
+                      "text":  "Miners at the Wieliczka Salt Mine near Kraków carved statues straight out of the rock salt, and the mine even has an underground lake and four chapels.",
+                      "source":  "https://en.wikipedia.org/wiki/Wieliczka_Salt_Mine"
+                  },
+                  {
+                      "text":  "Legend says Princess Kinga threw her engagement ring into a Hungarian salt mine, then had miners dig near Kraków, where it turned up inside a lump of salt.",
+                      "source":  "https://en.wikipedia.org/wiki/Wieliczka_Salt_Mine"
+                  },
+                  {
+                      "text":  "After dying out in the wild, European bison made a comeback in Białowieża Forest, where the first two were released in 1929. By 1964 there were more than 100.",
+                      "source":  "https://en.wikipedia.org/wiki/European_bison"
+                  },
+                  {
+                      "text":  "Malbork Castle is the largest castle in the world by land area, and it was the largest brick castle in the world when it was finished in 1406.",
+                      "source":  "https://en.wikipedia.org/wiki/Malbork_Castle"
+                  },
+                  {
+                      "text":  "Oscypek, a smoked sheep's milk cheese from the Tatra Mountains, is pressed into decorative wooden moulds, soaked in brine and cured in hot smoke for up to 14 days.",
+                      "source":  "https://en.wikipedia.org/wiki/Oscypek"
+                  },
+                  {
+                      "text":  "Kraków's twisted ring bread, the obwarzanek, shows up in the royal court accounts as early as 2 March 1394, in an entry for Queen Jadwiga.",
+                      "source":  "https://en.wikipedia.org/wiki/Obwarzanek_krakowski"
+                  },
+                  {
+                      "text":  "Easter Monday in Poland is Śmigus-dyngus, a day when people douse each other with water.",
+                      "source":  "https://en.wikipedia.org/wiki/Śmigus-dyngus"
+                  },
+                  {
+                      "text":  "Every hour a trumpeter plays a five-note call from the highest tower of St. Mary's Church in Kraków, four times over, once in each of the four cardinal directions.",
+                      "source":  "https://en.wikipedia.org/wiki/St._Mary's_Trumpet_Call"
+                  },
+                  {
+                      "text":  "At noon, the trumpet call played from the tower of St. Mary's Church in Kraków is broadcast by radio to all of Poland and the world.",
+                      "source":  "https://en.wikipedia.org/wiki/St._Mary's_Trumpet_Call"
+                  },
+                  {
+                      "text":  "Each June the Lajkonik, a man dressed as a warrior from the East, prances through Kraków on a white hobby horse. A touch of his golden mace is believed to bring good luck.",
+                      "source":  "https://en.wikipedia.org/wiki/Lajkonik"
+                  },
+                  {
+                      "text":  "Toruń and Nuremberg guarded their gingerbread recipes from each other until 1556, when they agreed that each city could bake the other's specialities.",
+                      "source":  "https://en.wikipedia.org/wiki/Toruń_gingerbread"
+                  },
+                  {
+                      "text":  "In the Crooked Forest near Gryfino, some 400 pines planted around 1930 all bend sharply north just above the ground. Nobody knows for certain how it was done.",
+                      "source":  "https://en.wikipedia.org/wiki/Crooked_Forest"
+                  },
+                  {
+                      "text":  "Poland has its own patch of sand, the Błędów Desert. It appeared after people cleared the forests and lowered the water table, though legend blames the Devil.",
+                      "source":  "https://en.wikipedia.org/wiki/Błędów_Desert"
+                  },
+                  {
+                      "text":  "On the Elbląg Canal, boats go over dry land: they ride up and down slopes on carriages that run on rails.",
+                      "source":  "https://en.wikipedia.org/wiki/Elbląg_Canal"
+                  },
+                  {
+                      "text":  "Kraków's nativity scenes, called szopki, use the city's historic buildings as a backdrop. A contest for them takes place on the first Thursday of December.",
+                      "source":  "https://en.wikipedia.org/wiki/Kraków_szopka"
+                  },
+                  {
+                      "text":  "In the village of Zalipie, it is a local custom to paint the cottages with decorative motifs.",
+                      "source":  "https://en.wikipedia.org/wiki/Zalipie,_Lesser_Poland_Voivodeship"
+                  },
+                  {
+                      "text":  "Polish pharmacist Ignacy Łukasiewicz invented the modern kerosene lamp in 1853 and built the world's first modern oil refinery in 1856.",
+                      "source":  "https://en.wikipedia.org/wiki/Ignacy_Łukasiewicz"
+                  },
+                  {
+                      "text":  "Small dwarf figurines have been popping up on the streets of Wrocław since 2005. As of 2024 there were over 800, and visitors hunt for them with a map.",
+                      "source":  "https://en.wikipedia.org/wiki/Wrocław_Dwarfs"
+                  },
+                  {
+                      "text":  "Sopot's Krzywy Domek, the \"crooked little house\", was built in 2004 and inspired by fairytale illustrations.",
+                      "source":  "https://en.wikipedia.org/wiki/Krzywy_Domek"
+                  },
+                  {
+                      "text":  "The chocolate-covered marshmallow sweet ptasie mleczko, or \"bird's milk\", was created in Poland in 1936 by the owner of the E. Wedel company.",
+                      "source":  "https://en.wikipedia.org/wiki/Ptasie_mleczko"
+                  },
+                  {
+                      "text":  "Wrocław's Świdnicka Cellar, a restaurant under the Old Town Hall, was established in 1273. Goethe and Chopin are listed among its visitors.",
+                      "source":  "https://en.wikipedia.org/wiki/Świdnicka_Cellar"
+                  },
+                  {
+                      "text":  "In the Scottish Book, a café's collection of maths problems, Stanisław Mazur offered a live goose for one solution. Per Enflo solved it in 1972 and got his goose.",
+                      "source":  "https://en.wikipedia.org/wiki/Scottish_Book"
+                  },
+                  {
+                      "text":  "The Order of the Smile is an award given by children to adults. On receiving it, each new member must drink a glass of lemon juice while smiling.",
+                      "source":  "https://en.wikipedia.org/wiki/Order_of_the_Smile"
+                  },
+                  {
+                      "text":  "The smiling sun on Poland's Order of the Smile was drawn by a nine-year-old girl, who used a plate as a template. Her design beat a field of 45,000.",
+                      "source":  "https://en.wikipedia.org/wiki/Order_of_the_Smile"
+                  },
+                  {
+                      "text":  "Polish paper cut-outs, wycinanki, began with shepherds who cut designs from tree bark and leather during bad weather.",
+                      "source":  "https://en.wikipedia.org/wiki/Slavic_paper_cutting"
+                  },
+                  {
+                      "text":  "The 17th-century Churches of Peace in Jawor and Świdnica had to be built within a year, from wood, loam and straw, with no steeples or bells.",
+                      "source":  "https://en.wikipedia.org/wiki/Churches_of_Peace"
+                  },
+                  {
+                      "text":  "The sand dunes of the Slovincian National Park on Poland's Baltic coast are on the move, travelling inland by 3 to 10 metres a year.",
+                      "source":  "https://en.wikipedia.org/wiki/Slovincian_National_Park"
+                  },
+                  {
+                      "text":  "The bus to the seaside town of Hel used to be number 666. After complaints, the route was renumbered 669 in 2023.",
+                      "source":  "https://en.wikipedia.org/wiki/Hel_Peninsula"
+                  },
+                  {
+                      "text":  "Morskie Oko, the largest lake in the Tatra Mountains, means \"Eye of the Sea\". An old legend said an underground passage linked it to the sea.",
+                      "source":  "https://en.wikipedia.org/wiki/Morskie_Oko"
+                  },
+                  {
+                      "text":  "Poznań marks St. Martin's Day, 11 November, with its own croissant, filled with white poppy seeds, coated in icing and sprinkled with nuts.",
+                      "source":  "https://en.wikipedia.org/wiki/St._Martin's_croissant"
+                  },
+                  {
+                      "text":  "The 15th-century crane that stands on the Motława river in central Gdańsk was the largest port crane in medieval Europe.",
+                      "source":  "https://en.wikipedia.org/wiki/Gdańsk_Crane"
+                  },
+                  {
+                      "text":  "The pier in Sopot stretches 511.5 metres into the sea and is the longest wooden pier in Europe.",
+                      "source":  "https://en.wikipedia.org/wiki/Sopot_Pier"
+                  },
+                  {
+                      "text":  "Krówki, \"little cows\", are among the most common Polish sweets: semi-soft milk toffees, usually in white-and-yellow wrappers with a picture of a cow.",
+                      "source":  "https://en.wikipedia.org/wiki/Krówki"
+                  },
+                  {
+                      "text":  "According to some historians, Polish horsemen hung long, thin kabanos sausages around their necks so they could eat without stopping.",
+                      "source":  "https://en.wikipedia.org/wiki/Kabanos"
+                  },
+                  {
+                      "text":  "The \"Polish\" in reverse Polish notation, long used on Hewlett-Packard calculators, honours logician Jan Łukasiewicz, who invented Polish notation in 1924.",
+                      "source":  "https://en.wikipedia.org/wiki/Reverse_Polish_notation"
+                  },
+                  {
+                      "text":  "On Andrzejki, the night of 29 November, Poles try to see their futures by pouring hot wax through the hole of a key into cold water.",
+                      "source":  "https://en.wikipedia.org/wiki/Saint_Andrew's_Day"
+                  },
+                  {
+                      "text":  "The traditional Polish alphabet has 32 letters. It adds nine, such as ą, ł and ż, and leaves out q, v and x.",
+                      "source":  "https://en.wikipedia.org/wiki/Polish_language"
+                  },
+                  {
+                      "text":  "Marie Curie named the first chemical element that she and her husband Pierre discovered polonium, after her native Poland.",
+                      "source":  "https://en.wikipedia.org/wiki/Marie_Curie"
+                  },
+                  {
+                      "text":  "Jan Czochralski found his way of growing crystals in 1916 by accidentally dipping his pen in molten tin instead of ink. The method is now used to make semiconductor wafers.",
+                      "source":  "https://en.wikipedia.org/wiki/Jan_Czochralski"
+                  },
+                  {
+                      "text":  "The bagel comes from the Jewish communities of Poland. Its first written mention is in 1610, in Jewish community ordinances from Kraków.",
+                      "source":  "https://en.wikipedia.org/wiki/Bagel"
+                  },
+                  {
+                      "text":  "Żurek, a tangy soup made with soured rye flour, is traditionally eaten at Easter and is sometimes served in an edible bowl made of bread.",
+                      "source":  "https://en.wikipedia.org/wiki/Sour_cereal_soup"
+                  },
+                  {
+                      "text":  "A metal sculpture of the legendary Wawel Dragon stands by its den in Kraków and noisily breathes real fire every few minutes.",
+                      "source":  "https://en.wikipedia.org/wiki/Wawel_Dragon"
+                  },
+                  {
+                      "text":  "Warsaw's Keret House has been described as the narrowest house in the world. It is 92 cm wide at its thinnest point and 152 cm at its widest.",
+                      "source":  "https://en.wikipedia.org/wiki/Keret_House"
+                  },
+                  {
+                      "text":  "Traditional Polish doughnuts, pączki, have a splash of strong alcohol in the dough. As it evaporates in the fryer, it stops oil from soaking in.",
+                      "source":  "https://en.wikipedia.org/wiki/P%C4%85czki"
                   }
               ]
 }

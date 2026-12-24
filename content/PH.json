@@ -59,7 +59,7 @@
                   {
                       "type":  "phrase",
                       "original":  "Walang anuman",
-                      "meaning":  "You\u0027re welcome",
+                      "meaning":  "You're welcome",
                       "lang":  "fil",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Filipino_phrasebook"
@@ -75,7 +75,7 @@
                   {
                       "type":  "phrase",
                       "original":  "Tara na!",
-                      "meaning":  "Let\u0027s go!",
+                      "meaning":  "Let's go!",
                       "lang":  "fil",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Filipino_phrasebook"
@@ -91,7 +91,7 @@
                   {
                       "type":  "saying",
                       "original":  "Kapag may usok, may apoy.",
-                      "meaning":  "Where there\u0027s smoke, there\u0027s fire.",
+                      "meaning":  "Where there's smoke, there's fire.",
                       "lang":  "fil",
                       "roman":  "",
                       "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
@@ -131,7 +131,7 @@
                   {
                       "type":  "saying",
                       "original":  "Ang buhay ay parang gulong: Minsang nasa ibabaw ka, minsang nasa ilalim ka.",
-                      "meaning":  "Life is like a wheel: sometimes you\u0027re on top, sometimes below.",
+                      "meaning":  "Life is like a wheel: sometimes you're on top, sometimes below.",
                       "lang":  "fil",
                       "roman":  "",
                       "source":  "https://ling-app.com/blog/common-tagalog-proverbs/"
@@ -159,6 +159,1006 @@
                       "lang":  "fil",
                       "roman":  "",
                       "source":  "https://ling-app.com/blog/common-tagalog-proverbs/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Kumusta po kayo?",
+                      "meaning":  "How are you? (respectful)",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ayos naman, salamat.",
+                      "meaning":  "Fine, thank you.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hanggang sa muli!",
+                      "meaning":  "Goodbye! (informal)",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Tuloy po kayo!",
+                      "meaning":  "Come in! (a polite welcome to visitors, also seen on entrance signs)",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Salamat po!",
+                      "meaning":  "Thank you! (respectful)",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Wala 'yun.",
+                      "meaning":  "It's nothing. (a casual way to say \"you're welcome\")",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Nakikiraan lang po.",
+                      "meaning":  "Excuse me, may I get by?",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hindi ko alam.",
+                      "meaning":  "I don't know.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Taga-saan ka?",
+                      "meaning":  "Where are you from?",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Saan ka galing?",
+                      "meaning":  "Where have you been? (often asked without expecting a real answer)",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Saan ka pupunta?",
+                      "meaning":  "Where are you going?",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Paki-ulit.",
+                      "meaning":  "Please say it again.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Teka!",
+                      "meaning":  "Wait!",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Anong ibig mong sabihin?",
+                      "meaning":  "What do you mean?",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pagod ako.",
+                      "meaning":  "I'm tired.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gutom na ako.",
+                      "meaning":  "I'm hungry.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Masarap ang pagkain.",
+                      "meaning":  "The food is delicious.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Napakatamis nito.",
+                      "meaning":  "This is so sweet.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Napakaanghang nito.",
+                      "meaning":  "This is so spicy.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Isa pa nga ulit.",
+                      "meaning":  "One more, please.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tagay!",
+                      "meaning":  "Cheers!",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Para!",
+                      "meaning":  "Stop! (called out to get off a jeepney or bus)",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Oo, kaunti lang.",
+                      "meaning":  "Yes, just a little. (when asked if you speak a language)",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Manong, nasaan ang sukli ko?",
+                      "meaning":  "Sir, where's my change? (to a jeepney driver)",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Tagalog_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Maayong buntag!",
+                      "meaning":  "Good morning! (Cebuano)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Cebuano_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Maayong hapon!",
+                      "meaning":  "Good afternoon! (Cebuano)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Cebuano_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Maayong gabi-i!",
+                      "meaning":  "Good evening! (Cebuano, also said for good night)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Cebuano_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Maayo nga nagka-ila ta.",
+                      "meaning":  "Nice to meet you. (Cebuano)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Cebuano_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Amping!",
+                      "meaning":  "Goodbye! (Cebuano)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Cebuano_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Asa ka gikan?",
+                      "meaning":  "Where are you from? (Cebuano)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Cebuano_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Unsay imong pangalan?",
+                      "meaning":  "What is your name? (Cebuano)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Cebuano_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Daghang salamat!",
+                      "meaning":  "Thank you very much! (Cebuano)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Cebuano_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Walay sapayan.",
+                      "meaning":  "You're welcome. (Cebuano)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Cebuano_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Walay problema.",
+                      "meaning":  "No problem. (Cebuano)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Cebuano_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kadiyot lang.",
+                      "meaning":  "Excuse me. (Cebuano, to get someone's attention)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Cebuano_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pasaylo-a ko.",
+                      "meaning":  "I'm sorry. (Cebuano)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Cebuano_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gikapoy ko.",
+                      "meaning":  "I'm tired. (Cebuano)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Cebuano_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gigutom ko.",
+                      "meaning":  "I'm hungry. (Cebuano)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Cebuano_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Lami ang pagkaon.",
+                      "meaning":  "The food is delicious. (Cebuano)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Cebuano_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dili ko kahibalo mag-Binisaya.",
+                      "meaning":  "I don't know Cebuano. (Cebuano)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Cebuano_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ti bassít a káyo nalaká a lintegén, ngem no dakkél narigáten.",
+                      "meaning":  "A young tree is easy to straighten, but when it is big it is difficult. (Ilocano)",
+                      "lang":  "ilo",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ti táo nga mannaríta, awán ti ania nga magapuánanna.",
+                      "meaning":  "Someone who talks too much accomplishes little. (Ilocano)",
+                      "lang":  "ilo",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ti napudpudno a gayyémmo, am-ammontó no addáka ití pelígro.",
+                      "meaning":  "A true friend is known in time of need. (Ilocano)",
+                      "lang":  "ilo",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tay áso nga taol nga taol saán a makakagát ken makadunor.",
+                      "meaning":  "Barking dogs seldom bite. (Ilocano)",
+                      "lang":  "ilo",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Awán kas iti sursúro a sanikuá, ta daytá awán makatákaw kenká.",
+                      "meaning":  "Knowledge is wealth that can't be stolen. (Ilocano)",
+                      "lang":  "ilo",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No trabáho, gulpién, no kanén, in-inúten.",
+                      "meaning":  "If it's work, do it fast. If it's food, eat it little by little. (Ilocano)",
+                      "lang":  "ilo",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ti nalaká ti pannakasápulna, nalaká met ti pannakapúkawna.",
+                      "meaning":  "What is easily acquired is easily lost. (Ilocano)",
+                      "lang":  "ilo",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ti agkuták, isú't nagitlóg.",
+                      "meaning":  "The one who cackles laid the egg: whoever speaks up first is the guilty one. (Ilocano)",
+                      "lang":  "ilo",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Puráwto ti wáken, nangísittó diay kannawyen.",
+                      "meaning":  "The crow will turn white and the heron black: said of something impossible. (Ilocano)",
+                      "lang":  "ilo",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ti útang mabayádan, ngem ti naimbág a nákem saán.",
+                      "meaning":  "A debt can be repaid, but a kind act cannot. (Ilocano)",
+                      "lang":  "ilo",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ti napíli makapíli ti kuggangí.",
+                      "meaning":  "Whoever is too choosy often picks the worst. (Ilocano)",
+                      "lang":  "ilo",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Awan libég a di aglitnáw.",
+                      "meaning":  "There is no muddy water that doesn't clear: one can always change one's ways. (Ilocano)",
+                      "lang":  "ilo",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Di pay nalúto ti pariá simmagpáw ti karabása.",
+                      "meaning":  "The bitter melon isn't cooked yet and the squash has jumped in: who asked you to join in? (Ilocano)",
+                      "lang":  "ilo",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No agtúdo, matuduán ámin a táo.",
+                      "meaning":  "When it rains, everyone gets wet: gifts should be given to all. (Ilocano)",
+                      "lang":  "ilo",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ti kabálio no bulbuloden, ti ngípenna di kitkitáen.",
+                      "meaning":  "When a horse is borrowed, don't look at its teeth: don't criticise what you borrow. (Ilocano)",
+                      "lang":  "ilo",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Yánud ti danúm ti matmatúrog nga udáng.",
+                      "meaning":  "A sleeping lobster is carried away by the current. (Ilocano)",
+                      "lang":  "ilo",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Sabali nga ili, sabali nga ugali.",
+                      "meaning":  "Different towns have different customs. (Ilocano)",
+                      "lang":  "ilo",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "No sáan nga makaammó nga nangtaliáw ti naggapuánna, saán a makadánon ti papanánna.",
+                      "meaning":  "Whoever does not look back to their origins will not reach their destination. (Ilocano)",
+                      "lang":  "ilo",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Aanhin pa ang damo kung patay na ang kabayo?",
+                      "meaning":  "What use is the grass if the horse is already dead? Said of help that comes too late.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/aanhin_pa_ang_damo_kung_patay_na_ang_kabayo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ang gawi sa pagkabata ay dala hanggang sa pagtanda.",
+                      "meaning":  "Childhood habits are carried into adulthood.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ang_gawi_sa_pagkabata_ay_dala_hanggang_sa_pagtanda"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ang pagsasabi ng tapat ay pagsasama ng maluwat.",
+                      "meaning":  "Speaking the truth makes for a long-lasting friendship.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ang_pagsasabi_ng_tapat_ay_pagsasama_ng_maluwat"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ang sakit ng kalingkingan, damdam ng buong katawan.",
+                      "meaning":  "The pain of the little finger is felt by the whole body: one person's trouble affects the whole group.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ang_sakit_ng_kalingkingan,_damdam_ng_buong_katawan"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ang taong walang kibo, nasa loob ang kulo.",
+                      "meaning":  "A quiet person may be boiling inside.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ang_taong_walang_kibo,_nasa_loob_ang_kulo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bato-bato sa langit, ang tamaan huwag magalit.",
+                      "meaning":  "Stones from the sky: whoever is hit shouldn't get angry. Don't be quick to take offence.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bato-bato_sa_langit,_ang_tamaan_huwag_magalit"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bilog ang mundo.",
+                      "meaning":  "The world is round: life has its ups and downs.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bilog_ang_mundo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Isang kahig, isang tuka.",
+                      "meaning":  "One scratch, one peck, like a chicken finding food: earning just enough each day to eat.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/isang_kahig,_isang_tuka"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kapag binato ka ng bato, batuhin mo ng tinapay.",
+                      "meaning":  "If someone throws a stone at you, throw back bread: answer bad with good.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kapag_binato_ka_ng_bato,_batuhin_mo_ng_tinapay"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kapag maikli ang kumot, matutong mamaluktot.",
+                      "meaning":  "When the blanket is short, learn to curl up: live within your means.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kapag_maikli_ang_kumot,_matutong_mamaluktot"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kapag may gusto, may paraan.",
+                      "meaning":  "Where there's a will, there's a way.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kapag_may_gusto,_may_paraan"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kapag may tiyaga, may nilaga.",
+                      "meaning":  "With perseverance there is stew: good things come to those who wait.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kapag_may_tiyaga,_may_nilaga"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kapag wala ang pusa, naglalaro ang daga.",
+                      "meaning":  "When the cat's away, the mice will play.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kapag_wala_ang_pusa,_naglalaro_ang_daga"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kung ano ang itinanim, siya rin ang aanihin.",
+                      "meaning":  "Whatever you plant is what you will harvest.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kung_ano_ang_itinanim,_siya_rin_ang_aanihin"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mabilis ang panahon.",
+                      "meaning":  "Time flies.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mabilis_ang_panahon"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Marami pang kakaining bigas.",
+                      "meaning":  "Still has a lot of rice to eat: there is much left to learn in life.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/marami_pang_kakaining_bigas"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mas matimbang ang dugo kaysa tubig.",
+                      "meaning":  "Blood weighs more than water: blood is thicker than water.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mas_matimbang_ang_dugo_kaysa_tubig"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "May tainga ang lupa, may pakpak ang balita.",
+                      "meaning":  "The earth has ears and news has wings: no secret stays secret.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/may_tainga_ang_lupa,_may_pakpak_ang_balita"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nasa Diyos ang awa, nasa tao ang gawa.",
+                      "meaning":  "Mercy is with God, but the work is up to us.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nasa_Diyos_ang_awa,_nasa_tao_ang_gawa"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nasa huli ang pagsisisi.",
+                      "meaning":  "Regret always comes last: what's done is done.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nasa_huli_ang_pagsisisi"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Sukat ang katagang sabi sa mabuting umiintindi.",
+                      "meaning":  "A word is enough for those who understand well.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sukat_ang_katagang_sabi_sa_mabuting_umiintindi"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Walang masamang tinapay.",
+                      "meaning":  "There is no such thing as bad bread: nothing is difficult.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/walang_masamang_tinapay"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Walang matigas na tinapay sa mainit na kape.",
+                      "meaning":  "No bread is too hard for hot coffee: where there's a will, there's a way.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/walang_matigas_na_tinapay_sa_mainit_na_kape"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Mabuhay!",
+                      "meaning":  "Welcome! (a formal greeting; literally \"long live!\")",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mabuhay"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Magandang araw!",
+                      "meaning":  "Good day!",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/magandang_araw"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Magandang tanghali!",
+                      "meaning":  "Good noon! (said around noontime)",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/magandang_tanghali"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Manigong Bagong Taon!",
+                      "meaning":  "Happy New Year!",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/manigong_Bagong_Taon"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Tao po!",
+                      "meaning":  "Anybody there? (called out instead of knocking; literally \"human!\")",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tao_po"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ano ang ginagawa mo?",
+                      "meaning":  "What are you doing? (informal)",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ano_ang_ginagawa_mo"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ano'ng oras na?",
+                      "meaning":  "What time is it?",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ano'ng_oras_na"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ayos ka lang ba?",
+                      "meaning":  "Are you OK?",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ayos_ka_lang_ba"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ikinagagalak kitang makilala.",
+                      "meaning":  "Pleased to meet you. (formal)",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ikinagagalak_kitang_makilala"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Maligayang kaarawan!",
+                      "meaning":  "Happy birthday!",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/maligayang_kaarawan"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Maligayang pagdating!",
+                      "meaning":  "Welcome! (literally \"happy arrival\")",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/maligayang_pagdating"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mahal kita.",
+                      "meaning":  "I love you.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mahal_kita"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "May tanong ako.",
+                      "meaning":  "I have a question.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/may_tanong_ako"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Uulan ba?",
+                      "meaning":  "Is it going to rain?",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/uulan_ba"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mag-ingat sa aso.",
+                      "meaning":  "Beware of the dog.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mag-ingat_sa_aso"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Magkano ito?",
+                      "meaning":  "How much is it?",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/magkano_ito"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pasensiya na.",
+                      "meaning":  "Sorry. (literally \"patience now\")",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/pasensiya_na"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bahala na.",
+                      "meaning":  "Come what may.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bahala_na"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kilig",
+                      "meaning":  "The thrill or shiver of excitement, especially a romantic one, like butterflies in the stomach.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kilig"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tulog-mantika",
+                      "meaning":  "Deeply asleep and hard to wake.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tulog-mantika"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Balat-sibuyas",
+                      "meaning":  "Onion-skinned: overly sensitive.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/balat-sibuyas"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Balitang kutsero",
+                      "meaning":  "Coachman's news: news you can't rely on.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/balitang_kutsero"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bukas-palad",
+                      "meaning":  "Open-palmed: generous.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bukas-palad"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hindi mahulugang karayom",
+                      "meaning":  "So crowded you couldn't drop a needle.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hindi_mahulugang_karayom"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kapag pumuti na ang uwak",
+                      "meaning":  "When the crow turns white: never.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kapag_pumuti_na_ang_uwak"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hulog ng langit",
+                      "meaning":  "Dropped from heaven: a godsend.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/hulog_ng_langit"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mabunutan ng tinik",
+                      "meaning":  "To have a thorn pulled out: to be relieved of a worry.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mabunutan_ng_tinik"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Madaling sabihin, mahirap gawin.",
+                      "meaning":  "Easier said than done.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/madaling_sabihin,_mahirap_gawin"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Magsunog ng kilay",
+                      "meaning":  "To burn one's eyebrows: to study hard.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/magsunog_ng_kilay"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Magbuhat ng sariling bangko",
+                      "meaning":  "To lift one's own bench: to brag.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/magbuhat_ng_sariling_bangko"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "May gatas pa sa labi",
+                      "meaning":  "Still has milk on the lips: still very young.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/may_gatas_pa_sa_labi"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "May isang salita",
+                      "meaning":  "Has one word: someone who keeps their promises.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/may_isang_salita"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Nasa dulo ng dila",
+                      "meaning":  "On the tip of one's tongue.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nasa_dulo_ng_dila"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ningas-kugon",
+                      "meaning":  "Burning like cogon grass: great enthusiasm that soon fizzles out.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ningas-kugon"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Suntok sa buwan",
+                      "meaning":  "A punch at the moon: a seemingly impossible task.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/suntok_sa_buwan"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Usad-pagong",
+                      "meaning":  "Moving like a turtle: very slow.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/usad-pagong"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Urong-sulong",
+                      "meaning":  "Going back and forth: undecided.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/urong-sulong"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Maliwanag pa sa sikat ng araw",
+                      "meaning":  "Brighter than sunshine: perfectly obvious.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/maliwanag_pa_sa_sikat_ng_araw"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ang dili mokupot sa bukog, dili makakaon sa unod.",
+                      "meaning":  "If you won't hold the bone, you can't eat the meat: success takes some hardship. (Cebuano)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ang_dili_mokupot_sa_bukog,_dili_makakaon_sa_unod"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ang pasayan nga natulog maanod sa sulog.",
+                      "meaning":  "The sleeping shrimp is swept away by the current. (Cebuano)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ang_pasayan_nga_natulog_maanod_sa_sulog"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bisan ang kabaw nga naay upat ka tiil masipyat.",
+                      "meaning":  "Even the carabao, with its four legs, loses its footing: nobody's perfect. (Cebuano)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bisan_ang_kabaw_nga_naay_upat_ka_tiil_masipyat"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bisan ang ulan may paglurang.",
+                      "meaning":  "Even the rain lets up: everything has an end. (Cebuano)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bisan_ang_ulan_may_paglurang"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Daghay sulti daghay sayop, diutay sulti diutay sayop, walay sulti walay sayop.",
+                      "meaning":  "Many words, many mistakes; few words, few mistakes; no words, no mistakes. (Cebuano)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/daghay_sulti_daghay_sayop,_diutay_sulti_diutay_sayop,_walay_sulti_walay_sayop"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Dili tanang magkatawa malipayon.",
+                      "meaning":  "Not everyone who laughs is happy. (Cebuano)",
+                      "lang":  "ceb",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/dili_tanang_magkatawa_malipayon"
                   }
               ],
     "facts":  [
@@ -167,7 +1167,7 @@
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_the_Philippines"
                   },
                   {
-                      "text":  "Early Visayans were called \u0027painted people\u0027 by Europeans because of their tattoos.",
+                      "text":  "Early Visayans were called 'painted people' by Europeans because of their tattoos.",
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_the_Philippines"
                   },
                   {
@@ -175,7 +1175,7 @@
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_the_Philippines"
                   },
                   {
-                      "text":  "Four of the country\u0027s baroque churches are UNESCO World Heritage Sites.",
+                      "text":  "Four of the country's baroque churches are UNESCO World Heritage Sites.",
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_the_Philippines"
                   },
                   {
@@ -187,12 +1187,188 @@
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_the_Philippines"
                   },
                   {
-                      "text":  "The Itneg people\u0027s binakol blankets use patterns that create optical illusions.",
+                      "text":  "The Itneg people's binakol blankets use patterns that create optical illusions.",
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_the_Philippines"
                   },
                   {
-                      "text":  "The Tboli weave t\u0027nalak, a geometric tie-dyed cloth made from abaca fibre.",
+                      "text":  "The Tboli weave t'nalak, a geometric tie-dyed cloth made from abaca fibre.",
                       "source":  "https://en.wikipedia.org/wiki/Culture_of_the_Philippines"
+                  },
+                  {
+                      "text":  "The modern jeepney was modelled on leftover American military jeeps from the Second World War.",
+                      "source":  "https://en.wikipedia.org/wiki/Jeepney"
+                  },
+                  {
+                      "text":  "\"Jeepney\" blends two everyday words: \"jeep\" and \"jitney\", an older word for a shared taxi.",
+                      "source":  "https://en.wikipedia.org/wiki/Jeepney"
+                  },
+                  {
+                      "text":  "The dessert halo-halo has a fitting name: it means \"mixed together\". It is traced to prewar Japanese Filipinos and their shaved ice desserts.",
+                      "source":  "https://en.wikipedia.org/wiki/Halo-halo"
+                  },
+                  {
+                      "text":  "A Philippine tarsier cannot move its huge eyes in their sockets, so it turns its head up to 180 degrees instead.",
+                      "source":  "https://en.wikipedia.org/wiki/Philippine_tarsier"
+                  },
+                  {
+                      "text":  "The Philippine eagle, the national bird, is considered the world's largest living eagle by length and wing surface.",
+                      "source":  "https://en.wikipedia.org/wiki/Philippine_eagle"
+                  },
+                  {
+                      "text":  "The national flower, sampaguita, is a jasmine that opens in the evening and closes again in the morning.",
+                      "source":  "https://en.wikipedia.org/wiki/Jasminum_sambac"
+                  },
+                  {
+                      "text":  "The national martial art, arnis, is built around fighting with sticks and blades. Its name comes from an old Spanish word for armour.",
+                      "source":  "https://en.wikipedia.org/wiki/Arnis"
+                  },
+                  {
+                      "text":  "Sipa, a traditional sport older than Spanish rule, has players kick a soft rattan ball back and forth over a net.",
+                      "source":  "https://en.wikipedia.org/wiki/Sipa"
+                  },
+                  {
+                      "text":  "The Banaue rice terraces were carved into the mountains largely by hand, and an ancient irrigation system feeds them from the rainforests above.",
+                      "source":  "https://en.wikipedia.org/wiki/Banaue_Rice_Terraces"
+                  },
+                  {
+                      "text":  "Bohol has at least 1,260 Chocolate Hills. They are covered in green grass that turns chocolate-brown in the dry season.",
+                      "source":  "https://en.wikipedia.org/wiki/Chocolate_Hills"
+                  },
+                  {
+                      "text":  "Palawan has an underground river that winds through caves and flows straight into the sea. In 2010 explorers found it has a second floor, with small waterfalls inside.",
+                      "source":  "https://en.wikipedia.org/wiki/Puerto_Princesa_Subterranean_River_National_Park"
+                  },
+                  {
+                      "text":  "Bayanihan, the spirit of helping one another, comes from neighbours literally lifting a family's house and carrying it to a new spot.",
+                      "source":  "https://en.wikipedia.org/wiki/Bayanihan"
+                  },
+                  {
+                      "text":  "Before Christmas many Filipinos attend Simbang Gabi, nine days of Masses that can start as early as 2:30 in the morning. The hour first suited farmers who worked before sunrise.",
+                      "source":  "https://en.wikipedia.org/wiki/Simbang_Gabi"
+                  },
+                  {
+                      "text":  "The parol, a star-shaped Christmas lantern, takes its name from the Spanish word for lantern. It is traditionally made of bamboo and Japanese paper.",
+                      "source":  "https://en.wikipedia.org/wiki/Parol"
+                  },
+                  {
+                      "text":  "Baybayin, an old script once used to write Tagalog, still appears on Philippine banknotes and passports.",
+                      "source":  "https://en.wikipedia.org/wiki/Baybayin"
+                  },
+                  {
+                      "text":  "The tamaraw, a small buffalo, lives only on the island of Mindoro.",
+                      "source":  "https://en.wikipedia.org/wiki/Tamaraw"
+                  },
+                  {
+                      "text":  "Mayon volcano is famous for its nearly perfect cone, and in 1938 the area around it became the country's first national park.",
+                      "source":  "https://en.wikipedia.org/wiki/Mayon"
+                  },
+                  {
+                      "text":  "The barong tagalog, the embroidered formal shirt for men, is traditionally woven from pineapple or abaca fibre and worn untucked.",
+                      "source":  "https://en.wikipedia.org/wiki/Barong_tagalog"
+                  },
+                  {
+                      "text":  "The bamboo-pole dance tinikling is named after the tikling, a local name for several kinds of rail (a ground-dwelling bird).",
+                      "source":  "https://en.wikipedia.org/wiki/Tinikling"
+                  },
+                  {
+                      "text":  "The calamansi, the little sour citrus squeezed over so many Filipino dishes, is a cross between a kumquat and probably a mandarin orange.",
+                      "source":  "https://en.wikipedia.org/wiki/Calamansi"
+                  },
+                  {
+                      "text":  "Banana ketchup was first made in the Philippines when tomatoes ran short during the Second World War. It is naturally brownish-yellow and often dyed red.",
+                      "source":  "https://en.wikipedia.org/wiki/Banana_ketchup"
+                  },
+                  {
+                      "text":  "Cebu's Sinulog festival is named after a word for water current, because its dancers move forward and back.",
+                      "source":  "https://en.wikipedia.org/wiki/Sinulog"
+                  },
+                  {
+                      "text":  "The city of Vigan is named after a plant: in Ilocano it means the place where giant taro grows in plenty.",
+                      "source":  "https://en.wikipedia.org/wiki/Vigan"
+                  },
+                  {
+                      "text":  "Pandesal, the breakfast roll, is Spanish for \"bread of salt\", yet it tastes slightly sweet.",
+                      "source":  "https://en.wikipedia.org/wiki/Pandesal"
+                  },
+                  {
+                      "text":  "On the surfing island of Siargao, bakers make an oval bread called pan de surf because it looks like a surfboard.",
+                      "source":  "https://en.wikipedia.org/wiki/Pandesal"
+                  },
+                  {
+                      "text":  "The fast-food chain Jollibee began as an ice cream parlour in Quezon City in 1975. Its hot meals outsold the ice cream, so it changed course.",
+                      "source":  "https://en.wikipedia.org/wiki/Jollibee"
+                  },
+                  {
+                      "text":  "The prow of a vinta, the bright-sailed boat of Mindanao, is carved to look like the open mouth of a crocodile.",
+                      "source":  "https://en.wikipedia.org/wiki/Vinta"
+                  },
+                  {
+                      "text":  "The Philippine mouse-deer is not a deer at all but a chevrotain, one of a family of tiny hoofed mammals.",
+                      "source":  "https://en.wikipedia.org/wiki/Philippine_mouse-deer"
+                  },
+                  {
+                      "text":  "The Christmas lanterns of San Fernando's Giant Lantern Festival were once two feet across. Today they reach fifteen feet.",
+                      "source":  "https://en.wikipedia.org/wiki/Giant_Lantern_Festival"
+                  },
+                  {
+                      "text":  "Mexico's Ataulfo mango descends from Philippine mangoes that crossed the Pacific on the Manila galleons.",
+                      "source":  "https://en.wikipedia.org/wiki/Carabao_mango"
+                  },
+                  {
+                      "text":  "Manila hemp is not hemp at all. It comes from abaca, a species of banana found naturally only in the Philippines.",
+                      "source":  "https://en.wikipedia.org/wiki/Abac%C3%A1"
+                  },
+                  {
+                      "text":  "Tea bags and banknotes can contain abaca, a Philippine plant fibre that also gave Manila envelopes their name.",
+                      "source":  "https://en.wikipedia.org/wiki/Abac%C3%A1"
+                  },
+                  {
+                      "text":  "In 1936 the Philippines released the world's first basketball stamp, the same year its national team finished fifth at the Olympics.",
+                      "source":  "https://en.wikipedia.org/wiki/Basketball_in_the_Philippines"
+                  },
+                  {
+                      "text":  "To show respect, Filipinos may bow and touch their forehead to the back of an elder's hand, a gesture called mano.",
+                      "source":  "https://en.wikipedia.org/wiki/Mano_(gesture)"
+                  },
+                  {
+                      "text":  "Binondo in Manila, established in 1594, is the oldest Chinatown in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Binondo"
+                  },
+                  {
+                      "text":  "The University of Santo Tomas in Manila, founded in 1611, has the oldest surviving university charter in Asia.",
+                      "source":  "https://en.wikipedia.org/wiki/University_of_Santo_Tomas"
+                  },
+                  {
+                      "text":  "Kinilaw is raw fish \"cooked\" without heat: vinegar and sour fruit juice do the work.",
+                      "source":  "https://en.wikipedia.org/wiki/Kinilaw"
+                  },
+                  {
+                      "text":  "Street sellers of taho, a tofu snack with syrup and sago pearls, carry two buckets on a pole and call out its name as they walk.",
+                      "source":  "https://en.wikipedia.org/wiki/Taho"
+                  },
+                  {
+                      "text":  "The three stars on the Philippine flag stand for the three main island groups: Luzon, the Visayas and Mindanao.",
+                      "source":  "https://en.wikipedia.org/wiki/Flag_of_the_Philippines"
+                  },
+                  {
+                      "text":  "The Philippines is often said to have the world's longest Christmas season. It gradually begins in September.",
+                      "source":  "https://en.wikipedia.org/wiki/Christmas_in_the_Philippines"
+                  },
+                  {
+                      "text":  "Bacolod's MassKara Festival, full of smiling masks, joins the English \"mass\" with the Spanish \"cara\", or face: a multitude of faces.",
+                      "source":  "https://en.wikipedia.org/wiki/MassKara_Festival"
+                  },
+                  {
+                      "text":  "Luzviminda is a real woman's name, made from the names of the three main island groups: Luzon, the Visayas and Mindanao.",
+                      "source":  "https://en.wikipedia.org/wiki/Luzviminda"
+                  },
+                  {
+                      "text":  "Chavacano, spoken in Zamboanga, is the only Spanish-based creole language in Asia.",
+                      "source":  "https://en.wikipedia.org/wiki/Chavacano"
+                  },
+                  {
+                      "text":  "Piña, a fine cloth woven from pineapple leaf fibre, was once a favourite of European royalty. Queen Victoria had a petticoat made of it.",
+                      "source":  "https://en.wikipedia.org/wiki/Pi%C3%B1a"
                   }
               ]
 }

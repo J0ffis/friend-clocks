@@ -67,7 +67,7 @@
                   {
                       "type":  "phrase",
                       "original":  "Kò si nnkan kan",
-                      "meaning":  "You\u0027re welcome",
+                      "meaning":  "You're welcome",
                       "lang":  "yo",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Yoruba_phrasebook"
@@ -83,7 +83,7 @@
                   {
                       "type":  "phrase",
                       "original":  "Kò ye mi",
-                      "meaning":  "I don\u0027t understand",
+                      "meaning":  "I don't understand",
                       "lang":  "yo",
                       "roman":  "",
                       "source":  "https://en.wikivoyage.org/wiki/Yoruba_phrasebook"
@@ -114,16 +114,16 @@
                   },
                   {
                       "type":  "saying",
-                      "original":  "Ile oba t\u0027o jo, ewa lo busi",
-                      "meaning":  "When the king\u0027s palace burns, it is rebuilt more beautiful.",
+                      "original":  "Ile oba t'o jo, ewa lo busi",
+                      "meaning":  "When the king's palace burns, it is rebuilt more beautiful.",
                       "lang":  "yo",
                       "roman":  "",
                       "source":  "https://en.wikibooks.org/wiki/Yoruba/Proverbs_in_Yoruba"
                   },
                   {
                       "type":  "saying",
-                      "original":  "Gbogbo alangba lo d\u0027anu dele, a ko mo eyi t\u0027inu nrun",
-                      "meaning":  "All lizards lie on their bellies, so we can\u0027t tell which one has a stomach ache.",
+                      "original":  "Gbogbo alangba lo d'anu dele, a ko mo eyi t'inu nrun",
+                      "meaning":  "All lizards lie on their bellies, so we can't tell which one has a stomach ache.",
                       "lang":  "yo",
                       "roman":  "",
                       "source":  "https://en.wikibooks.org/wiki/Yoruba/Proverbs_in_Yoruba"
@@ -143,6 +143,958 @@
                       "lang":  "yo",
                       "roman":  "",
                       "source":  "https://en.wikibooks.org/wiki/Yoruba/Proverbs_in_Yoruba"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ààrò kì í gbóná kalẹ́.",
+                      "meaning":  "The hearth does not stay hot until nighttime: tough times don't last forever. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/aaro_ki_i_gbona_kal%E1%BA%B9"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Àìsí-ńlé ẹkùn, ajá ń gbó.",
+                      "meaning":  "When the leopard is away from home, the dog barks: when the cat's away, the mice will play. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/aisi-nle_%E1%BA%B9kun,_aja_n_gbo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ajá kì í rorò kó ṣọ́ ojúlé méjì.",
+                      "meaning":  "A dog is never so fierce that it can guard two doorways: no one can serve two masters. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/aja_ki_i_roro_ko_%E1%B9%A3%E1%BB%8D_ojule_meji"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Àjò kì í dùn kónílé má relé.",
+                      "meaning":  "No journey is so good that you do not go back home: a traveler should never forget their home. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ajo_ki_i_dun_konile_ma_rele"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bí agbada ò bá gbóná, àgbàdo ò lè ta.",
+                      "meaning":  "If the pan isn't hot, the corn won't pop: you can't make an omelette without breaking eggs. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bi_agbada_o_ba_gbona,_agbado_o_le_ta"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bí ewé bá pẹ́ lára ọṣẹ, á dọṣẹ.",
+                      "meaning":  "A leaf wrapped around soap for long enough becomes soap: people who stay together rub off on each other. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bi_ewe_ba_p%E1%BA%B9_lara_%E1%BB%8D%E1%B9%A3%E1%BA%B9,_a_d%E1%BB%8D%E1%B9%A3%E1%BA%B9"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bí iná bá jó lóko, màjàlà á fò wá sílé.",
+                      "meaning":  "When a fire burns in the field, the soot flies home: news of faraway events finds its way back. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/bi_ina_ba_jo_loko,_majala_a_fo_wa_sile"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Dì ẹ́ǹdì lòpin sinimá.",
+                      "meaning":  "\"The end\" marks the end of a film: when something is over, it is over. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/di_%E1%BA%B9ndi_lopin_sinima"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ìṣe ènìyàn nìṣe ẹranko.",
+                      "meaning":  "The actions of humans are the actions of animals: we can learn a lot about people by watching animals. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/i%E1%B9%A3e_eniyan_ni%E1%B9%A3e_%E1%BA%B9ranko"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ká rìn ká pọ̀, yíyẹ ní ń yẹni.",
+                      "meaning":  "Traveling in company shows people in a good light: we are at our best together, not as loners. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ka_rin_ka_p%E1%BB%8D,_yiy%E1%BA%B9_ni_n_y%E1%BA%B9ni"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Omi tuntun ti rú, ẹja tuntun ti wọ̀ ọ́.",
+                      "meaning":  "New waters come, new fish enter: each era brings its own fashion. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/omi_tuntun_ti_ru,_%E1%BA%B9ja_tuntun_ti_w%E1%BB%8D_%E1%BB%8D"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ọbẹ̀ tó dùn, owó ló pa á.",
+                      "meaning":  "Delicious soup is procured with money: nothing good happens without it. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%E1%BB%8Db%E1%BA%B9_to_dun,_owo_lo_pa_a"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ọ̀nà kan ò wọjà.",
+                      "meaning":  "More than one road leads to the market: there are many ways to approach a problem. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%E1%BB%8Dna_kan_o_w%E1%BB%8Dja"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ṣágo ń búgò.",
+                      "meaning":  "The demijohn insults the bottle: the pot calling the kettle black. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%E1%B9%A3ago_n_bugo"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ọ̀rọ̀ pẹ̀lẹ́ níí yọ obì lápò; ọ̀rọ̀ líle níí yọ ọfà lápó.",
+                      "meaning":  "Gentle words bring kola nuts out of the pocket; harsh words bring arrows out of the quiver. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/p%E1%BA%B9l%E1%BA%B9"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ejò lọ́wọ́ nínú.",
+                      "meaning":  "A snake's hands are on its inside: there's more to this than meets the eye. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ejo_l%E1%BB%8Dw%E1%BB%8D_ninu"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Má làágùn jìnnà.",
+                      "meaning":  "Don't sweat it: don't worry about it. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ma_laagun_jinna"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mẹ́wàá ń ṣẹlẹ̀.",
+                      "meaning":  "Ten things are happening: so much drama is going on. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/m%E1%BA%B9waa_n_%E1%B9%A3%E1%BA%B9l%E1%BA%B9"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Àgbàrá ya ṣọ́ọ̀bù.",
+                      "meaning":  "The flood has visited the shop: said when a flood has arrived. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/agbara_ya_%E1%B9%A3%E1%BB%8D%E1%BB%8Dbu"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Jẹ àgbọ̀nrín èṣí lọ́bẹ̀.",
+                      "meaning":  "To eat last year's antelope as stew: to bring up an old subject in conversation. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/j%E1%BA%B9_agb%E1%BB%8Dnrin_e%E1%B9%A3i_l%E1%BB%8Db%E1%BA%B9"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Forí jálé agbọ́n.",
+                      "meaning":  "To break a wasps' nest with your head: to land yourself in trouble. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/fori_jale_agb%E1%BB%8Dn"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Júbà ehoro.",
+                      "meaning":  "To pay homage to the hare: to take to the hills, to flee. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/juba_ehoro"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bá ẹsẹ̀ sọ̀rọ̀.",
+                      "meaning":  "To speak with your legs: to run. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ba_%E1%BA%B9s%E1%BA%B9_s%E1%BB%8Dr%E1%BB%8D"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ẹni tí ọkàn mi yàn.",
+                      "meaning":  "Sweetheart. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%E1%BA%B9ni_ti_%E1%BB%8Dkan_mi_yan"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A ò kí ń dúpẹ́ ara ẹni!",
+                      "meaning":  "You're welcome, don't mention it. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ko_t%E1%BB%8Dp%E1%BA%B9"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A dúpẹ́.",
+                      "meaning":  "Thank you; also \"I'm fine, thank you\" when asked how you are. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/a_dup%E1%BA%B9"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "O ṣeun.",
+                      "meaning":  "Thank you, said informally to one person. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/o_%E1%B9%A3eun"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ebi ń pa mí.",
+                      "meaning":  "I'm hungry. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ebi_n_pa_mi"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Òǹgbẹ ń gbẹ mí.",
+                      "meaning":  "I'm thirsty. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ongb%E1%BA%B9_n_gb%E1%BA%B9_mi"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Òjò ń rọ̀.",
+                      "meaning":  "It's raining. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ojo_n_r%E1%BB%8D"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kára ó le!",
+                      "meaning":  "May you always be in good health! (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kara_o_le"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Káre!",
+                      "meaning":  "Well done! (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kare"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Abájọ!",
+                      "meaning":  "No wonder! (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/abaj%E1%BB%8D"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Músò!",
+                      "meaning":  "Hooray! (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/muso"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Báríkà!",
+                      "meaning":  "Congratulations! (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/barika"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Àgò!",
+                      "meaning":  "Hello, excuse me: called out to get attention. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ago"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Káàbọ̀!",
+                      "meaning":  "Welcome! (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kaab%E1%BB%8D"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Káàsán.",
+                      "meaning":  "Good afternoon, used between noon and 4pm. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kaasan"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Kúuṣẹ́!",
+                      "meaning":  "Well done: a greeting for someone who is working or has just finished work. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kuu%E1%B9%A3%E1%BA%B9"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Kúùjókòó.",
+                      "meaning":  "A greeting for someone who is sitting. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kuujokoo"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Kúùkàlẹ̀.",
+                      "meaning":  "A greeting for someone sitting comfortably or relaxing. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kuukal%E1%BA%B9"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Kúulé.",
+                      "meaning":  "A greeting used when entering a home, usually in reply to \"welcome\". (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kuule"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Kúùyálẹ̀ta.",
+                      "meaning":  "Good midmorning, used between midmorning and noon. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kuuyal%E1%BA%B9ta"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Kú ọjọ́ mẹ́ta.",
+                      "meaning":  "Long time no see: a greeting for someone you haven't seen for an extended time. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ku_%E1%BB%8Dj%E1%BB%8D_m%E1%BA%B9ta"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Kú ewu ọmọ.",
+                      "meaning":  "A greeting for someone who has just had a baby. (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ku_ewu_%E1%BB%8Dm%E1%BB%8D"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Kú ọdún Kérésìmesì!",
+                      "meaning":  "Merry Christmas! (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ku_%E1%BB%8Ddun_Keresimesi"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Kú ọdún tuntun!",
+                      "meaning":  "Happy New Year! (Yoruba)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ku_%E1%BB%8Ddun_tuntun"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sannu.",
+                      "meaning":  "Hello. (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/sannu"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Maraba!",
+                      "meaning":  "Welcome! (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/maraba"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Barka da safiya!",
+                      "meaning":  "Good morning. (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/barka"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tubarkalla!",
+                      "meaning":  "Bravo, praise God! (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/tubarkalla"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sannu da aiki.",
+                      "meaning":  "A greeting said to someone at work. (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sannu da zuwa.",
+                      "meaning":  "Welcome: a greeting on your arrival. (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ina kwana?",
+                      "meaning":  "Good morning; literally, how did you sleep? (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ina gajiya?",
+                      "meaning":  "How is the tiredness? The reply is \"Ba gajiya\", no tiredness. (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Barka da yamma.",
+                      "meaning":  "Good evening. (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Mu kwana lafiya.",
+                      "meaning":  "Good night, before going to sleep. (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sai an jima.",
+                      "meaning":  "Goodbye. (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sai gobe.",
+                      "meaning":  "See you tomorrow. (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sai wata rana.",
+                      "meaning":  "Goodbye; literally, until another day. (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Lafiya lau.",
+                      "meaning":  "Fine, in good health. (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Na gode.",
+                      "meaning":  "Thank you. (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ba kome.",
+                      "meaning":  "You're welcome, said when someone thanks you. (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Don Allah.",
+                      "meaning":  "Please. (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mu je.",
+                      "meaning":  "Let's go. (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mu tafi kasuwa.",
+                      "meaning":  "Let's go to the market. (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Akwai labari?",
+                      "meaning":  "Is there any news? (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Na ji dadi.",
+                      "meaning":  "I am pleased. (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Madallah!",
+                      "meaning":  "Excellent! Often said at the end of greetings if all is well. (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gaskiya?",
+                      "meaning":  "True? (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Na koshi.",
+                      "meaning":  "I'm full, said after eating. (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ina jin yunwa.",
+                      "meaning":  "I'm hungry. (Hausa)",
+                      "lang":  "ha",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Hausa_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Biko!",
+                      "meaning":  "Please! (Igbo)",
+                      "lang":  "ig",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/biko"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Daalụ.",
+                      "meaning":  "Thank you. (Igbo)",
+                      "lang":  "ig",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/daal%E1%BB%A5"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chelụ!",
+                      "meaning":  "Wait! Hold on! (Igbo)",
+                      "lang":  "ig",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/chel%E1%BB%A5"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gbam!",
+                      "meaning":  "Exactly! Spot on! (Igbo)",
+                      "lang":  "ig",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gbam"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Nnọọ.",
+                      "meaning":  "Welcome. (Igbo)",
+                      "lang":  "ig",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/nn%E1%BB%8D%E1%BB%8D"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ụtụtụ ọma.",
+                      "meaning":  "Good morning. (Igbo)",
+                      "lang":  "ig",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/%E1%BB%A5t%E1%BB%A5t%E1%BB%A5_%E1%BB%8Dma"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Komẹsia.",
+                      "meaning":  "Goodbye. (Igbo)",
+                      "lang":  "ig",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/kom%E1%BA%B9sia"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ndewoo.",
+                      "meaning":  "A versatile greeting for any time of day: hello, welcome, and even thanks. (Igbo)",
+                      "lang":  "ig",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Igbo_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Kèdú.",
+                      "meaning":  "Hello, said informally. (Igbo)",
+                      "lang":  "ig",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Igbo_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Mgbede Ọma.",
+                      "meaning":  "Good evening. (Igbo)",
+                      "lang":  "ig",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Igbo_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Kà chí foo.",
+                      "meaning":  "Good night. (Igbo)",
+                      "lang":  "ig",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Igbo_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Kà ọ bọọ.",
+                      "meaning":  "The reply when someone wishes you good night. (Igbo)",
+                      "lang":  "ig",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Igbo_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ka ọ dị.",
+                      "meaning":  "Bye, see you later. (Igbo)",
+                      "lang":  "ig",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Igbo_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Dǎlụ́nụ̀.",
+                      "meaning":  "A greeting for a group; literally, thank you all. (Igbo)",
+                      "lang":  "ig",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Igbo_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Adị m mma.",
+                      "meaning":  "I am fine. (Igbo)",
+                      "lang":  "ig",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Igbo_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ọ dị mma.",
+                      "meaning":  "OK. (Igbo)",
+                      "lang":  "ig",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Igbo_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ńsògbú adịghị.",
+                      "meaning":  "No problem. (Igbo)",
+                      "lang":  "ig",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Igbo_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kpọghachi m.",
+                      "meaning":  "Call me back. (Igbo)",
+                      "lang":  "ig",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Igbo_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Agụụ na-agụ m.",
+                      "meaning":  "I am hungry. (Igbo)",
+                      "lang":  "ig",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Igbo_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Óbì ụ̀tọ́ na-eme m.",
+                      "meaning":  "I am happy. (Igbo)",
+                      "lang":  "ig",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Igbo_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kedụ ebe Ị na-aga?",
+                      "meaning":  "Where are you going? (Igbo)",
+                      "lang":  "ig",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Igbo_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "How far?",
+                      "meaning":  "Hello, said informally. (Nigerian Pidgin)",
+                      "lang":  "pcm",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Nigerian_Pidgin_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "How yu dey?",
+                      "meaning":  "How are you? (Nigerian Pidgin)",
+                      "lang":  "pcm",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Nigerian_Pidgin_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "I dey fine, tank yu.",
+                      "meaning":  "Fine, thank you. (Nigerian Pidgin)",
+                      "lang":  "pcm",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Nigerian_Pidgin_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Yu dey welkom o.",
+                      "meaning":  "You're welcome. (Nigerian Pidgin)",
+                      "lang":  "pcm",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Nigerian_Pidgin_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "No vex for me.",
+                      "meaning":  "I'm sorry. (Nigerian Pidgin)",
+                      "lang":  "pcm",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Nigerian_Pidgin_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Til tumoro.",
+                      "meaning":  "Good night, before going to sleep. (Nigerian Pidgin)",
+                      "lang":  "pcm",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Nigerian_Pidgin_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dey put eye!",
+                      "meaning":  "Look out! (Nigerian Pidgin)",
+                      "lang":  "pcm",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Nigerian_Pidgin_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "How now?",
+                      "meaning":  "Hello. (Nigerian Pidgin)",
+                      "lang":  "pcm",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/how_now"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Na wá o!",
+                      "meaning":  "A catch-all expression of surprise, amazement, disappointment or frustration. (Nigerian Pidgin)",
+                      "lang":  "pcm",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/na_wa_o"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Abeg.",
+                      "meaning":  "Please. (Nigerian Pidgin)",
+                      "lang":  "pcm",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/abeg"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Oshey!",
+                      "meaning":  "Wow! Yay! (Nigerian Pidgin)",
+                      "lang":  "pcm",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/oshey"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Small-small.",
+                      "meaning":  "Little by little; gently. (Nigerian Pidgin)",
+                      "lang":  "pcm",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/small-small"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Make we commot go house.",
+                      "meaning":  "Let's leave and go home. (Nigerian Pidgin)",
+                      "lang":  "pcm",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/commot"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Wen di gbedu dey enta bodi.",
+                      "meaning":  "When the beat takes over. (Nigerian Pidgin)",
+                      "lang":  "pcm",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gbedu"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ogbonge.",
+                      "meaning":  "Great, amazing. (Nigerian Pidgin)",
+                      "lang":  "pcm",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ogbonge"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "More grease to your elbow!",
+                      "meaning":  "More power to your elbow. (Nigerian English)",
+                      "lang":  "en-NG",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/more_grease_to_your_elbow"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Haba!",
+                      "meaning":  "You can't be serious! No way! (Nigerian English)",
+                      "lang":  "en-NG",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/haba"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Wahala.",
+                      "meaning":  "Trouble, a problem. (Nigerian English)",
+                      "lang":  "en-NG",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/wahala"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ember months.",
+                      "meaning":  "The last four months of the year: September, October, November and December. (Nigerian English)",
+                      "lang":  "en-NG",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/ember_months"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Detty December.",
+                      "meaning":  "The festive season, from December until after the new year or early January. (Nigerian English)",
+                      "lang":  "en-NG",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Detty_December"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Small chops.",
+                      "meaning":  "Snacks or canapés. (Nigerian English)",
+                      "lang":  "en-NG",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/small_chops"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mama put.",
+                      "meaning":  "A stall selling Nigerian street food. (Nigerian English)",
+                      "lang":  "en-NG",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/mama_put"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Go-slow.",
+                      "meaning":  "Any slow, ponderous business, such as a traffic jam. (Nigerian English)",
+                      "lang":  "en-NG",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/go-slow"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "IJGB.",
+                      "meaning":  "Short for \"I just got back\": a Nigerian from the diaspora who has just returned to the country. (Nigerian English)",
+                      "lang":  "en-NG",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/IJGB"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Yepa!",
+                      "meaning":  "Yikes! Oh no! (Nigerian English)",
+                      "lang":  "en-NG",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/yepa"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gist.",
+                      "meaning":  "Gossip. (Nigerian English)",
+                      "lang":  "en-NG",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/gist"
                   }
               ],
     "facts":  [
@@ -163,7 +1115,7 @@
                       "source":  "https://en.wikipedia.org/wiki/Yoruba_culture"
                   },
                   {
-                      "text":  "At weddings and parties, guests \u0027spray\u0027 money, letting banknotes rain down on the celebrants.",
+                      "text":  "At weddings and parties, guests 'spray' money, letting banknotes rain down on the celebrants.",
                       "source":  "https://en.wikipedia.org/wiki/Yoruba_culture"
                   },
                   {
@@ -177,6 +1129,182 @@
                   {
                       "text":  "Honey features in Yoruba naming ceremonies as a wish for a sweet life.",
                       "source":  "https://en.wikipedia.org/wiki/Yoruba_culture"
+                  },
+                  {
+                      "text":  "Jollof rice matters so much in West Africa that there is a common saying: \"A party without jollof is just a meeting.\"",
+                      "source":  "https://en.wikipedia.org/wiki/Jollof_rice"
+                  },
+                  {
+                      "text":  "Party jollof is traditionally cooked outdoors over a wood fire, giving it a smoky flavor and a crusty layer at the bottom of the pot.",
+                      "source":  "https://en.wikipedia.org/wiki/Jollof_rice"
+                  },
+                  {
+                      "text":  "The Igbo-language film Living in Bondage, from 1992, is often credited with kick-starting the modern Nollywood era.",
+                      "source":  "https://en.wikipedia.org/wiki/Nollywood"
+                  },
+                  {
+                      "text":  "Nigeria is the world's leading yam grower: in 2020 it produced 67% of the global total.",
+                      "source":  "https://en.wikipedia.org/wiki/Yam_(vegetable)"
+                  },
+                  {
+                      "text":  "At the Argungu Fishing Festival, thousands of men leap into the river at the sound of a gunshot and have one hour to catch the largest fish.",
+                      "source":  "https://en.wikipedia.org/wiki/Argungu_Fishing_Festival"
+                  },
+                  {
+                      "text":  "The winning catch at the 2005 Argungu Fishing Festival weighed 75 kg, and it took four men to lift it onto the scales.",
+                      "source":  "https://en.wikipedia.org/wiki/Argungu_Fishing_Festival"
+                  },
+                  {
+                      "text":  "At a northern Nigerian durbar, horsemen charge at full speed towards the emir, then stop abruptly in front of him and wave a sword or flag.",
+                      "source":  "https://en.wikipedia.org/wiki/Durbar_festival"
+                  },
+                  {
+                      "text":  "Suya, the skewered grilled meat, gets its kick from yaji, a Hausa spice mix of dried chili, ginger, onion, salt and ground peanut cake.",
+                      "source":  "https://en.wikipedia.org/wiki/Suya"
+                  },
+                  {
+                      "text":  "The Nok culture, known for its ancient terracotta sculptures, is named after the village where they were first discovered in 1928.",
+                      "source":  "https://en.wikipedia.org/wiki/Nok_culture"
+                  },
+                  {
+                      "text":  "Guinness World Records has described the linear earthworks of Benin as the longest of the pre-mechanical era.",
+                      "source":  "https://en.wikipedia.org/wiki/Benin_Moat"
+                  },
+                  {
+                      "text":  "The Osun-Osogbo Sacred Grove is among the last of the sacred forests that once stood at the edges of most Yoruba cities.",
+                      "source":  "https://en.wikipedia.org/wiki/Osun-Osogbo"
+                  },
+                  {
+                      "text":  "Olumo Rock sits in the heart of Abeokuta, a city whose Yoruba name means \"Under the rock\".",
+                      "source":  "https://en.wikipedia.org/wiki/Olumo_Rock"
+                  },
+                  {
+                      "text":  "Lagos's Third Mainland Bridge was the longest bridge in Africa until 1996, when a bridge in Cairo overtook it.",
+                      "source":  "https://en.wikipedia.org/wiki/Third_Mainland_Bridge"
+                  },
+                  {
+                      "text":  "About a third of Makoko, a waterside community in Lagos, is built on stilts along the lagoon.",
+                      "source":  "https://en.wikipedia.org/wiki/Makoko"
+                  },
+                  {
+                      "text":  "The talking drum can mimic the tone and rhythm of human speech. Players change its pitch by squeezing the cords between arm and body.",
+                      "source":  "https://en.wikipedia.org/wiki/Talking_drum"
+                  },
+                  {
+                      "text":  "The udu drum began as a simple water jug with an extra hole, played by Igbo women for ceremonies.",
+                      "source":  "https://en.wikipedia.org/wiki/Udu"
+                  },
+                  {
+                      "text":  "In 1986, Nigerian writer Wole Soyinka became the first African to win the Nobel Prize in Literature.",
+                      "source":  "https://en.wikipedia.org/wiki/Wole_Soyinka"
+                  },
+                  {
+                      "text":  "Chinua Achebe's novel Things Fall Apart has been translated into more than 50 languages.",
+                      "source":  "https://en.wikipedia.org/wiki/Things_Fall_Apart"
+                  },
+                  {
+                      "text":  "So many twins are born around the town of Igbo-Ora that it is nicknamed the \"Twin Capital of the World\".",
+                      "source":  "https://en.wikipedia.org/wiki/Igbo-Ora"
+                  },
+                  {
+                      "text":  "At Ikogosi, a warm spring and a cold spring flow side by side and then meet, each keeping its own temperature.",
+                      "source":  "https://en.wikipedia.org/wiki/Ikogosi_Warm_Springs"
+                  },
+                  {
+                      "text":  "Igbo women have traditionally used plant dyes to draw uli designs on people, and painted uli murals on walls in black, white, yellow and red.",
+                      "source":  "https://en.wikipedia.org/wiki/Uli_(design)"
+                  },
+                  {
+                      "text":  "The Dufuna canoe is the oldest known boat in Africa and the second-oldest in the world. It has been dated to more than 6000 BCE.",
+                      "source":  "https://en.wikipedia.org/wiki/Dufuna_canoe"
+                  },
+                  {
+                      "text":  "Africa's first television station was in the city of Ibadan.",
+                      "source":  "https://en.wikipedia.org/wiki/Ibadan"
+                  },
+                  {
+                      "text":  "Nigeria's Cocoa House was the first skyscraper in West Africa, and the tallest building in Nigeria from 1965 to 1979.",
+                      "source":  "https://en.wikipedia.org/wiki/Cocoa_House"
+                  },
+                  {
+                      "text":  "The name of Nigeria's currency, the naira, was coined by Obafemi Awolowo from the word \"Nigeria\".",
+                      "source":  "https://en.wikipedia.org/wiki/Nigerian_naira"
+                  },
+                  {
+                      "text":  "Motorcycle taxis are nicknamed okada after an airline, Okada Air, because they can weave through Lagos traffic and get passengers there quickly.",
+                      "source":  "https://en.wikipedia.org/wiki/Okada_(motorcycle_taxi)"
+                  },
+                  {
+                      "text":  "Among the Igbo, presenting kola nuts to guests is a traditional sign of good will.",
+                      "source":  "https://en.wikipedia.org/wiki/Kola_nut"
+                  },
+                  {
+                      "text":  "Long jumper Chioma Ajunwa won gold at the 1996 Olympics with her very first jump of the final, a leap of 7.12 meters.",
+                      "source":  "https://en.wikipedia.org/wiki/Chioma_Ajunwa"
+                  },
+                  {
+                      "text":  "Nigeria's bobsled team, founded by Seun Adigun, was the first African team to compete in bobsled at the Winter Olympics.",
+                      "source":  "https://en.wikipedia.org/wiki/Seun_Adigun"
+                  },
+                  {
+                      "text":  "The traditional Igbo calendar has 13 months in a year, 7 weeks in a month and just 4 days in a week, each named after a market day.",
+                      "source":  "https://en.wikipedia.org/wiki/Igbo_calendar"
+                  },
+                  {
+                      "text":  "Yoruba counts in twenties: the word for 60, ọgọ́ta, literally means \"three twenties\".",
+                      "source":  "https://en.wikipedia.org/wiki/Yoruba_numerals"
+                  },
+                  {
+                      "text":  "Akara, the Yoruba bean fritter, is the ancestor of acarajé, a traditional food of Brazil's Bahia state.",
+                      "source":  "https://en.wikipedia.org/wiki/Akara"
+                  },
+                  {
+                      "text":  "Basketball great Hakeem Olajuwon said his famous Dream Shake was really one of his soccer moves, adapted for the court.",
+                      "source":  "https://en.wikipedia.org/wiki/Hakeem_Olajuwon"
+                  },
+                  {
+                      "text":  "Wellington Jighere won the 2015 World Scrabble Championship, a first for an African nation. He first played on a cardboard version his brother made.",
+                      "source":  "https://en.wikipedia.org/wiki/Wellington_Jighere"
+                  },
+                  {
+                      "text":  "Chess player Tunde Onakoya set out to play for 58 hours to break the marathon record, then carried on to a full 60.",
+                      "source":  "https://en.wikipedia.org/wiki/Tunde_Onakoya"
+                  },
+                  {
+                      "text":  "The celebrated potter Ladi Kwali appears on the back of the 20 naira note.",
+                      "source":  "https://en.wikipedia.org/wiki/Ladi_Kwali"
+                  },
+                  {
+                      "text":  "Kwagh-hir is a kind of Nigerian theatre that blends puppets, masquerade, poetry, music and dance to tell moral stories.",
+                      "source":  "https://en.wikipedia.org/wiki/Kwagh-Hir"
+                  },
+                  {
+                      "text":  "Agege bread, a Nigerian favorite, was introduced by Amos Shackleford, a Jamaican who had moved to Lagos.",
+                      "source":  "https://en.wikipedia.org/wiki/Agege_bread"
+                  },
+                  {
+                      "text":  "Visitors to the Ogbunike Caves must take off their shoes before going in, as tradition requires.",
+                      "source":  "https://en.wikipedia.org/wiki/Ogbunike_Caves"
+                  },
+                  {
+                      "text":  "More than 520 native languages are spoken in Nigeria.",
+                      "source":  "https://en.wikipedia.org/wiki/Languages_of_Nigeria"
+                  },
+                  {
+                      "text":  "Flora Nwapa was the first African woman novelist to be published in English in Britain.",
+                      "source":  "https://en.wikipedia.org/wiki/Flora_Nwapa"
+                  },
+                  {
+                      "text":  "Nigerian artist Ben Enwonwu painted three versions of his portrait Tutu. All of them were lost until a discovery in 2017.",
+                      "source":  "https://en.wikipedia.org/wiki/Tutu_(painting)"
+                  },
+                  {
+                      "text":  "Three populations of Sclater's guenon, also called the Nigerian monkey, are protected by local people who consider them sacred.",
+                      "source":  "https://en.wikipedia.org/wiki/Sclater's_guenon"
+                  },
+                  {
+                      "text":  "The ancient bronzes of Igbo-Ukwu came to light in 1938, when a villager named Isaiah Anozie found them while digging beside his home.",
+                      "source":  "https://en.wikipedia.org/wiki/Igbo-Ukwu"
                   }
               ]
 }
