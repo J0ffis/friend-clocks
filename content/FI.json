@@ -1,0 +1,1414 @@
+{
+    "items":  [
+                  {
+                      "type":  "saying",
+                      "original":  "Aamu kuluu aatellessa, päivä päätä käännellessä.",
+                      "meaning":  "The morning goes in thinking, the day in turning your head; act instead of only pondering.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Aamulla kultaa, päivällä hopeaa, illalla multaa.",
+                      "meaning":  "Gold in the morning, silver at midday, soil in the evening; early hours are the most valuable.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ahkeruus kovan onnen voittaa.",
+                      "meaning":  "Hard work beats bad luck.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Aina ei voi voittaa, ei edes joka kerta.",
+                      "meaning":  "You can't always win, not even every time.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Aivot avaavat ovia.",
+                      "meaning":  "Brains open doors.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Arvio on valheen veli.",
+                      "meaning":  "A guess is the brother of a lie.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Auringonpaisteessa pöly näkyy.",
+                      "meaning":  "Sunshine shows up the dust.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ei auta itku markkinoilla.",
+                      "meaning":  "Crying doesn't help at the market; you just have to cope.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ei Amerikassakaan kultaa lapiolla luoda.",
+                      "meaning":  "Even in America, gold isn't shovelled up; there are no easy riches.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ei elämään vuosia vaan vuosiin elämää.",
+                      "meaning":  "Not years to life, but life to years.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ei haukku haavaa tee.",
+                      "meaning":  "Barking makes no wound; harsh words can be shrugged off.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ei kaikki ole kultaa mikä kiiltää eikä kaikki ole hopeata mikä hohtaa.",
+                      "meaning":  "All that glitters is not gold, and not all that gleams is silver.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ei kannata mennä merta edemmäs kalaan.",
+                      "meaning":  "No need to go past the sea to fish; don't look far for what is close by.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ei kukko käskien laula.",
+                      "meaning":  "A rooster doesn't crow on command.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ei omena kauas puusta putoa.",
+                      "meaning":  "The apple doesn't fall far from the tree.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ei savua ilman tulta.",
+                      "meaning":  "There is no smoke without fire.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ei vahinko tule kello kaulassa.",
+                      "meaning":  "An accident doesn't arrive wearing a bell; it comes without warning.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ei vanha koira valetta hauku.",
+                      "meaning":  "An old dog doesn't bark lies; listen to experience.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ei vara venettä kaada.",
+                      "meaning":  "Caution never capsizes a boat; better safe than sorry.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ei vesi haavaa tee.",
+                      "meaning":  "Water leaves no wound; a bit of water won't hurt you.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ei yksi mies maailmaa kaada.",
+                      "meaning":  "One person can't topple the world.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ei yksi pääsky kesää tee.",
+                      "meaning":  "One swallow does not make a summer.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Eivät vuodet ole veljeksiä.",
+                      "meaning":  "Years are not brothers; no two years are alike.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Helposti saatu on helposti menetetty.",
+                      "meaning":  "Easy come, easy go.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Hiljaa hyvä tulee.",
+                      "meaning":  "Good things come slowly.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Hiljaisuus kuuluu paremmin kuin huuto.",
+                      "meaning":  "Silence is heard better than shouting.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Huumorin kukka on kaunein kukka.",
+                      "meaning":  "The flower of humour is the most beautiful flower.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Iloinen sydän saa iloiset ystävät.",
+                      "meaning":  "A cheerful heart finds cheerful friends.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Joka kuuseen kurkottaa, se katajaan kapsahtaa.",
+                      "meaning":  "Reach for the spruce and you may land in the juniper; don't overreach.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Joka paljon lupaa, se vähän antaa.",
+                      "meaning":  "Whoever promises much gives little.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kaikki tiet Turkuun vie.",
+                      "meaning":  "All roads lead to Turku.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kaveria ei jätetä!",
+                      "meaning":  "You don't leave a friend behind!",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kellä on maltti, sillä on valtti.",
+                      "meaning":  "Whoever has patience holds the trump card.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kevät on toivoa täynnä.",
+                      "meaning":  "Spring is full of hope.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kesäsade kaunistaa.",
+                      "meaning":  "Summer rain makes things beautiful.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kukat ovat hyviä kuuntelijoita.",
+                      "meaning":  "Flowers are good listeners.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kuu on torpparin aurinko.",
+                      "meaning":  "The moon is the crofter's sun.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kyllä vesi reiän löytää.",
+                      "meaning":  "Water will always find a hole; things find their way.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Oma kehu haisee.",
+                      "meaning":  "Self-praise stinks.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Oma maa mansikka, muu maa mustikka.",
+                      "meaning":  "Your own land is a strawberry, other lands a blueberry; there's no place like home.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Meri ottaa ja meri antaa.",
+                      "meaning":  "The sea takes and the sea gives.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Lyhyeltä virsi kaunis.",
+                      "meaning":  "A hymn is beautiful when short; keep it brief.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kolme on kovaa miestä: tuli, rauta ja vesi.",
+                      "meaning":  "There are three tough ones: fire, iron and water.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Niin metsä vastaa kuin sinne huudetaan.",
+                      "meaning":  "The forest answers the way you shout into it; you get back what you give.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kaksi suuta puhuu enemmän pahaa kuin yksi.",
+                      "meaning":  "Two mouths speak more ill than one.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Oma apu, paras apu.",
+                      "meaning":  "Self-help is the best help.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Maassa maan tavalla.",
+                      "meaning":  "In a country, follow its customs.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Maasta matalakin ponnistaa.",
+                      "meaning":  "Even the lowly can spring up from the ground.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nälkä on hyvä kokki.",
+                      "meaning":  "Hunger is a good cook.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Parempi karvas totuus kuin makea valhe.",
+                      "meaning":  "Better a bitter truth than a sweet lie.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Parempi yksi sana kuin yhdeksän.",
+                      "meaning":  "Better one word than nine.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Sanottu sana hopeaa, sanomaton kultaa.",
+                      "meaning":  "A spoken word is silver, an unspoken one gold.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Onnea ei saa ostamalla.",
+                      "meaning":  "Happiness cannot be bought.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Onni on hukkaantunut jalokivi, jota muisti hioo.",
+                      "meaning":  "Happiness is a lost gem that memory keeps polishing.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Rakkaus rumuuden peittää.",
+                      "meaning":  "Love covers up ugliness.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Rakkaus ei ruostu.",
+                      "meaning":  "Love does not rust.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Sitä niittää mitä kylvää.",
+                      "meaning":  "You reap what you sow.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Vahinkosta viisaaksi tullaan.",
+                      "meaning":  "Mishaps make us wiser.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Parempi lainata kahta korvaa kuin yhtä kieltä.",
+                      "meaning":  "Better to lend two ears than one tongue.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Pidä mieli kirkkaana ja paita puhtaana!",
+                      "meaning":  "Keep your mind clear and your shirt clean!",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Rohkeutta ei voi oppia.",
+                      "meaning":  "Courage can't be learned.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Suola ruoan kunnia.",
+                      "meaning":  "Salt is the glory of food.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Sauna köyhän apteeki.",
+                      "meaning":  "The sauna is the poor person's pharmacy.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Vaihtelu virkistää.",
+                      "meaning":  "Variety refreshes.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tyhmäkin näyttää viisaalta, kun ei puhu.",
+                      "meaning":  "Even a fool seems wise while silent.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tyhjät tynnyrit kovemmin kolisee.",
+                      "meaning":  "Empty barrels rattle the loudest.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Pihlaja ei kanna kahta taakkaa.",
+                      "meaning":  "The rowan doesn't bear two burdens (heavy berries, or heavy snow, not both).",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Työ tekijäänsä neuvoo.",
+                      "meaning":  "The work teaches the worker.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tyvestä puuhun noustaan.",
+                      "meaning":  "You climb a tree from the base; start with the basics.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Silmistä sielu paistaa.",
+                      "meaning":  "The soul shines through the eyes.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Suu valehtelee, silmät puhuvat totta.",
+                      "meaning":  "The mouth may lie, but the eyes tell the truth.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Älä laita kaikkia munia samaan koriin!",
+                      "meaning":  "Don't put all your eggs in one basket!",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Älä pelkää pimeää ulkona. Pelkää pimeää sisälläsi.",
+                      "meaning":  "Don't fear the dark outside; fear the dark within.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Finnish_proverbs"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "(Hyvää) päivää",
+                      "meaning":  "Good day",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Moi",
+                      "meaning":  "Hi (informal)",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hei",
+                      "meaning":  "Hello (informal)",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Terve",
+                      "meaning":  "Hello (informal)",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Mitä kuuluu?",
+                      "meaning":  "How are you?",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Kiitos, hyvää",
+                      "meaning":  "Fine, thank you",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hauska tavata",
+                      "meaning":  "Nice to meet you",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Näkemiin",
+                      "meaning":  "Goodbye",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hei hei",
+                      "meaning":  "Bye-bye",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Moi moi",
+                      "meaning":  "Bye (informal)",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "(Hyvää) huomenta",
+                      "meaning":  "Good morning",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "(Hyvää) iltaa",
+                      "meaning":  "Good evening",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hyvää yötä",
+                      "meaning":  "Good night",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mikä sinun nimesi on?",
+                      "meaning":  "What is your name?",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kiitos",
+                      "meaning":  "Thank you",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ole hyvä",
+                      "meaning":  "You're welcome",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ei kestä",
+                      "meaning":  "No problem, you're welcome",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kyllä",
+                      "meaning":  "Yes",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Joo",
+                      "meaning":  "Yeah",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ei",
+                      "meaning":  "No",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Anteeksi",
+                      "meaning":  "Excuse me; sorry",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "En puhu suomea",
+                      "meaning":  "I don't speak Finnish",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Puhutko englantia?",
+                      "meaning":  "Do you speak English?",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Apua!",
+                      "meaning":  "Help!",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Varo!",
+                      "meaning":  "Look out!",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "En ymmärrä",
+                      "meaning":  "I don't understand",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Missä on vessa?",
+                      "meaning":  "Where is the toilet?",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Minne tämä juna/bussi menee?",
+                      "meaning":  "Where does this train/bus go?",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Voitko näyttää kartalla?",
+                      "meaning":  "Can you show me on the map?",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Käänny vasemmalle.",
+                      "meaning":  "Turn left.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Käänny oikealle.",
+                      "meaning":  "Turn right.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pöytä yhdelle/kahdelle kiitos.",
+                      "meaning":  "A table for one/two, please.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Saisinko ruokalistan?",
+                      "meaning":  "May I see the menu?",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Voinko nähdä keittiön?",
+                      "meaning":  "May I see the kitchen?",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Onko teillä paikallisia erikoisuuksia?",
+                      "meaning":  "Do you have any local specialities?",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Olen kasvissyöjä.",
+                      "meaning":  "I'm a vegetarian.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "En syö sianlihaa.",
+                      "meaning":  "I don't eat pork.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "En syö naudanlihaa.",
+                      "meaning":  "I don't eat beef.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Anteeksi, tarjoilija?",
+                      "meaning":  "Excuse me, waiter?",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Olen valmis.",
+                      "meaning":  "I'm finished.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Se oli herkullista/hyvää.",
+                      "meaning":  "It was delicious.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Lasku, kiitos.",
+                      "meaning":  "The bill, please.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Onko teillä tätä minun koossani?",
+                      "meaning":  "Do you have this in my size?",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Paljonko tämä maksaa?",
+                      "meaning":  "How much is this?",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Se on liian kallis.",
+                      "meaning":  "That's too expensive.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hyvä, otan sen.",
+                      "meaning":  "Good, I'll take it.",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Voinko saada muovipussin?",
+                      "meaning":  "Can I have a plastic bag?",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "puoli (kaksi)",
+                      "meaning":  "half past one (literally 'half two')",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "varttia vaille (kolme)",
+                      "meaning":  "a quarter to three",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "vartin yli (neljä)",
+                      "meaning":  "a quarter past four",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "tänään",
+                      "meaning":  "today",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "eilen",
+                      "meaning":  "yesterday",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "huomenna",
+                      "meaning":  "tomorrow",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "ylihuomenna",
+                      "meaning":  "the day after tomorrow",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "toissapäivänä",
+                      "meaning":  "the day before yesterday",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "tällä viikolla",
+                      "meaning":  "this week",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "viime viikolla",
+                      "meaning":  "last week",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "ensi viikolla",
+                      "meaning":  "next week",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "sunnuntai",
+                      "meaning":  "Sunday",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "maanantai",
+                      "meaning":  "Monday",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "tiistai",
+                      "meaning":  "Tuesday",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "keskiviikko",
+                      "meaning":  "Wednesday",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "torstai",
+                      "meaning":  "Thursday",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "perjantai",
+                      "meaning":  "Friday",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "lauantai",
+                      "meaning":  "Saturday",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "tammikuu",
+                      "meaning":  "January",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "helmikuu",
+                      "meaning":  "February",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "maaliskuu",
+                      "meaning":  "March",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "huhtikuu",
+                      "meaning":  "April",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "toukokuu",
+                      "meaning":  "May",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "kesäkuu",
+                      "meaning":  "June",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "heinäkuu",
+                      "meaning":  "July",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "elokuu",
+                      "meaning":  "August",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "syyskuu",
+                      "meaning":  "September",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "lokakuu",
+                      "meaning":  "October",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "marraskuu",
+                      "meaning":  "November",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "joulukuu",
+                      "meaning":  "December",
+                      "lang":  "fi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Finnish_phrasebook"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "Finns usually bathe in the sauna without clothes, sitting on a small cloth, while mixed groups tend to wear towels or swimsuits.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Finland"
+                  },
+                  {
+                      "text":  "The sauna is treated as a calm, reflective place, so loud talk is frowned upon.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Finland"
+                  },
+                  {
+                      "text":  "At Midsummer (Juhannus), many Finns head to lakeside summer cottages.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Finland"
+                  },
+                  {
+                      "text":  "In many regions, Midsummer bonfires are lit at midnight to mark the solstice.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Finland"
+                  },
+                  {
+                      "text":  "In the Åland islands, Midsummer includes dancing around a maypole, a custom of Swedish origin.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Finland"
+                  },
+                  {
+                      "text":  "Finland's Flag Day falls on Midsummer Day.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Finland"
+                  },
+                  {
+                      "text":  "Vappu, the May Day celebration, brings parades and parties, and people wear their student graduation caps.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Finland"
+                  },
+                  {
+                      "text":  "At Easter, children dress up as little witches and swap decorated willow branches for sweets.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Finland"
+                  },
+                  {
+                      "text":  "In Finland, Joulupukki (Santa Claus) visits and presents are exchanged on Christmas Eve.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Finland"
+                  },
+                  {
+                      "text":  "Christmas Day is traditionally a quiet day at home.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Finland"
+                  },
+                  {
+                      "text":  "The summer cottage, or mökki, reflects a much-loved ideal of self-sufficiency and closeness to nature.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Finland"
+                  },
+                  {
+                      "text":  "Elias Lönnrot built the Kalevala epic from folk poetry he gathered in Finland and Karelia.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Finland"
+                  },
+                  {
+                      "text":  "The kantele, a plucked zither, traditionally accompanied rune singing in eastern Finland.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Finland"
+                  },
+                  {
+                      "text":  "The joik is a distinctive style of spiritual song in Sámi music.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Finland"
+                  },
+                  {
+                      "text":  "Tango has a devoted following in Finland, and Olavi Virta was one of its most famous singers.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Finland"
+                  },
+                  {
+                      "text":  "Mölkky, the outdoor skittle-throwing game, comes from Finland.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Finland"
+                  },
+                  {
+                      "text":  "Tove Jansson, creator of the Moomins, is one of Finland's most widely translated authors.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Finland"
+                  },
+                  {
+                      "text":  "Helsinki hosts Tuska, a large open-air heavy metal festival, every year.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Finland"
+                  },
+                  {
+                      "text":  "Finnish sauna culture was added to UNESCO's Intangible Cultural Heritage list in 2020.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_sauna"
+                  },
+                  {
+                      "text":  "There are saunas in surprising places, including Parliament House and about 1,400 metres underground in the Pyhäsalmi Mine.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_sauna"
+                  },
+                  {
+                      "text":  "Saturday is the traditional sauna day in Finland.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_sauna"
+                  },
+                  {
+                      "text":  "The English word 'sauna' was borrowed from Finnish.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_sauna"
+                  },
+                  {
+                      "text":  "Löyly is the special Finnish word for the steam that rises when water is thrown on the sauna stones.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_sauna"
+                  },
+                  {
+                      "text":  "Saunas were once used for much more than bathing, including childbirth, brewing, laundry and curing hams.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_sauna"
+                  },
+                  {
+                      "text":  "Sauna bathers may gently whisk themselves with a bundle of birch twigs, said to relax muscles and soothe mosquito bites.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_sauna"
+                  },
+                  {
+                      "text":  "A smoke sauna has no chimney and can take most of a day to heat.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_sauna"
+                  },
+                  {
+                      "text":  "Before potatoes arrived in the 18th century, the turnip was a staple of Finnish cooking.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_cuisine"
+                  },
+                  {
+                      "text":  "Finnish rye bread is unsweetened and tangy, unlike the sweeter spiced rye breads common in Sweden.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_cuisine"
+                  },
+                  {
+                      "text":  "In the famines of the 19th century, people baked 'pettuleipä', a bread stretched with the inner bark of pine trees.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_cuisine"
+                  },
+                  {
+                      "text":  "Finns are among the world's biggest coffee drinkers, at roughly 12 kg per person a year.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_cuisine"
+                  },
+                  {
+                      "text":  "Karelian stew has been chosen as Finland's national dish.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_cuisine"
+                  },
+                  {
+                      "text":  "Kotikalja is a homemade-style table drink, a small beer so weak that it is served as a soft drink.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_cuisine"
+                  },
+                  {
+                      "text":  "Sahti is a traditional Finnish ale flavoured with juniper.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_cuisine"
+                  },
+                  {
+                      "text":  "Finnish schools serve pupils a free hot lunch.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_cuisine"
+                  },
+                  {
+                      "text":  "Dinner in Finland is often eaten early, sometimes around 5 pm.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_cuisine"
+                  },
+                  {
+                      "text":  "Thanks to 'everyone's right' (jokaisenoikeus), people in Finland may walk, ski or cycle across much of the countryside, provided they do no harm.",
+                      "source":  "https://en.wikipedia.org/wiki/Freedom_to_roam"
+                  },
+                  {
+                      "text":  "Under everyone's right, you can pick wild berries and mushrooms in Finnish forests, as long as the species isn't protected.",
+                      "source":  "https://en.wikipedia.org/wiki/Freedom_to_roam"
+                  },
+                  {
+                      "text":  "Money earned from selling wild berries or mushrooms you picked yourself is tax-free in Finland.",
+                      "source":  "https://en.wikipedia.org/wiki/Freedom_to_roam"
+                  },
+                  {
+                      "text":  "The right to roam does not extend to gardens or the land right next to people's homes.",
+                      "source":  "https://en.wikipedia.org/wiki/Freedom_to_roam"
+                  },
+                  {
+                      "text":  "Campers may stay temporarily in the Finnish countryside if they keep a reasonable distance from houses.",
+                      "source":  "https://en.wikipedia.org/wiki/Freedom_to_roam"
+                  },
+                  {
+                      "text":  "Finnish is a Uralic language, so it is not related to most of its European neighbours' Indo-European tongues.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_language"
+                  },
+                  {
+                      "text":  "Finnish builds meaning by stacking suffixes onto words.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_language"
+                  },
+                  {
+                      "text":  "The first known written sample of Finnish is a sentence in a German travel journal from around 1450.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_language"
+                  },
+                  {
+                      "text":  "Mikael Agricola, a 16th-century bishop, created the first full writing system for Finnish.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_language"
+                  },
+                  {
+                      "text":  "Native Finnish words use only two fricative sounds, s and h.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_language"
+                  },
+                  {
+                      "text":  "Finnish always stresses the first syllable, and vowel and consonant length change meaning.",
+                      "source":  "https://en.wikipedia.org/wiki/Finnish_language"
+                  },
+                  {
+                      "text":  "Kalevala Day, 28 February, marks the 1835 publication of the epic's first version and also celebrates Finnish culture.",
+                      "source":  "https://en.wikipedia.org/wiki/Kalevala"
+                  },
+                  {
+                      "text":  "The composer Jean Sibelius drew on the Kalevala for several works, including Kullervo.",
+                      "source":  "https://en.wikipedia.org/wiki/Kalevala"
+                  },
+                  {
+                      "text":  "The Kalevala has been translated over 150 times into more than 60 languages.",
+                      "source":  "https://en.wikipedia.org/wiki/Kalevala"
+                  },
+                  {
+                      "text":  "The jewellery maker Kalevala Koru was founded in 1935, a century after the first Kalevala.",
+                      "source":  "https://en.wikipedia.org/wiki/Kalevala"
+                  },
+                  {
+                      "text":  "Kaleva, a village in Michigan founded by Finnish immigrants, has many streets named from the Kalevala.",
+                      "source":  "https://en.wikipedia.org/wiki/Kalevala"
+                  },
+                  {
+                      "text":  "The Finnish healthcare company Mehiläinen ('bee') is named after a healing bee in the Kalevala.",
+                      "source":  "https://en.wikipedia.org/wiki/Kalevala"
+                  }
+              ]
+}

@@ -1,0 +1,1366 @@
+{
+    "items":  [
+                  {
+                      "type":  "saying",
+                      "original":  "Dievas davė dantis, Dievas duos ir duonos.",
+                      "meaning":  "God gave teeth, God will give bread too.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Lithuanian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Drumstame vandeny bepigu žuvauti.",
+                      "meaning":  "It is easy to fish in muddy water.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Lithuanian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gera pradžia — pusė darbo.",
+                      "meaning":  "A good start is half the work.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Lithuanian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kaip šauksi, taip atsilieps.",
+                      "meaning":  "The way you call is the way you'll be answered.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Lithuanian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kaip senieji giedojo, taip jaunieji dainuoja.",
+                      "meaning":  "As the old sang, so the young sing.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Lithuanian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kam niežti, tas kasos.",
+                      "meaning":  "Whoever has the itch scratches; if the shoe fits, wear it.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Lithuanian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Katė glostoma kuprą kelia.",
+                      "meaning":  "A stroked cat arches its back.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Lithuanian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Koks tėvas, toks ir sūnus.",
+                      "meaning":  "Like father, like son.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Lithuanian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Lašas po lašo ir akmenį pratašo.",
+                      "meaning":  "Drop by drop, water carves even stone.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Lithuanian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Liga raita atjoja, pėščia išeina.",
+                      "meaning":  "Illness arrives on horseback and leaves on foot.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Lithuanian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Meška girioje, o skūrą jau rėžia.",
+                      "meaning":  "The bear is still in the forest, yet they're already cutting up its hide.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Lithuanian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mieruok tris kartus, kirpk vieną kartą.",
+                      "meaning":  "Measure three times, cut once.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Lithuanian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ne viskas auksas, kas auksu žėri.",
+                      "meaning":  "All that glitters is not gold.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Lithuanian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Obuolys nuo obels netoli krenta.",
+                      "meaning":  "The apple doesn't fall far from the apple tree.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Lithuanian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Sena meilė nerūdija.",
+                      "meaning":  "Old love does not rust.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Lithuanian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Svetimi dūmai akis graužia.",
+                      "meaning":  "Other people's smoke stings the eyes; home is best.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Lithuanian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tylėjimas - sutikimas.",
+                      "meaning":  "Silence is consent.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Lithuanian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Varna varnui akies nekirs.",
+                      "meaning":  "A crow won't peck out another crow's eye.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Lithuanian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Žuvis žuvį (gaudo ir) ryja.",
+                      "meaning":  "Fish (catch and) swallow fish; the big eat the small.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Lithuanian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Obuolys nuo obels netoli rieda",
+                      "meaning":  "The apple doesn't roll far from the tree.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://lt.wikipedia.org/wiki/Patarl%C4%97"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Pro vieną ausį įėjo, pro kitą išėjo",
+                      "meaning":  "In one ear and out the other.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://lt.wikipedia.org/wiki/Patarl%C4%97"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gudri kaip lapė",
+                      "meaning":  "As clever as a fox.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://lt.wikipedia.org/wiki/Patarl%C4%97"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Visur gerai, namie geriausia",
+                      "meaning":  "It's good everywhere, but best at home.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://old.lituanus.org/1999/99_1_04.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Devynis kartus atmatuok, tada nukirpk",
+                      "meaning":  "Measure nine times, then cut.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://old.lituanus.org/1999/99_1_04.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Be aukso apsieis, be duonos ne.",
+                      "meaning":  "You can manage without gold, but not without bread.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Lithuanian_cuisine"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Labas",
+                      "meaning":  "Hi (informal)",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sveikas",
+                      "meaning":  "Hello (to a man)",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sveika",
+                      "meaning":  "Hello (to a woman)",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Kaip gyvuojate?",
+                      "meaning":  "How are you?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ačiū, gerai.",
+                      "meaning":  "Fine, thank you.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Malonu.",
+                      "meaning":  "Pleased to meet you.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sudie",
+                      "meaning":  "Goodbye",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Iki",
+                      "meaning":  "Bye",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Labas rytas.",
+                      "meaning":  "Good morning.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Labas vakaras.",
+                      "meaning":  "Good evening.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Labos nakties",
+                      "meaning":  "Good night.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Labanaktis",
+                      "meaning":  "Good night.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Viso gero",
+                      "meaning":  "Goodbye, all the best",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://ling-app.com/blog/basic-words-and-phrases-in-lithuanian/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Iki pasimatymo",
+                      "meaning":  "See you later",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://ling-app.com/blog/basic-words-and-phrases-in-lithuanian/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sveiki atvykę!",
+                      "meaning":  "Welcome!",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://ling-app.com/blog/basic-words-and-phrases-in-lithuanian/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Kaip sekasi?",
+                      "meaning":  "How's it going?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://ling-app.com/blog/basic-words-and-phrases-in-lithuanian/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Į sveikatą!",
+                      "meaning":  "Cheers! To your health!",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://ling-app.com/blog/basic-words-and-phrases-in-lithuanian/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Koks jūsų vardas?",
+                      "meaning":  "What is your name?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mano vardas yra ______ .",
+                      "meaning":  "My name is ______.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Prašau.",
+                      "meaning":  "Please; you're welcome.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ačiū.",
+                      "meaning":  "Thank you.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Taip.",
+                      "meaning":  "Yes.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ne.",
+                      "meaning":  "No.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Atsiprašau.",
+                      "meaning":  "Excuse me.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Atleiskite.",
+                      "meaning":  "Pardon me; I'm sorry.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ar kalbate angliškai?",
+                      "meaning":  "Do you speak English?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ar kas nors čia kalba angliškai?",
+                      "meaning":  "Does anyone here speak English?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gelbėkite!",
+                      "meaning":  "Help!",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Atsargiai!",
+                      "meaning":  "Look out!",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Nesuprantu.",
+                      "meaning":  "I don't understand.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kur yra tualetas?",
+                      "meaning":  "Where is the toilet?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Atidaryta",
+                      "meaning":  "Open",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Uždaryta",
+                      "meaning":  "Closed",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Įėjimas",
+                      "meaning":  "Entrance",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Išėjimas",
+                      "meaning":  "Exit",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Stumti",
+                      "meaning":  "Push",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Traukti",
+                      "meaning":  "Pull",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kiek dabar laiko?",
+                      "meaning":  "What time is it?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "vidurdienis",
+                      "meaning":  "noon",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "vidurnaktis",
+                      "meaning":  "midnight",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "diena",
+                      "meaning":  "day",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "naktis",
+                      "meaning":  "night",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "rytas",
+                      "meaning":  "morning",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "popietė",
+                      "meaning":  "afternoon",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "šiandien",
+                      "meaning":  "today",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "šį vakarą",
+                      "meaning":  "tonight",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "vakar",
+                      "meaning":  "yesterday",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "rytoj",
+                      "meaning":  "tomorrow",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "šią savaitę",
+                      "meaning":  "this week",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "pereitą savaitę",
+                      "meaning":  "last week",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "ateinančią savaitę",
+                      "meaning":  "next week",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "pirmadienis",
+                      "meaning":  "Monday",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "antradienis",
+                      "meaning":  "Tuesday",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "trečiadienis",
+                      "meaning":  "Wednesday",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "ketvirtadienis",
+                      "meaning":  "Thursday",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "penktadienis",
+                      "meaning":  "Friday",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "šeštadienis",
+                      "meaning":  "Saturday",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "sekmadienis",
+                      "meaning":  "Sunday",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "sausis",
+                      "meaning":  "January",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "vasaris",
+                      "meaning":  "February",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "kovas",
+                      "meaning":  "March",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "balandis",
+                      "meaning":  "April",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "gegužė",
+                      "meaning":  "May",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "birželis",
+                      "meaning":  "June",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "liepa",
+                      "meaning":  "July",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "rugpjūtis",
+                      "meaning":  "August",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "rugsėjis",
+                      "meaning":  "September",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "spalis",
+                      "meaning":  "October",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "lapkritis",
+                      "meaning":  "November",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "gruodis",
+                      "meaning":  "December",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "vasara",
+                      "meaning":  "summer",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "ruduo",
+                      "meaning":  "autumn",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "žiema",
+                      "meaning":  "winter",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "pavasaris",
+                      "meaning":  "spring",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Man reikia jūsų pagalbos.",
+                      "meaning":  "I need your help.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Aš pasiklydau.",
+                      "meaning":  "I'm lost.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Aš pamečiau savo piniginę.",
+                      "meaning":  "I lost my wallet.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Man bloga.",
+                      "meaning":  "I feel sick.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ar galėčiau pasinaudoti jūsų telefonu?",
+                      "meaning":  "May I use your phone?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Stalą vienam/dviems, prašau.",
+                      "meaning":  "A table for one/two, please.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gal galėčiau gauti meniu?",
+                      "meaning":  "May I see the menu?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Aš pabaigiau.",
+                      "meaning":  "I'm finished.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Buvo labai skanu.",
+                      "meaning":  "It was very tasty.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Galite atnešti sąskaitą.",
+                      "meaning":  "Could you bring the bill?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Atsiprašau, padavėjau?",
+                      "meaning":  "Excuse me, waiter?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ar turite tai mano dydžio?",
+                      "meaning":  "Do you have this in my size?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kiek tai kainuoja?",
+                      "meaning":  "How much does this cost?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tai per brangu.",
+                      "meaning":  "That's too expensive.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gerai, aš tai paimsiu.",
+                      "meaning":  "Alright, I'll take it.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gal galėčiau gauti maišelį?",
+                      "meaning":  "Could I get a bag?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kur galiu nusipirkti bilietus?",
+                      "meaning":  "Where can I buy tickets?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Prašau vieną bilietą į ___.",
+                      "meaning":  "One ticket to ___, please.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kur važiuoja šitas traukinys/autobusas?",
+                      "meaning":  "Where does this train/bus go?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kaip nuvykti iki ___?",
+                      "meaning":  "How do I get to ___?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pasukite į kairę.",
+                      "meaning":  "Turn left.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ar galite man parodyti žemėlapyje?",
+                      "meaning":  "Can you show me on the map?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ar turite laisvų kambarių?",
+                      "meaning":  "Do you have any rooms free?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ar galėčiau pirmiau pamatyti kambarį?",
+                      "meaning":  "May I see the room first?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ar turite ką nors tylesnio?",
+                      "meaning":  "Do you have anything quieter?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ar turite seifą?",
+                      "meaning":  "Do you have a safe?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ar pusryčiai/vakarienė įskaičiuoti?",
+                      "meaning":  "Is breakfast/supper included?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kelintą valandą pusryčiai/vakarienė?",
+                      "meaning":  "What time is breakfast/supper?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Aš noriu išsiregistruoti",
+                      "meaning":  "I want to check out.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ar priimate kreditines korteles?",
+                      "meaning":  "Do you take credit cards?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Koks valiutos keitimo kursas?",
+                      "meaning":  "What is the exchange rate?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kur yra pinigų išėmimo automatas?",
+                      "meaning":  "Where is the ATM?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ar turite kokių nors užkandžių?",
+                      "meaning":  "Do you have any snacks?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Prašau dar vieną",
+                      "meaning":  "One more, please.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "vanduo",
+                      "meaning":  "water",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "apelsinų sultys",
+                      "meaning":  "orange juice",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Noriu išnuomoti mašiną.",
+                      "meaning":  "I want to rent a car.",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gerai",
+                      "meaning":  "Okay",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://ling-app.com/blog/basic-words-and-phrases-in-lithuanian/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gal",
+                      "meaning":  "Maybe",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://ling-app.com/blog/basic-words-and-phrases-in-lithuanian/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Aš esu",
+                      "meaning":  "I am",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://ling-app.com/blog/basic-words-and-phrases-in-lithuanian/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Man viskas gerai",
+                      "meaning":  "I'm fine",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://ling-app.com/blog/basic-words-and-phrases-in-lithuanian/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "kairė",
+                      "meaning":  "left",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://ling-app.com/blog/basic-words-and-phrases-in-lithuanian/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "dešinė",
+                      "meaning":  "right",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://ling-app.com/blog/basic-words-and-phrases-in-lithuanian/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "tiesiai",
+                      "meaning":  "straight ahead",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://ling-app.com/blog/basic-words-and-phrases-in-lithuanian/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ar turite firminių patiekalų?",
+                      "meaning":  "Is there a house speciality?",
+                      "lang":  "lt",
+                      "roman":  "",
+                      "source":  "https://ling-app.com/blog/basic-words-and-phrases-in-lithuanian/"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "Lithuanian is often described as the living language that has preserved the most features of ancient Proto-Indo-European.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Lithuania"
+                  },
+                  {
+                      "text":  "Lithuania is traditionally divided into ethnographic regions, including Dzūkija, Žemaitija, Aukštaitija and Suvalkija.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Lithuania"
+                  },
+                  {
+                      "text":  "Vilnius University, founded in 1579, is the oldest university in Lithuania.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Lithuania"
+                  },
+                  {
+                      "text":  "Lithuanian cooking suits a cool, damp climate, leaning on barley, rye, potatoes, beets, berries and dairy.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Lithuania"
+                  },
+                  {
+                      "text":  "German influence helped bring kugelis (potato pudding) and šakotis (a tree-shaped cake) to Lithuanian tables.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Lithuania"
+                  },
+                  {
+                      "text":  "Kibinai pastries, linked to the Karaite community, are a popular treat in Lithuania.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Lithuania"
+                  },
+                  {
+                      "text":  "Sutartinės, multi-part folk songs from Aukštaitija, are on UNESCO's intangible heritage list.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Lithuania"
+                  },
+                  {
+                      "text":  "The kanklės, a plucked zither, is a key folk instrument whose string count and playing style vary by region.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Lithuania"
+                  },
+                  {
+                      "text":  "One unusual traditional instrument, the pūslinė, is a musical bow with a pig's bladder full of dried peas.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Lithuania"
+                  },
+                  {
+                      "text":  "The Amber Museum in Palanga holds about 28,000 pieces of amber, many containing trapped insects or plants.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Lithuania"
+                  },
+                  {
+                      "text":  "The first printed Lithuanian book was a catechism by Martynas Mažvydas, published in 1547.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Lithuania"
+                  },
+                  {
+                      "text":  "The painter and composer M. K. Čiurlionis has an asteroid named in his honour.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Lithuania"
+                  },
+                  {
+                      "text":  "Rye bread was traditionally eaten at breakfast, lunch and dinner.",
+                      "source":  "https://en.wikipedia.org/wiki/Lithuanian_cuisine"
+                  },
+                  {
+                      "text":  "Many traditional Lithuanian rye loaves are baked on leaves of sweet flag.",
+                      "source":  "https://en.wikipedia.org/wiki/Lithuanian_cuisine"
+                  },
+                  {
+                      "text":  "Households traditionally kept their own sourdough starter, called raugas, which carried symbolic meaning for the home.",
+                      "source":  "https://en.wikipedia.org/wiki/Lithuanian_cuisine"
+                  },
+                  {
+                      "text":  "The Roman historian Tacitus praised the ancient Baltic peoples for their diligence in growing grain.",
+                      "source":  "https://en.wikipedia.org/wiki/Lithuanian_cuisine"
+                  },
+                  {
+                      "text":  "Bona Sforza, a Grand Duchess of Lithuania, is credited with introducing the fork and Italian foods such as olives.",
+                      "source":  "https://en.wikipedia.org/wiki/Lithuanian_cuisine"
+                  },
+                  {
+                      "text":  "Potatoes were grown in Lithuania in the 17th century but only became common in the 18th.",
+                      "source":  "https://en.wikipedia.org/wiki/Lithuanian_cuisine"
+                  },
+                  {
+                      "text":  "Cepelinai, big stuffed potato dumplings, are named for their resemblance to zeppelin airships.",
+                      "source":  "https://en.wikipedia.org/wiki/Lithuanian_cuisine"
+                  },
+                  {
+                      "text":  "Šaltibarščiai is a bright pink cold beet soup made with kefir or sour milk.",
+                      "source":  "https://en.wikipedia.org/wiki/Lithuanian_cuisine"
+                  },
+                  {
+                      "text":  "An older version of the cold soup šaltibarščiai was white and had no beets at all.",
+                      "source":  "https://en.wikipedia.org/wiki/Lithuanian_cuisine"
+                  },
+                  {
+                      "text":  "Sour cream accompanies an enormous range of Lithuanian dishes, from meat and fish to pancakes and desserts.",
+                      "source":  "https://en.wikipedia.org/wiki/Lithuanian_cuisine"
+                  },
+                  {
+                      "text":  "Skilandis is a traditional sausage stuffed into pork stomach and smoked for weeks.",
+                      "source":  "https://en.wikipedia.org/wiki/Lithuanian_cuisine"
+                  },
+                  {
+                      "text":  "Because it is so conservative, Lithuanian helps linguists reconstruct the ancestor of the Indo-European languages.",
+                      "source":  "https://en.wikipedia.org/wiki/Lithuanian_language"
+                  },
+                  {
+                      "text":  "The linguist Antoine Meillet suggested that anyone wanting to hear how early Indo-Europeans spoke should listen to a Lithuanian farmer.",
+                      "source":  "https://en.wikipedia.org/wiki/Lithuanian_language"
+                  },
+                  {
+                      "text":  "The oldest known Lithuanian texts date from only around 1500, despite how archaic the language is.",
+                      "source":  "https://en.wikipedia.org/wiki/Lithuanian_language"
+                  },
+                  {
+                      "text":  "Lithuanian and Latvian are close relatives, but their speakers generally can't understand each other.",
+                      "source":  "https://en.wikipedia.org/wiki/Lithuanian_language"
+                  },
+                  {
+                      "text":  "The Lithuanian word for wolf, vilkas, shares a root with the Polish wilk.",
+                      "source":  "https://en.wikipedia.org/wiki/Lithuanian_language"
+                  },
+                  {
+                      "text":  "The oldest surviving Lithuanian text is an early 16th-century translation of prayers.",
+                      "source":  "https://en.wikipedia.org/wiki/Lithuanian_language"
+                  },
+                  {
+                      "text":  "Standard written Lithuanian was largely shaped by Jonas Jablonskis, based on the western Aukštaitian dialect.",
+                      "source":  "https://en.wikipedia.org/wiki/Lithuanian_language"
+                  },
+                  {
+                      "text":  "Kūčios, Lithuania's Christmas Eve supper, blends Christian and older pagan customs.",
+                      "source":  "https://en.wikipedia.org/wiki/K%C5%AB%C4%8Dios"
+                  },
+                  {
+                      "text":  "At Kūčios, families may set a place and light a candle for a loved one who has died or cannot be there.",
+                      "source":  "https://en.wikipedia.org/wiki/K%C5%AB%C4%8Dios"
+                  },
+                  {
+                      "text":  "The Kūčios meal contains no meat or dairy, and hot dishes are also avoided by custom.",
+                      "source":  "https://en.wikipedia.org/wiki/K%C5%AB%C4%8Dios"
+                  },
+                  {
+                      "text":  "Hay is spread under the white tablecloth at Kūčios to recall the manger.",
+                      "source":  "https://en.wikipedia.org/wiki/K%C5%AB%C4%8Dios"
+                  },
+                  {
+                      "text":  "The Kūčios table today has twelve dishes, one for each apostle.",
+                      "source":  "https://en.wikipedia.org/wiki/K%C5%AB%C4%8Dios"
+                  },
+                  {
+                      "text":  "Kūčios foods include herring, cranberry kisielius and little biscuits served in poppy seed 'milk'.",
+                      "source":  "https://en.wikipedia.org/wiki/K%C5%AB%C4%8Dios"
+                  },
+                  {
+                      "text":  "By old custom, the Kūčios supper began when the first star appeared.",
+                      "source":  "https://en.wikipedia.org/wiki/K%C5%AB%C4%8Dios"
+                  },
+                  {
+                      "text":  "Food may be left on the table overnight after Kūčios to welcome the spirits of ancestors.",
+                      "source":  "https://en.wikipedia.org/wiki/K%C5%AB%C4%8Dios"
+                  },
+                  {
+                      "text":  "Pulling stalks of hay from under the tablecloth is one Kūčios way of foretelling the year ahead.",
+                      "source":  "https://en.wikipedia.org/wiki/K%C5%AB%C4%8Dios"
+                  },
+                  {
+                      "text":  "Žolinė, on 15 August, is a public holiday with pagan roots honouring the earth goddess Žemyna.",
+                      "source":  "https://en.wikipedia.org/wiki/Public_holidays_in_Lithuania"
+                  },
+                  {
+                      "text":  "Statehood Day, 6 July, commemorates the 1253 coronation of Mindaugas, Lithuania's first king.",
+                      "source":  "https://en.wikipedia.org/wiki/Public_holidays_in_Lithuania"
+                  },
+                  {
+                      "text":  "Joninės, or St John's Day, on 24 June, is celebrated around the summer solstice with bonfires, music and dancing.",
+                      "source":  "https://en.wikipedia.org/wiki/Saint_Jonas%27_Festival"
+                  },
+                  {
+                      "text":  "Making flower and leaf wreaths is part of the midsummer Joninės celebrations.",
+                      "source":  "https://en.wikipedia.org/wiki/Saint_Jonas%27_Festival"
+                  },
+                  {
+                      "text":  "On midsummer night, people search for the mythical fern blossom, said to bring good luck to whoever finds it.",
+                      "source":  "https://en.wikipedia.org/wiki/Saint_Jonas%27_Festival"
+                  },
+                  {
+                      "text":  "Jumping over the bonfire is a common midsummer custom in Lithuania.",
+                      "source":  "https://en.wikipedia.org/wiki/Saint_Jonas%27_Festival"
+                  },
+                  {
+                      "text":  "Midsummer dew was once believed to have healing powers.",
+                      "source":  "https://en.wikipedia.org/wiki/Saint_Jonas%27_Festival"
+                  },
+                  {
+                      "text":  "Basketball is so popular in Lithuania that it is nicknamed the country's 'second religion'.",
+                      "source":  "https://en.wikipedia.org/wiki/Basketball_in_Lithuania"
+                  },
+                  {
+                      "text":  "Women were the first to play basketball in Lithuania, with the rules translated into Lithuanian in the early 1920s.",
+                      "source":  "https://en.wikipedia.org/wiki/Basketball_in_Lithuania"
+                  },
+                  {
+                      "text":  "Kaunas Sports Hall, built for EuroBasket 1939, is considered Europe's first arena built specifically for basketball.",
+                      "source":  "https://en.wikipedia.org/wiki/Basketball_in_Lithuania"
+                  },
+                  {
+                      "text":  "Lithuania won the 1937 European basketball championship without losing a game.",
+                      "source":  "https://en.wikipedia.org/wiki/Basketball_in_Lithuania"
+                  },
+                  {
+                      "text":  "The rock band Grateful Dead helped fund Lithuania's national basketball team, which became known for tie-dyed shirts with a slam-dunking skeleton.",
+                      "source":  "https://en.wikipedia.org/wiki/Basketball_in_Lithuania"
+                  },
+                  {
+                      "text":  "The Hill of Crosses near Šiauliai is a famous pilgrimage site covered in well over 100,000 crosses.",
+                      "source":  "https://en.wikipedia.org/wiki/Hill_of_Crosses"
+                  }
+              ]
+}

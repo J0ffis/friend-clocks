@@ -1,0 +1,190 @@
+{
+    "items":  [
+                  {
+                      "type":  "saying",
+                      "original":  "Petit lundi, grosse semaine.",
+                      "meaning":  "A slow Monday means a big week ahead.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chaque chaudron trouve son couvercle.",
+                      "meaning":  "Every pot finds its lid: there is someone for everyone.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ce n'est pas tous les jours dimanche.",
+                      "meaning":  "Not every day is Sunday: not every day is easy or festive.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "L'amitié, c'est l'amour en habits de semaine.",
+                      "meaning":  "Friendship is love in everyday clothes.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "On ne juge pas un crapaud à le voir sauter.",
+                      "meaning":  "You can't judge a toad by watching it jump.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bien faire vaut mieux que bien dire.",
+                      "meaning":  "Doing well is better than speaking well.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il n'y a rien de coulé dans le béton.",
+                      "meaning":  "Nothing is set in concrete.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quand le fruit est mûr, il tombe.",
+                      "meaning":  "When the fruit is ripe, it falls: things happen in their own time.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.citation-celebre.com/proverbe/quebecois"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Avoir de la broue dans le toupet",
+                      "meaning":  "To be completely overwhelmed.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.mrcbm.qc.ca/en/immigration/quebec-expressions"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Se calmer le pompon",
+                      "meaning":  "To calm down.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.mrcbm.qc.ca/en/immigration/quebec-expressions"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Parler à travers son chapeau",
+                      "meaning":  "To talk without knowing the facts.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.mrcbm.qc.ca/en/immigration/quebec-expressions"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cogner des clous",
+                      "meaning":  "To be nodding off from tiredness.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.mrcbm.qc.ca/en/immigration/quebec-expressions"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Niaiser avec le puck",
+                      "meaning":  "To put something off.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.mrcbm.qc.ca/en/immigration/quebec-expressions"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "C'est tiguidou!",
+                      "meaning":  "It's all good!",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.bonjourquebec.com/en-us/plan-your-trip/useful-information/languages-and-customs"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Magasiner",
+                      "meaning":  "To go shopping or shop around.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.bonjourquebec.com/en-us/plan-your-trip/useful-information/languages-and-customs"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bienvenue!",
+                      "meaning":  "\"You're welcome,\" said in reply to \"merci\".",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://www.bonjourquebec.com/en-us/plan-your-trip/useful-information/languages-and-customs"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bonjour.",
+                      "meaning":  "Hello.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Salut.",
+                      "meaning":  "Hi.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Au revoir.",
+                      "meaning":  "Goodbye.",
+                      "lang":  "fr-CA",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "In Quebec shops and restaurants people often use the informal \"tu\"; \"vous\" is mostly kept for elders and people in authority.",
+                      "source":  "https://www.bonjourquebec.com/en-us/plan-your-trip/useful-information/languages-and-customs"
+                  },
+                  {
+                      "text":  "Many Quebec restaurants without a liquor licence let you bring your own wine or beer.",
+                      "source":  "https://www.bonjourquebec.com/en-us/plan-your-trip/useful-information/languages-and-customs"
+                  },
+                  {
+                      "text":  "In Quebec, breakfast is \"déjeuner\", lunch is \"dîner\" and supper is \"souper\".",
+                      "source":  "https://www.bonjourquebec.com/en-us/plan-your-trip/useful-information/languages-and-customs"
+                  },
+                  {
+                      "text":  "Quebecers mix measurement systems: road distances are in kilometres, but heights are often given in feet and inches.",
+                      "source":  "https://www.bonjourquebec.com/en-us/plan-your-trip/useful-information/languages-and-customs"
+                  },
+                  {
+                      "text":  "Married women in Quebec do not take their spouse's surname.",
+                      "source":  "https://www.bonjourquebec.com/en-us/plan-your-trip/useful-information/languages-and-customs"
+                  },
+                  {
+                      "text":  "Quebec's national holiday, the Fête nationale, is on 24 June.",
+                      "source":  "https://en.wikivoyage.org/wiki/Canada"
+                  },
+                  {
+                      "text":  "Quebec City, founded in 1608, is known for its old town and its winter carnival.",
+                      "source":  "https://en.wikivoyage.org/wiki/Canada"
+                  },
+                  {
+                      "text":  "O Canada was first written in French, in 1880.",
+                      "source":  "https://en.wikivoyage.org/wiki/Canada"
+                  }
+              ]
+}

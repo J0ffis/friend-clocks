@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Friend Clocks</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🌍 Friend Clocks</h1>
+    <p>Your time: <strong id="local-time">--:--</strong> <span id="local-zone"></span></p>
+    <div class="toolbar">
+      <button id="add-btn" class="primary">+ Add friend</button>
+      <button id="share-btn">Copy share link</button>
+      <button id="export-btn">Export</button>
+      <button id="import-btn">Import</button>
+      <button id="format-btn">12h / 24h</button>
+      <input type="file" id="import-file" accept="application/json,.json" hidden>
+    </div>
+    <div class="planner">
+      <label for="shift">Plan a call: <strong id="shift-label">right now</strong></label>
+      <input type="range" id="shift" min="0" max="48" step="0.5" value="0">
+      <button id="shift-reset">Now</button>
+    </div>
+    <p id="status" role="status"></p>
+    <div id="incoming" class="incoming" hidden>
+      <span id="incoming-text"></span>
+      <button id="incoming-yes" class="primary">Add them</button>
+      <button id="incoming-no">No thanks</button>
+    </div>
+  </header>
+
+  <main id="clocks"></main>
+
+  <dialog id="friend-dialog">
+    <form id="friend-form" method="dialog">
+      <h2 id="dialog-title">Add friend</h2>
+      <label>Name
+        <input id="f-name" required maxlength="40" autocomplete="off">
+      </label>
+      <label>Country / culture
+        <input id="f-search" type="search" placeholder="Type to search, e.g. fin or spanish" autocomplete="off">
+      </label>
+      <select id="f-country" size="6" aria-label="Matching countries"></select>
+      <label id="f-zone-pick">Which part? (clocks differ by region)
+        <select id="f-zone"></select>
+      </label>
+      <p id="f-zone-auto" class="zone"></p>
+      <p id="f-error" class="error" role="alert"></p>
+      <div class="actions">
+        <button type="button" id="cancel-btn">Cancel</button>
+        <button type="submit" class="primary">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <template id="card-template">
+    <article class="card">
+      <div class="card-head">
+        <h2><span class="flag"></span> <span class="name"></span></h2>
+        <span class="sky"></span>
+      </div>
+      <p class="zone"></p>
+      <p class="time"></p>
+      <p class="date"></p>
+      <p><span class="diff"></span> <span class="vibe"></span></p>
+      <p class="clock-change"></p>
+      <section class="holiday"></section>
+      <section class="saying">
+        <h3></h3>
+        <p class="original"></p>
+        <p class="roman"></p>
+        <p class="meaning"></p>
+        <a class="source" target="_blank" rel="noopener noreferrer" hidden>Source</a>
+      </section>
+      <section class="trivia">
+        <h3>Fun fact</h3>
+        <p class="fact"></p>
+        <a class="source" target="_blank" rel="noopener noreferrer" hidden>Source</a>
+      </section>
+      <div class="card-actions">
+        <button class="edit">Edit</button>
+        <button class="remove">Remove</button>
+      </div>
+    </article>
+  </template>
+
+  <script src="data.js"></script>
+  <script src="world.js"></script>
+  <script src="zones.js"></script>
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

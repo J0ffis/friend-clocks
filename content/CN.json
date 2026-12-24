@@ -1,0 +1,198 @@
+{
+    "items":  [
+                  {
+                      "type":  "greeting",
+                      "original":  "你好。",
+                      "meaning":  "Hello.",
+                      "lang":  "zh-Hans",
+                      "roman":  "nǐ hǎo",
+                      "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "你吃饭了吗？",
+                      "meaning":  "Have you eaten? (a friendly greeting)",
+                      "lang":  "zh-Hans",
+                      "roman":  "nǐ chī fàn le ma?",
+                      "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "早安。",
+                      "meaning":  "Good morning.",
+                      "lang":  "zh-Hans",
+                      "roman":  "zǎo\u0027ān",
+                      "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "晚安。",
+                      "meaning":  "Good night.",
+                      "lang":  "zh-Hans",
+                      "roman":  "wǎn\u0027ān",
+                      "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "再见。",
+                      "meaning":  "Goodbye.",
+                      "lang":  "zh-Hans",
+                      "roman":  "zàijiàn",
+                      "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "很高兴认识你。",
+                      "meaning":  "Nice to meet you.",
+                      "lang":  "zh-Hans",
+                      "roman":  "hěn gāoxìng rènshi nǐ",
+                      "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "谢谢。",
+                      "meaning":  "Thank you.",
+                      "lang":  "zh-Hans",
+                      "roman":  "xièxie",
+                      "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "不客气。",
+                      "meaning":  "You\u0027re welcome.",
+                      "lang":  "zh-Hans",
+                      "roman":  "bú kèqi",
+                      "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "对不起。",
+                      "meaning":  "I\u0027m sorry.",
+                      "lang":  "zh-Hans",
+                      "roman":  "duìbuqǐ",
+                      "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "没关系。",
+                      "meaning":  "It\u0027s okay.",
+                      "lang":  "zh-Hans",
+                      "roman":  "méi guānxi",
+                      "source":  "https://en.wikivoyage.org/wiki/Chinese_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "小洞不补，大洞吃苦",
+                      "meaning":  "Fix a small hole before it becomes a big one.",
+                      "lang":  "zh-Hans",
+                      "roman":  "xiǎo dòng bù bǔ, dà dòng chī kǔ",
+                      "source":  "https://en.wikiquote.org/wiki/Chinese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "长江后浪推前浪",
+                      "meaning":  "The waves behind push those ahead: each generation succeeds the last.",
+                      "lang":  "zh-Hans",
+                      "roman":  "cháng jiāng hòu làng tuī qián làng",
+                      "source":  "https://en.wikiquote.org/wiki/Chinese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "读万卷书不如行万里路",
+                      "meaning":  "Travelling ten thousand miles beats reading ten thousand books.",
+                      "lang":  "zh-Hans",
+                      "roman":  "dú wàn juǎn shū bùrú xíng wàn lǐ lù",
+                      "source":  "https://en.wikiquote.org/wiki/Chinese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "今日事，今日毕",
+                      "meaning":  "Finish today\u0027s work today.",
+                      "lang":  "zh-Hans",
+                      "roman":  "jīnrì shì, jīnrì bì",
+                      "source":  "https://en.wikiquote.org/wiki/Chinese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "良药苦口",
+                      "meaning":  "Good medicine tastes bitter.",
+                      "lang":  "zh-Hans",
+                      "roman":  "liáng yào kǔ kǒu",
+                      "source":  "https://en.wikiquote.org/wiki/Chinese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "三思而后行",
+                      "meaning":  "Think thrice before you act.",
+                      "lang":  "zh-Hans",
+                      "roman":  "sān sī ér hòu xíng",
+                      "source":  "https://en.wikiquote.org/wiki/Chinese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "一朝被蛇咬，十年怕井绳",
+                      "meaning":  "Once bitten by a snake, ten years afraid of a well rope.",
+                      "lang":  "zh-Hans",
+                      "roman":  "yī zhāo bèi shé yǎo, shí nián pà jǐng shéng",
+                      "source":  "https://en.wikiquote.org/wiki/Chinese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "一分耕耘，一分收获",
+                      "meaning":  "You reap as much as you plough.",
+                      "lang":  "zh-Hans",
+                      "roman":  "yī fēn gēngyún, yī fēn shōuhuò",
+                      "source":  "https://en.wikiquote.org/wiki/Chinese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "授人以鱼不如授之以渔",
+                      "meaning":  "Better to teach someone to fish than to give them a fish.",
+                      "lang":  "zh-Hans",
+                      "roman":  "shòu rén yǐ yú bùrú shòu zhī yǐ yú",
+                      "source":  "https://en.wikiquote.org/wiki/Chinese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "宝剑锋从磨砺出，梅花香自苦寒来",
+                      "meaning":  "A sword is sharpened by grinding; plum blossom\u0027s scent comes from bitter cold.",
+                      "lang":  "zh-Hans",
+                      "roman":  "bǎojiàn fēng cóng mólì chū, méihuā xiāng zì kǔhán lái",
+                      "source":  "https://en.wikiquote.org/wiki/Chinese_proverbs"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "The oldest surviving Chinese fans date to the 2nd century BCE.",
+                      "source":  "https://en.wikipedia.org/wiki/Chinese_culture"
+                  },
+                  {
+                      "text":  "The \u0027Four Treasures of the Study\u0027 are the brush, ink, paper and inkstone.",
+                      "source":  "https://en.wikipedia.org/wiki/Chinese_culture"
+                  },
+                  {
+                      "text":  "Legend credits Leizu, wife of the Yellow Emperor, with discovering silk.",
+                      "source":  "https://en.wikipedia.org/wiki/Chinese_culture"
+                  },
+                  {
+                      "text":  "In imperial China, yellow was usually reserved for the emperor.",
+                      "source":  "https://en.wikipedia.org/wiki/Chinese_culture"
+                  },
+                  {
+                      "text":  "The modern qipao (cheongsam) took shape in 1920s Shanghai.",
+                      "source":  "https://en.wikipedia.org/wiki/Chinese_culture"
+                  },
+                  {
+                      "text":  "Sky lanterns, small paper hot-air balloons, are also called Kongming lanterns.",
+                      "source":  "https://en.wikipedia.org/wiki/Chinese_culture"
+                  },
+                  {
+                      "text":  "The Tang dynasty poetry anthology Quantangshi holds more than 48,000 poems.",
+                      "source":  "https://en.wikipedia.org/wiki/Chinese_culture"
+                  },
+                  {
+                      "text":  "Calligraphy (shūfǎ) is regarded as an art form and taught as a discipline.",
+                      "source":  "https://en.wikipedia.org/wiki/Chinese_culture"
+                  }
+              ]
+}

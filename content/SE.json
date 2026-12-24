@@ -1,0 +1,198 @@
+{
+    "items":  [
+                  {
+                      "type":  "greeting",
+                      "original":  "Hej",
+                      "meaning":  "Hello",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Swedish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Tjena",
+                      "meaning":  "Hi (very informal)",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Swedish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "God morgon",
+                      "meaning":  "Good morning",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Swedish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "God kväll",
+                      "meaning":  "Good evening",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Swedish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "God natt",
+                      "meaning":  "Good night",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Swedish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hej då",
+                      "meaning":  "Goodbye",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Swedish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Trevligt att träffa dig",
+                      "meaning":  "Nice to meet you",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Swedish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tack",
+                      "meaning":  "Thank you",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Swedish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Var så god",
+                      "meaning":  "You\u0027re welcome",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Swedish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Smaklig måltid",
+                      "meaning":  "Enjoy your meal",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Swedish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hur mår du?",
+                      "meaning":  "How are you?",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Swedish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Jag förstår inte",
+                      "meaning":  "I don\u0027t understand",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Swedish_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bättre sent än aldrig.",
+                      "meaning":  "Better late than never.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Den som väntar på något gott, väntar aldrig för länge.",
+                      "meaning":  "Good things are worth the wait.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bränt barn skyr elden.",
+                      "meaning":  "A burnt child shuns the fire.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Det är aldrig för sent.",
+                      "meaning":  "It is never too late.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Inga träd växer till himmelen.",
+                      "meaning":  "No tree grows all the way to the sky; nothing lasts forever.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Lätt fånget, lätt förgånget.",
+                      "meaning":  "Easy come, easy go.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Hungern är bästa kryddan.",
+                      "meaning":  "Hunger is the best seasoning.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ju fler kockar desto sämre soppa.",
+                      "meaning":  "The more cooks, the worse the soup.",
+                      "lang":  "sv",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Swedish_proverbs"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "The Dalecarlian horse, a painted wooden horse, has been made since the 17th century and is a popular symbol of Sweden.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Sweden"
+                  },
+                  {
+                      "text":  "The moose is an unofficial but well-known symbol of Sweden.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Sweden"
+                  },
+                  {
+                      "text":  "Sweden has an official national costume, mostly blue and yellow, called Sverigedräkten.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Sweden"
+                  },
+                  {
+                      "text":  "Sweden has at least 840 different folk costume designs (as of 2022).",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Sweden"
+                  },
+                  {
+                      "text":  "Sweden has celebrated an annual Cinnamon Roll Day since 1999.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Sweden"
+                  },
+                  {
+                      "text":  "Fika, a break for coffee, is a well-known Swedish custom.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Sweden"
+                  },
+                  {
+                      "text":  "Choir singing is hugely popular: about 600,000 Swedes belong to a choir.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Sweden"
+                  },
+                  {
+                      "text":  "The royal court orchestra, Kungliga Hovkapellet, is considered one of the oldest orchestras in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Sweden"
+                  }
+              ]
+}

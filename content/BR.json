@@ -1,0 +1,198 @@
+{
+    "items":  [
+                  {
+                      "type":  "saying",
+                      "original":  "Água mole, pedra dura, tanto bate até que fura.",
+                      "meaning":  "Soft water on hard stone eventually wears a hole: persistence wins.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://www.todamateria.com.br/proverbios-e-ditados/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A pressa é a inimiga da perfeição.",
+                      "meaning":  "Haste is the enemy of perfection.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://www.todamateria.com.br/proverbios-e-ditados/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quem canta seus males espanta.",
+                      "meaning":  "Whoever sings scares their troubles away.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://www.todamateria.com.br/proverbios-e-ditados/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "De grão em grão, a galinha enche o papo.",
+                      "meaning":  "Grain by grain, the hen fills her crop: small gains add up.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://www.todamateria.com.br/proverbios-e-ditados/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nem tudo que reluz é ouro.",
+                      "meaning":  "All that glitters is not gold.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://www.todamateria.com.br/proverbios-e-ditados/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cada macaco no seu galho.",
+                      "meaning":  "Each monkey on its own branch: mind your own business.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://www.todamateria.com.br/proverbios-e-ditados/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quem espera sempre alcança.",
+                      "meaning":  "Those who persevere get there.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://www.todamateria.com.br/proverbios-e-ditados/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Para bom entendedor, meia palavra basta.",
+                      "meaning":  "For a good listener, half a word is enough.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://www.todamateria.com.br/proverbios-e-ditados/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Águas passadas não movem moinho.",
+                      "meaning":  "Water that has passed doesn't turn the mill: let the past go.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://www.todamateria.com.br/proverbios-e-ditados/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Quem tem boca vai a Roma.",
+                      "meaning":  "Whoever has a mouth can get to Rome: just ask.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://www.todamateria.com.br/proverbios-e-ditados/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Oi",
+                      "meaning":  "Hi.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Brazilian_Portuguese_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bom dia.",
+                      "meaning":  "Good morning.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Brazilian_Portuguese_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Boa tarde.",
+                      "meaning":  "Good afternoon.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Brazilian_Portuguese_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Boa noite.",
+                      "meaning":  "Good evening or good night.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Brazilian_Portuguese_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Tchau.",
+                      "meaning":  "Bye.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Brazilian_Portuguese_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Até logo",
+                      "meaning":  "See you soon.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Brazilian_Portuguese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tudo bem?",
+                      "meaning":  "Is everything all right?",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Brazilian_Portuguese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Por favor.",
+                      "meaning":  "Please.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Brazilian_Portuguese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "De nada.",
+                      "meaning":  "You're welcome.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Brazilian_Portuguese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Com licença",
+                      "meaning":  "Excuse me.",
+                      "lang":  "pt-BR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Brazilian_Portuguese_phrasebook"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "Carnival festivities usually run from Saturday through Ash Wednesday.",
+                      "source":  "https://en.wikivoyage.org/wiki/Brazil"
+                  },
+                  {
+                      "text":  "Capoeira blends martial art, dance, music and game, and was brought to Brazil by enslaved Africans.",
+                      "source":  "https://en.wikivoyage.org/wiki/Brazil"
+                  },
+                  {
+                      "text":  "Brazilian jiu-jitsu grew out of martial arts brought by Japanese immigrants.",
+                      "source":  "https://en.wikivoyage.org/wiki/Brazil"
+                  },
+                  {
+                      "text":  "Brazilian telenovelas, which run for several months, are a major cultural export.",
+                      "source":  "https://en.wikivoyage.org/wiki/Brazil"
+                  },
+                  {
+                      "text":  "Forró, a lively dance music from the Northeast, is now popular across the country.",
+                      "source":  "https://en.wikivoyage.org/wiki/Brazil"
+                  },
+                  {
+                      "text":  "Brazilians place a high value on friendship and hospitality.",
+                      "source":  "https://en.wikivoyage.org/wiki/Brazil"
+                  },
+                  {
+                      "text":  "Indigenous traditions show up in Brazilian food and vocabulary.",
+                      "source":  "https://en.wikivoyage.org/wiki/Brazil"
+                  },
+                  {
+                      "text":  "Many Candomblé and Umbanda places of worship, called terreiros, welcome visitors.",
+                      "source":  "https://en.wikivoyage.org/wiki/Brazil"
+                  }
+              ]
+}

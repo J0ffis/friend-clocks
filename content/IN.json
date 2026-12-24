@@ -1,0 +1,182 @@
+{
+    "items":  [
+                  {
+                      "type":  "greeting",
+                      "original":  "नमस्ते",
+                      "meaning":  "Hello",
+                      "lang":  "hi",
+                      "roman":  "namaste",
+                      "source":  "https://en.wikivoyage.org/wiki/Hindi_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "नमस्कार",
+                      "meaning":  "Hello or goodbye",
+                      "lang":  "hi",
+                      "roman":  "namaskaar",
+                      "source":  "https://en.wikivoyage.org/wiki/Hindi_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "फिर मिलेंगे",
+                      "meaning":  "See you later",
+                      "lang":  "hi",
+                      "roman":  "phir milenge",
+                      "source":  "https://en.wikivoyage.org/wiki/Hindi_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "आपसे मिलकर बहुत ख़ूशी हुई।",
+                      "meaning":  "Very nice to meet you.",
+                      "lang":  "hi",
+                      "roman":  "aapse milkar bahut khushi hui",
+                      "source":  "https://en.wikivoyage.org/wiki/Hindi_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "मैं ठीक हूँ",
+                      "meaning":  "I am fine",
+                      "lang":  "hi",
+                      "roman":  "main theek hoon",
+                      "source":  "https://en.wikivoyage.org/wiki/Hindi_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "आपका नाम क्या है?",
+                      "meaning":  "What is your name?",
+                      "lang":  "hi",
+                      "roman":  "aapka naam kya hai?",
+                      "source":  "https://en.wikivoyage.org/wiki/Hindi_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "धन्यवाद",
+                      "meaning":  "Thank you",
+                      "lang":  "hi",
+                      "roman":  "dhanyavaad",
+                      "source":  "https://en.wikivoyage.org/wiki/Hindi_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "माफ़ कीजिये",
+                      "meaning":  "Excuse me / sorry",
+                      "lang":  "hi",
+                      "roman":  "maaf keejiye",
+                      "source":  "https://en.wikivoyage.org/wiki/Hindi_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "अच्छा",
+                      "meaning":  "Good / okay / really?",
+                      "lang":  "hi",
+                      "roman":  "achchha",
+                      "source":  "https://en.wikivoyage.org/wiki/Hindi_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "उल्टा चोर कोतवाल को डांटे",
+                      "meaning":  "The thief scolds the police chief: the guilty one blames others.",
+                      "lang":  "hi",
+                      "roman":  "ulta chor kotwal ko daante",
+                      "source":  "https://en.wikiquote.org/wiki/Hindi_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "जान है तो जहान है",
+                      "meaning":  "If you have life, you have the world: health comes first.",
+                      "lang":  "hi",
+                      "roman":  "jaan hai to jahaan hai",
+                      "source":  "https://en.wikiquote.org/wiki/Hindi_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "जिस की लाठी उसकी भैंस",
+                      "meaning":  "Whoever holds the stick owns the buffalo: might makes right.",
+                      "lang":  "hi",
+                      "roman":  "jis ki laathi uski bhains",
+                      "source":  "https://en.wikiquote.org/wiki/Hindi_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "बंदर क्या जाने अदरक का स्वाद",
+                      "meaning":  "What does a monkey know of the taste of ginger?",
+                      "lang":  "hi",
+                      "roman":  "bandar kya jaane adrak ka swaad",
+                      "source":  "https://en.wikiquote.org/wiki/Hindi_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "अब पछताए होत क्या जब चिड़िया चुग गई खेत",
+                      "meaning":  "No use regretting once the birds have eaten the field.",
+                      "lang":  "hi",
+                      "roman":  "ab pachhtaaye hot kya jab chidiya chug gayi khet",
+                      "source":  "https://en.wikiquote.org/wiki/Hindi_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "नाच न जाने, आँगन ठेढ़ा",
+                      "meaning":  "Can\u0027t dance, so blames the crooked courtyard.",
+                      "lang":  "hi",
+                      "roman":  "naach na jaane, aangan tedha",
+                      "source":  "https://en.wikiquote.org/wiki/Hindi_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "दूर के ढोल सुहावने लगते हैं",
+                      "meaning":  "Distant drums sound sweet.",
+                      "lang":  "hi",
+                      "roman":  "door ke dhol suhaavne lagte hain",
+                      "source":  "https://en.wikiquote.org/wiki/Hindi_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "घर की मुर्गी दाल बराबर",
+                      "meaning":  "Home-raised chicken is valued like plain lentils: we undervalue what we have.",
+                      "lang":  "hi",
+                      "roman":  "ghar ki murgi daal barabar",
+                      "source":  "https://en.wikiquote.org/wiki/Hindi_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "हाथ कंगन को आरसी क्या",
+                      "meaning":  "No mirror is needed to see the bangle on your wrist.",
+                      "lang":  "hi",
+                      "roman":  "haath kangan ko aarsi kya",
+                      "source":  "https://en.wikiquote.org/wiki/Hindi_proverbs"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "Turmeric, cardamom, black pepper and mustard were being harvested in India around 3000 BCE.",
+                      "source":  "https://en.wikipedia.org/wiki/Indian_cuisine"
+                  },
+                  {
+                      "text":  "Chillies only reached India in the 16th century, brought from the Americas by the Portuguese.",
+                      "source":  "https://en.wikipedia.org/wiki/Indian_cuisine"
+                  },
+                  {
+                      "text":  "Britain\u0027s first Indian restaurant, the Hindoostanee Coffee House, opened in London in 1810.",
+                      "source":  "https://en.wikipedia.org/wiki/Indian_cuisine"
+                  },
+                  {
+                      "text":  "Indian Chinese cuisine began in 19th-century Calcutta among Hakka Chinese immigrants.",
+                      "source":  "https://en.wikipedia.org/wiki/Indian_cuisine"
+                  },
+                  {
+                      "text":  "South Indian filter coffee is brewed with chicory and served hot, sweet and frothy.",
+                      "source":  "https://en.wikipedia.org/wiki/Indian_cuisine"
+                  },
+                  {
+                      "text":  "Chhaang, a beer brewed from barley, millet or rice, is popular in Sikkim and the Darjeeling hills.",
+                      "source":  "https://en.wikipedia.org/wiki/Indian_cuisine"
+                  },
+                  {
+                      "text":  "Indian culture, writing systems and architecture spread widely across Asia through trade routes.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_India"
+                  },
+                  {
+                      "text":  "The sage Yajnavalkya, from around the 8th century BCE, is counted among history\u0027s earliest recorded philosophers.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_India"
+                  }
+              ]
+}

@@ -1,0 +1,182 @@
+{
+    "items":  [
+                  {
+                      "type":  "greeting",
+                      "original":  "Sawubona.",
+                      "meaning":  "Hello (to one person)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Zulu_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sanibonani.",
+                      "meaning":  "Hello (to a group)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Zulu_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Unjani?",
+                      "meaning":  "How are you?",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Zulu_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ninjani?",
+                      "meaning":  "How are you all?",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Zulu_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Sala kahle",
+                      "meaning":  "Goodbye (stay well)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Zulu_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hamba kahle",
+                      "meaning":  "Goodbye (go well)",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Zulu_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ngiyaphila",
+                      "meaning":  "I\u0027m fine",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Zulu_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Siyaphila",
+                      "meaning":  "We\u0027re fine",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Zulu_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ngiyabonga.",
+                      "meaning":  "Thank you.",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Zulu_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ungubani igama lakho?",
+                      "meaning":  "What is your name?",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Zulu_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ungangisiza?",
+                      "meaning":  "Can you help me?",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Zulu_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Yimalini?",
+                      "meaning":  "How much is it?",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Zulu_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Uphumaphi?",
+                      "meaning":  "Where are you from?",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Zulu_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Izandla ziyagezana.",
+                      "meaning":  "Hands wash each other: we do better when we help one another.",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://halibut-bat-ea2g.squarespace.com/blog/these-zulu-proverbs-dont-play-heres-why"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Inkunzi isematholeni.",
+                      "meaning":  "The bull is among the calves: tomorrow\u0027s leaders are among today\u0027s young.",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://halibut-bat-ea2g.squarespace.com/blog/these-zulu-proverbs-dont-play-heres-why"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Umuntu ngumuntu ngabantu.",
+                      "meaning":  "A person is a person through other people.",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://halibut-bat-ea2g.squarespace.com/blog/these-zulu-proverbs-dont-play-heres-why"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Akukho qili lazikhotha emhlane.",
+                      "meaning":  "No trickster can lick their own back: cleverness has its limits.",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://halibut-bat-ea2g.squarespace.com/blog/these-zulu-proverbs-dont-play-heres-why"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Intaka yakha ngoboya benye.",
+                      "meaning":  "A bird builds with another\u0027s feathers: we rely on each other.",
+                      "lang":  "zu",
+                      "roman":  "",
+                      "source":  "https://halibut-bat-ea2g.squarespace.com/blog/these-zulu-proverbs-dont-play-heres-why"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "Drilled shell beads about 75,000 years old, found in a South African cave, are among the world\u0027s oldest known art objects.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Africa"
+                  },
+                  {
+                      "text":  "A braai is South Africa\u0027s much-loved social barbecue, often featuring boerewors sausage.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Africa"
+                  },
+                  {
+                      "text":  "Durban\u0027s bunny chow is a hollowed-out loaf of bread filled with curry.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Africa"
+                  },
+                  {
+                      "text":  "The peri-peri chicken chain Nando\u0027s was founded in South Africa.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Africa"
+                  },
+                  {
+                      "text":  "Cape Dutch houses are known for their ornate rounded gables.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Africa"
+                  },
+                  {
+                      "text":  "The Castle of Good Hope in Cape Town is considered the oldest building in South Africa.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Africa"
+                  },
+                  {
+                      "text":  "J.R.R. Tolkien, author of The Hobbit, was born in Bloemfontein in 1892.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Africa"
+                  },
+                  {
+                      "text":  "South African winemaking dates back to 1659.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Africa"
+                  }
+              ]
+}

@@ -1,0 +1,1374 @@
+{
+    "items":  [
+                  {
+                      "type":  "saying",
+                      "original":  "ز گهواره تا گور دانش بجوی",
+                      "meaning":  "Seek knowledge from the cradle to the grave.",
+                      "lang":  "fa",
+                      "roman":  "ze gahvâre tâ gur dânesh bejuy",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "پرسیدن عیب نیست، ندانستن عیب است",
+                      "meaning":  "There is no shame in asking; the shame is in not knowing.",
+                      "lang":  "fa",
+                      "roman":  "porsidan eyb nist, nadânestan eyb ast",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "چو استاده‌ای دست افتاده گیر",
+                      "meaning":  "While you are standing, lend a hand to those who have fallen.",
+                      "lang":  "fa",
+                      "roman":  "cho estâde-i dast-e oftâde gir",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "در نومیدی بسی امید است، پایان شب سیه سپید است",
+                      "meaning":  "There is much hope within despair: the end of a black night is white.",
+                      "lang":  "fa",
+                      "roman":  "dar nowmidi basi omid ast, pâyân-e shab-e siyah sepid ast",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "قطره دریاست اگر با دریاست، ورنه قطره قطره و دریا دریاست",
+                      "meaning":  "A drop is the sea when it is with the sea; apart, a drop is only a drop.",
+                      "lang":  "fa",
+                      "roman":  "qatre daryâst agar bâ daryâst, varna qatre qatre o daryâ daryâst",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "سالی که نکوست از بهارش پیداست",
+                      "meaning":  "A good year shows itself from its spring.",
+                      "lang":  "fa",
+                      "roman":  "sâli ke nekust az bahârash peydâst",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "گر صبر کنی ز غوره حلوا سازی",
+                      "meaning":  "With patience you can make sweets from sour grapes.",
+                      "lang":  "fa",
+                      "roman":  "gar sabr koni ze ghure halvâ sâzi",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "مار گزیده از ریسمان سیاه و سفید می‌ترسد",
+                      "meaning":  "Once bitten, twice shy: someone bitten by a snake fears even a speckled rope.",
+                      "lang":  "fa",
+                      "roman":  "mâr-gazide az rismân-e siyâh o sefid mitarsad",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "هیچ ارزانی بی علت نیست",
+                      "meaning":  "Nothing is cheap without a reason.",
+                      "lang":  "fa",
+                      "roman":  "hich arzâni bi ellat nist",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "دروغگو کم حافظه است",
+                      "meaning":  "A liar has a poor memory.",
+                      "lang":  "fa",
+                      "roman":  "doruqgu kam-hâfeze ast",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "عاقبت حق به حق‌دار می‌رسد",
+                      "meaning":  "In the end, what is right reaches its rightful owner.",
+                      "lang":  "fa",
+                      "roman":  "âqebat haq be haqdâr miresad",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "ماهی را هر وقت از آب بگیری تازه است",
+                      "meaning":  "It is never too late: a fish is fresh whenever you take it from the water.",
+                      "lang":  "fa",
+                      "roman":  "mâhi râ har vaqt az âb begiri tâze ast",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "بخند تا دنیا به رویت بخندد",
+                      "meaning":  "Laugh, and the world laughs with you.",
+                      "lang":  "fa",
+                      "roman":  "bekhand tâ donyâ be ruyat bekhandad",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "جوجه را آخر پاییز می‌شمارند",
+                      "meaning":  "Chicks are counted at the end of autumn (don\u0027t count them too early).",
+                      "lang":  "fa",
+                      "roman":  "juje râ âkhar-e pâiz mishomârand",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "شاهنامه آخرش خوش است",
+                      "meaning":  "The Shahnameh is sweet at the end: wait for the outcome before judging.",
+                      "lang":  "fa",
+                      "roman":  "shâhnâme âkharash khosh ast",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "تو نیکی می‌کن و در دجله انداز، که ایزد در بیابانت دهد باز",
+                      "meaning":  "Do good and cast it into the Tigris; God will return it to you in the desert.",
+                      "lang":  "fa",
+                      "roman":  "to niki mikon o dar Dejle andâz, ke Izad dar biyâbânat dahad bâz",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "کوه به کوه نمی‌رسد، آدم به آدم می‌رسد",
+                      "meaning":  "Mountains never meet, but people do.",
+                      "lang":  "fa",
+                      "roman":  "kuh be kuh nemiresad, âdam be âdam miresad",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "صبر تلخ است ولیکن بر شیرین دارد",
+                      "meaning":  "Patience is bitter, but it bears sweet fruit.",
+                      "lang":  "fa",
+                      "roman":  "sabr talkh ast valikan bar-e shirin dârad",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "سنگ مفت، گنجشک مفت",
+                      "meaning":  "The stone is free and so is the sparrow: nothing to lose by trying.",
+                      "lang":  "fa",
+                      "roman":  "sang moft, gonjeshk moft",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "میگم نره، میگه بدوش",
+                      "meaning":  "I say it\u0027s a bull; he says milk it.",
+                      "lang":  "fa",
+                      "roman":  "migam nare, mige bedush",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "هم خدا را می‌خواهد، هم خرما را",
+                      "meaning":  "Wanting both God and the dates: having it both ways.",
+                      "lang":  "fa",
+                      "roman":  "ham Khodâ râ mikhâhad, ham khormâ râ",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "مرغ همسایه غاز است",
+                      "meaning":  "The neighbour\u0027s hen looks like a goose: the grass is always greener.",
+                      "lang":  "fa",
+                      "roman":  "morgh-e hamsâye ghâz ast",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "حسنی به مکتب نمی‌رفت، وقتی می‌رفت جمعه می‌رفت",
+                      "meaning":  "Hasani never went to school, and when he did, he went on Friday (the day off).",
+                      "lang":  "fa",
+                      "roman":  "Hasani be maktab nemiraft, vaqti miraft jom\u0027e miraft",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "فلفل نبین چه ریزه، بشکن ببین چه تیزه",
+                      "meaning":  "Don\u0027t judge a peppercorn by its size; crack it and see how hot it is.",
+                      "lang":  "fa",
+                      "roman":  "felfel nabin che rize, beshkan bebin che tize",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "از اون نترس که های و هو داره، از اون بترس که سر به تو داره",
+                      "meaning":  "Don\u0027t fear the noisy one; be wary of the quiet one.",
+                      "lang":  "fa",
+                      "roman":  "az un natars ke hây o hu dâre, az un betars ke sar be tu dâre",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "گل و خار همیشه با هم است",
+                      "meaning":  "Roses and thorns always come together.",
+                      "lang":  "fa",
+                      "roman":  "gol o khâr hamishe bâ ham ast",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "شتر دیدی؟ ندیدی",
+                      "meaning":  "Did you see a camel? You saw nothing (stay out of it).",
+                      "lang":  "fa",
+                      "roman":  "shotor didi? nadidi",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "دیگ به دیگ میگه روت سیاه",
+                      "meaning":  "The pot tells the pot its face is black.",
+                      "lang":  "fa",
+                      "roman":  "dig be dig mige rut siyâh",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "دیوار موش داره، موش هم گوش داره",
+                      "meaning":  "Walls have mice, and mice have ears.",
+                      "lang":  "fa",
+                      "roman":  "divâr mush dâre, mush ham gush dâre",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "موشه تو سوراخ نمی‌رفت، یه جارو هم به دمش می‌بست",
+                      "meaning":  "The mouse couldn\u0027t fit in its hole, yet tied a broom to its tail: adding to your own trouble.",
+                      "lang":  "fa",
+                      "roman":  "mushe tu surâkh nemiraft, ye jâru ham be domesh mibast",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "پز عالی، جیب خالی",
+                      "meaning":  "Grand airs, empty pockets.",
+                      "lang":  "fa",
+                      "roman":  "poz-e âli, jib-e khâli",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "میمون نمی‌تونه برقصه، میگه زمین کجه",
+                      "meaning":  "The monkey can\u0027t dance and says the floor is crooked.",
+                      "lang":  "fa",
+                      "roman":  "meymun nemitune beraqse, mige zamin kaje",
+                      "source":  "https://sites.la.utexas.edu/persian_online_resources/proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "نمک خوردن و نمکدان شکستن",
+                      "meaning":  "To eat someone\u0027s salt and then break the salt cellar: repaying kindness with ingratitude.",
+                      "lang":  "fa",
+                      "roman":  "namak khordan o namakdân shekastan",
+                      "source":  "https://discoverdiscomfort.com/persian-proverbs-for-beginners/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "با یک دست نمی‌توان دو هندوانه برداشت",
+                      "meaning":  "You can\u0027t pick up two watermelons with one hand.",
+                      "lang":  "fa",
+                      "roman":  "bâ yek dast nemitavân do hendevâne bardâsht",
+                      "source":  "https://discoverdiscomfort.com/persian-proverbs-for-beginners/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "هر گردی گردو نیست",
+                      "meaning":  "Not every round thing is a walnut.",
+                      "lang":  "fa",
+                      "roman":  "har gerdi gerdu nist",
+                      "source":  "https://discoverdiscomfort.com/persian-proverbs-for-beginners/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "با حلوا حلوا گفتن دهان شیرین نمی‌شود",
+                      "meaning":  "Saying \"sweets, sweets\" doesn\u0027t sweeten your mouth.",
+                      "lang":  "fa",
+                      "roman":  "bâ halvâ halvâ goftan dahân shirin nemishavad",
+                      "source":  "https://discoverdiscomfort.com/persian-proverbs-for-beginners/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "تا تنور داغ است نان باید پخت",
+                      "meaning":  "Bake the bread while the oven is hot.",
+                      "lang":  "fa",
+                      "roman":  "tâ tanur dâgh ast nân bâyad pokht",
+                      "source":  "https://discoverdiscomfort.com/persian-proverbs-for-beginners/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "مگه پول علف خرسه؟",
+                      "meaning":  "Do you think money grows like weeds?",
+                      "lang":  "fa",
+                      "roman":  "mage pul alaf-e kherse?",
+                      "source":  "https://discoverdiscomfort.com/persian-proverbs-for-beginners/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "توانا بود هر که دانا بود",
+                      "meaning":  "Whoever has knowledge has power.",
+                      "lang":  "fa",
+                      "roman":  "tavânâ bovad har ke dânâ bovad",
+                      "source":  "https://discoverdiscomfort.com/persian-proverbs-for-beginners/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "جوینده یابنده است",
+                      "meaning":  "The one who seeks, finds.",
+                      "lang":  "fa",
+                      "roman":  "juyande yâbande ast",
+                      "source":  "https://discoverdiscomfort.com/persian-proverbs-for-beginners/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "از دل برود هر آنکه از دیده برفت",
+                      "meaning":  "Out of sight, out of mind.",
+                      "lang":  "fa",
+                      "roman":  "az del beravad har ânke az dide beraft",
+                      "source":  "https://en.wiktionary.org/wiki/Category:Persian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "از ماست که بر ماست",
+                      "meaning":  "What befalls us comes from ourselves.",
+                      "lang":  "fa",
+                      "roman":  "az mâst ke bar mâst",
+                      "source":  "https://en.wiktionary.org/wiki/Category:Persian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "املای نانوشته غلط ندارد",
+                      "meaning":  "An unwritten dictation has no mistakes (only those who do nothing never err).",
+                      "lang":  "fa",
+                      "roman":  "emlâ-ye nâneveshte ghalat nadârad",
+                      "source":  "https://en.wiktionary.org/wiki/Category:Persian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "خواستن توانستن است",
+                      "meaning":  "Where there\u0027s a will, there\u0027s a way.",
+                      "lang":  "fa",
+                      "roman":  "khâstan tavânestan ast",
+                      "source":  "https://en.wiktionary.org/wiki/Category:Persian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "در شهر کوران، یک‌چشم پادشاست",
+                      "meaning":  "In the city of the blind, the one-eyed is king.",
+                      "lang":  "fa",
+                      "roman":  "dar shahr-e kurân, yek-cheshm pâdeshâst",
+                      "source":  "https://en.wiktionary.org/wiki/Category:Persian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "کوزه‌گر از کوزه شکسته آب می‌خورد",
+                      "meaning":  "The potter drinks from a broken jug.",
+                      "lang":  "fa",
+                      "roman":  "kuzegar az kuze-ye shekaste âb mikhorad",
+                      "source":  "https://en.wiktionary.org/wiki/Category:Persian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "آب در هاون کوبیدن",
+                      "meaning":  "To pound water in a mortar: wasted effort.",
+                      "lang":  "fa",
+                      "roman":  "âb dar hâvan kubidan",
+                      "source":  "https://en.wiktionary.org/wiki/Category:Persian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "آب ریخته رو نمیشه جمع کرد",
+                      "meaning":  "Spilled water can\u0027t be gathered up.",
+                      "lang":  "fa",
+                      "roman":  "âb-e rikhte ro nemishe jam kard",
+                      "source":  "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "آب در کوزه و ما تشنه‌لبان می‌گردیم",
+                      "meaning":  "The water is in the jug while we wander about thirsty.",
+                      "lang":  "fa",
+                      "roman":  "âb dar kuze va mâ teshne-labân migardim",
+                      "source":  "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "آب که یه جا بماند، می‌گندد",
+                      "meaning":  "Water that stays in one place goes stale.",
+                      "lang":  "fa",
+                      "roman":  "âb ke ye jâ bemânad, migandad",
+                      "source":  "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "آدم خوش‌حساب، شریک قافله هست",
+                      "meaning":  "Someone who pays fairly is a partner in the whole caravan.",
+                      "lang":  "fa",
+                      "roman":  "âdam-e khosh-hesâb, sharik-e qâfele hast",
+                      "source":  "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "آرزو بر جوانان عیب نیست",
+                      "meaning":  "There\u0027s no shame in the young having dreams.",
+                      "lang":  "fa",
+                      "roman":  "ârezu bar javânân eyb nist",
+                      "source":  "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "آسمان همه جا یک رنگ است",
+                      "meaning":  "The sky is the same colour everywhere.",
+                      "lang":  "fa",
+                      "roman":  "âsemân hame jâ yek rang ast",
+                      "source":  "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "آسیاب به نوبت",
+                      "meaning":  "At the mill, everyone takes a turn.",
+                      "lang":  "fa",
+                      "roman":  "âsiyâb be nowbat",
+                      "source":  "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "آشپز که دوتا شد، آش یا شور میشه یا بی‌نمک",
+                      "meaning":  "With two cooks, the soup is either too salty or bland.",
+                      "lang":  "fa",
+                      "roman":  "âshpaz ke do tâ shod, âsh yâ shur mishe yâ bi-namak",
+                      "source":  "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "آش نخورده و دهن سوخته",
+                      "meaning":  "No soup eaten, yet a burnt mouth: blamed for something you didn\u0027t enjoy or do.",
+                      "lang":  "fa",
+                      "roman":  "âsh-e nakhorde o dahan-e sukhte",
+                      "source":  "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "آواز دهل شنیدن از دور خوش است",
+                      "meaning":  "The drum sounds sweet from far away.",
+                      "lang":  "fa",
+                      "roman":  "âvâz-e dohol shenidan az dur khosh ast",
+                      "source":  "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "آب از سرچشمه گل‌آلود است",
+                      "meaning":  "The water is muddy at the source: the problem starts at the root.",
+                      "lang":  "fa",
+                      "roman":  "âb az sarcheshme gel-âlud ast",
+                      "source":  "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "آدم دست‌پاچه، کار را دوبار می‌کند",
+                      "meaning":  "A person in a flurry does the job twice.",
+                      "lang":  "fa",
+                      "roman":  "âdam-e dast-pâche, kâr râ do bâr mikonad",
+                      "source":  "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "آدم گرسنه، خواب نان سنگک می‌بیند",
+                      "meaning":  "A hungry person dreams of sangak bread.",
+                      "lang":  "fa",
+                      "roman":  "âdam-e gorosne, khâb-e nân-e sangak mibinad",
+                      "source":  "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "آستین نو، بخور پلو",
+                      "meaning":  "Eat the rice, new sleeve: a jab at being treated according to your clothes.",
+                      "lang":  "fa",
+                      "roman":  "âstin-e now, bokhor polow",
+                      "source":  "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "آمدم صواب کنم، کباب شدم",
+                      "meaning":  "I came to do a good deed and got roasted for it.",
+                      "lang":  "fa",
+                      "roman":  "âmadam savâb konam, kabâb shodam",
+                      "source":  "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "آن را که حساب پاک است، از محاسبه چه باک است",
+                      "meaning":  "Those with clean accounts need not fear an audit.",
+                      "lang":  "fa",
+                      "roman":  "ân râ ke hesâb pâk ast, az mohâsebe che bâk ast",
+                      "source":  "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "آب آمد و تیمم باطل شد",
+                      "meaning":  "Once water arrives, the substitute is no longer needed.",
+                      "lang":  "fa",
+                      "roman":  "âb âmad o tayammom bâtel shod",
+                      "source":  "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "صبح بخیر",
+                      "meaning":  "Good morning.",
+                      "lang":  "fa",
+                      "roman":  "sobh bekheyr",
+                      "source":  "https://en.wikivoyage.org/wiki/Persian_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "عصر بخیر",
+                      "meaning":  "Good evening.",
+                      "lang":  "fa",
+                      "roman":  "asr bekheyr",
+                      "source":  "https://en.wikivoyage.org/wiki/Persian_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "شب بخیر",
+                      "meaning":  "Good night.",
+                      "lang":  "fa",
+                      "roman":  "shab bekheyr",
+                      "source":  "https://en.wikivoyage.org/wiki/Persian_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "شب خوش",
+                      "meaning":  "Have a good night.",
+                      "lang":  "fa",
+                      "roman":  "shab khosh",
+                      "source":  "https://en.wikivoyage.org/wiki/Persian_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "خداحافظ",
+                      "meaning":  "Goodbye.",
+                      "lang":  "fa",
+                      "roman":  "khodâhâfez",
+                      "source":  "https://en.wikivoyage.org/wiki/Persian_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "چطورید؟",
+                      "meaning":  "How are you?",
+                      "lang":  "fa",
+                      "roman":  "chetorid?",
+                      "source":  "https://en.wikivoyage.org/wiki/Persian_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "خوشبختم",
+                      "meaning":  "Nice to meet you.",
+                      "lang":  "fa",
+                      "roman":  "khoshbakhtam",
+                      "source":  "https://en.wikivoyage.org/wiki/Persian_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "سلام عزیزم",
+                      "meaning":  "Hello, my dear.",
+                      "lang":  "fa",
+                      "roman":  "salâm azizam",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "حالت چطوره؟",
+                      "meaning":  "How are you? (informal)",
+                      "lang":  "fa",
+                      "roman":  "hâlet chetore?",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "خوبی؟",
+                      "meaning":  "You good?",
+                      "lang":  "fa",
+                      "roman":  "khubi?",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "خوش اومدی",
+                      "meaning":  "Welcome. (informal)",
+                      "lang":  "fa",
+                      "roman":  "khosh umadi",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "خوش آمدید",
+                      "meaning":  "Welcome. (formal)",
+                      "lang":  "fa",
+                      "roman":  "khosh âmadid",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "چه خبر؟",
+                      "meaning":  "What\u0027s new?",
+                      "lang":  "fa",
+                      "roman":  "che khabar?",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "برو سلامت",
+                      "meaning":  "Go safely.",
+                      "lang":  "fa",
+                      "roman":  "boro salâmat",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "موفق باشی",
+                      "meaning":  "Good luck.",
+                      "lang":  "fa",
+                      "roman":  "movaffaq bâshi",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "موفق باشید",
+                      "meaning":  "Good luck. (formal)",
+                      "lang":  "fa",
+                      "roman":  "movaffaq bâshid",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "خدا یارت",
+                      "meaning":  "May God be with you.",
+                      "lang":  "fa",
+                      "roman":  "Khodâ yârat",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "خدا نگهدار",
+                      "meaning":  "God keep you (warm goodbye).",
+                      "lang":  "fa",
+                      "roman":  "Khodâ negahdâr",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "سلامت باشید",
+                      "meaning":  "Stay well.",
+                      "lang":  "fa",
+                      "roman":  "salâmat bâshid",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "تولدت مبارک",
+                      "meaning":  "Happy birthday.",
+                      "lang":  "fa",
+                      "roman":  "tavallodet mobârak",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "سالهای سال زندگی کنی",
+                      "meaning":  "May you live many, many years.",
+                      "lang":  "fa",
+                      "roman":  "sâlhâ-ye sâl zendegi koni",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "ایشالا صد سال زنده باشی",
+                      "meaning":  "May you live to a hundred.",
+                      "lang":  "fa",
+                      "roman":  "ishâllâ sad sâl zende bâshi",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "هر سال این موقع همینجوری شاد باشی",
+                      "meaning":  "May you be this happy at this time every year.",
+                      "lang":  "fa",
+                      "roman":  "har sâl in moqe haminjuri shâd bâshi",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "تبریک میگم",
+                      "meaning":  "Congratulations.",
+                      "lang":  "fa",
+                      "roman":  "tabrik migam",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "مبارک باشه",
+                      "meaning":  "May it be blessed (congratulations).",
+                      "lang":  "fa",
+                      "roman":  "mobârak bâshe",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "خوشبخت بشید",
+                      "meaning":  "May you be happy together.",
+                      "lang":  "fa",
+                      "roman":  "khoshbakht beshid",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "به پای هم پیر بشید",
+                      "meaning":  "May you grow old together.",
+                      "lang":  "fa",
+                      "roman":  "be pâ-ye ham pir beshid",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "زندگیتون پر از عشق باشه",
+                      "meaning":  "May your life be full of love.",
+                      "lang":  "fa",
+                      "roman":  "zendegitun por az eshq bâshe",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "عید مبارک",
+                      "meaning":  "Happy holiday.",
+                      "lang":  "fa",
+                      "roman":  "eyd mobârak",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "سال نو مبارک",
+                      "meaning":  "Happy New Year.",
+                      "lang":  "fa",
+                      "roman":  "sâl-e now mobârak",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "عیدتون مبارک",
+                      "meaning":  "Happy holiday to you. (polite)",
+                      "lang":  "fa",
+                      "roman":  "eydetun mobârak",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "سال خوبی داشته باشید",
+                      "meaning":  "Have a good year.",
+                      "lang":  "fa",
+                      "roman":  "sâl-e khubi dâshte bâshid",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "شب یلداتون مبارک",
+                      "meaning":  "Happy Yalda Night.",
+                      "lang":  "fa",
+                      "roman":  "shab-e yaldâtun mobârak",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "ایشالا سال بعد کنار هم باشیم",
+                      "meaning":  "May we be together next year.",
+                      "lang":  "fa",
+                      "roman":  "ishâllâ sâl-e ba\u0027d kenâr-e ham bâshim",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "چشمت روشن",
+                      "meaning":  "May your eyes be bright (said on good news or a loved one\u0027s return).",
+                      "lang":  "fa",
+                      "roman":  "cheshmet rowshan",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "درود",
+                      "meaning":  "Greetings.",
+                      "lang":  "fa",
+                      "roman":  "dorud",
+                      "source":  "https://en.wiktionary.org/wiki/Category:Persian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "لطفا",
+                      "meaning":  "Please.",
+                      "lang":  "fa",
+                      "roman":  "lotfan",
+                      "source":  "https://en.wikivoyage.org/wiki/Persian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "خیلی ممنون",
+                      "meaning":  "Thank you very much.",
+                      "lang":  "fa",
+                      "roman":  "kheyli mamnun",
+                      "source":  "https://en.wikivoyage.org/wiki/Persian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "سپاس",
+                      "meaning":  "Thanks.",
+                      "lang":  "fa",
+                      "roman":  "sepâs",
+                      "source":  "https://en.wikivoyage.org/wiki/Persian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "خواهش می‌کنم",
+                      "meaning":  "You\u0027re welcome.",
+                      "lang":  "fa",
+                      "roman":  "khâhesh mikonam",
+                      "source":  "https://en.wikivoyage.org/wiki/Persian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "بله",
+                      "meaning":  "Yes.",
+                      "lang":  "fa",
+                      "roman":  "bale",
+                      "source":  "https://en.wikivoyage.org/wiki/Persian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "نه",
+                      "meaning":  "No.",
+                      "lang":  "fa",
+                      "roman":  "na",
+                      "source":  "https://en.wikivoyage.org/wiki/Persian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "ببخشید",
+                      "meaning":  "Excuse me / sorry.",
+                      "lang":  "fa",
+                      "roman":  "bebakhshid",
+                      "source":  "https://en.wikivoyage.org/wiki/Persian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "خوبم، خیلی ممنون",
+                      "meaning":  "I\u0027m fine, thank you.",
+                      "lang":  "fa",
+                      "roman":  "khubam, kheyli mamnun",
+                      "source":  "https://en.wikivoyage.org/wiki/Persian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "می‌بینمت",
+                      "meaning":  "See you.",
+                      "lang":  "fa",
+                      "roman":  "mibinamet",
+                      "source":  "https://en.wikivoyage.org/wiki/Persian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "نمی‌فهمم",
+                      "meaning":  "I don\u0027t understand.",
+                      "lang":  "fa",
+                      "roman":  "nemifahmam",
+                      "source":  "https://en.wikivoyage.org/wiki/Persian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "خوشمزه بود",
+                      "meaning":  "It was delicious.",
+                      "lang":  "fa",
+                      "roman":  "khoshmaze bud",
+                      "source":  "https://en.wikivoyage.org/wiki/Persian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "چند است؟",
+                      "meaning":  "How much is it?",
+                      "lang":  "fa",
+                      "roman":  "chand ast?",
+                      "source":  "https://en.wikivoyage.org/wiki/Persian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "خیلی گران است",
+                      "meaning":  "That\u0027s very expensive.",
+                      "lang":  "fa",
+                      "roman":  "kheyli gerân ast",
+                      "source":  "https://en.wikivoyage.org/wiki/Persian_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "مرسی",
+                      "meaning":  "Thanks. (casual)",
+                      "lang":  "fa",
+                      "roman":  "mersi",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "متشکرم",
+                      "meaning":  "Thank you. (formal)",
+                      "lang":  "fa",
+                      "roman":  "motashakkeram",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "زحمت کشیدی",
+                      "meaning":  "Thanks for going to the trouble.",
+                      "lang":  "fa",
+                      "roman":  "zahmat keshidi",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "دستت درد نکنه",
+                      "meaning":  "Thank you (literally \"may your hand not hurt\").",
+                      "lang":  "fa",
+                      "roman":  "dastet dard nakone",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "خسته نباشید",
+                      "meaning":  "May you not be tired (appreciation for someone\u0027s work).",
+                      "lang":  "fa",
+                      "roman":  "khaste nabâshid",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "نوش جان",
+                      "meaning":  "Enjoy your food.",
+                      "lang":  "fa",
+                      "roman":  "nush-e jân",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "قربونت برم",
+                      "meaning":  "An affectionate \"I\u0027d give myself for you\".",
+                      "lang":  "fa",
+                      "roman":  "ghorbunet beram",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "خدا رو شکر",
+                      "meaning":  "Thank God.",
+                      "lang":  "fa",
+                      "roman":  "Khodâ ro shokr",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "خدا برکت بده",
+                      "meaning":  "May God bless it with plenty.",
+                      "lang":  "fa",
+                      "roman":  "Khodâ barakat bede",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "خدا خیرت بده",
+                      "meaning":  "May God reward your kindness.",
+                      "lang":  "fa",
+                      "roman":  "Khodâ kheyret bede",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "خدا بزرگه",
+                      "meaning":  "God is great (said to keep hope in hard times).",
+                      "lang":  "fa",
+                      "roman":  "Khodâ bozorge",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "ایشالا",
+                      "meaning":  "God willing / hopefully.",
+                      "lang":  "fa",
+                      "roman":  "ishâllâ",
+                      "source":  "https://persianwithel.com/learning-guides/persian-toasts-blessings/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "مشکلی نیست",
+                      "meaning":  "No problem.",
+                      "lang":  "fa",
+                      "roman":  "moshkeli nist",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "بفرمایید",
+                      "meaning":  "Please, go ahead / after you / help yourself.",
+                      "lang":  "fa",
+                      "roman":  "befarmâyid",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "قابل شما رو نداره",
+                      "meaning":  "It\u0027s not worthy of you (polite taarof).",
+                      "lang":  "fa",
+                      "roman":  "qâbel-e shomâ ro nadâre",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "ناقابله",
+                      "meaning":  "It\u0027s nothing much (said when giving a gift).",
+                      "lang":  "fa",
+                      "roman":  "nâqâbele",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "عزیز دلم",
+                      "meaning":  "Dear of my heart.",
+                      "lang":  "fa",
+                      "roman":  "aziz-e delam",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "دوستت دارم",
+                      "meaning":  "I love you.",
+                      "lang":  "fa",
+                      "roman":  "dustet dâram",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "دلم برات تنگ شده",
+                      "meaning":  "I miss you.",
+                      "lang":  "fa",
+                      "roman":  "delam barât tang shode",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "حالم خوبه",
+                      "meaning":  "I\u0027m fine.",
+                      "lang":  "fa",
+                      "roman":  "hâlam khube",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "خوشحالم",
+                      "meaning":  "I\u0027m happy.",
+                      "lang":  "fa",
+                      "roman":  "khoshhâlam",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "نمی‌دونم",
+                      "meaning":  "I don\u0027t know.",
+                      "lang":  "fa",
+                      "roman":  "nemidunam",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "باشه",
+                      "meaning":  "Okay.",
+                      "lang":  "fa",
+                      "roman":  "bâshe",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "البته",
+                      "meaning":  "Of course.",
+                      "lang":  "fa",
+                      "roman":  "albatte",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "حتماً",
+                      "meaning":  "Definitely.",
+                      "lang":  "fa",
+                      "roman":  "hatman",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "شاید",
+                      "meaning":  "Maybe.",
+                      "lang":  "fa",
+                      "roman":  "shâyad",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "مطمئنی؟",
+                      "meaning":  "Are you sure?",
+                      "lang":  "fa",
+                      "roman":  "motma\u0027eni?",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "بیا بریم",
+                      "meaning":  "Come on, let\u0027s go.",
+                      "lang":  "fa",
+                      "roman":  "biâ berim",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "صبر کن",
+                      "meaning":  "Wait.",
+                      "lang":  "fa",
+                      "roman":  "sabr kon",
+                      "source":  "https://school.danaa.app/persian-phrases-for-daily-life/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "دمت گرم",
+                      "meaning":  "Well done, good on you.",
+                      "lang":  "fa",
+                      "roman":  "damet garm",
+                      "source":  "https://talkinpersian.com/common-persian-idioms/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "موش بخوردت",
+                      "meaning":  "You\u0027re adorable (literally \"may a mouse eat you\").",
+                      "lang":  "fa",
+                      "roman":  "mush bokhoradet",
+                      "source":  "https://talkinpersian.com/common-persian-idioms/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "سرم رفت",
+                      "meaning":  "It\u0027s too noisy or too much talk for me.",
+                      "lang":  "fa",
+                      "roman":  "saram raft",
+                      "source":  "https://talkinpersian.com/common-persian-idioms/"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "Samanu, a sweet paste made from sprouted wheat, is a traditional Nowruz food.",
+                      "source":  "https://en.wikipedia.org/wiki/Iranian_cuisine"
+                  },
+                  {
+                      "text":  "Golpar, or Persian hogweed, grows wild in the mountains and is used to season soups and stews.",
+                      "source":  "https://en.wikipedia.org/wiki/Iranian_cuisine"
+                  },
+                  {
+                      "text":  "In Gilan province the traditional rice dish is kateh, cooked until all the water is absorbed.",
+                      "source":  "https://en.wikipedia.org/wiki/Iranian_cuisine"
+                  },
+                  {
+                      "text":  "Verjuice, the sour juice of unripe grapes, is used to add tang to soups and stews.",
+                      "source":  "https://en.wikipedia.org/wiki/Iranian_cuisine"
+                  },
+                  {
+                      "text":  "Records suggest that Persian ice houses were being built as far back as 400 BC.",
+                      "source":  "https://en.wikipedia.org/wiki/Yakhch%C4%81l"
+                  },
+                  {
+                      "text":  "Shahr-e Sukhteh, the \"Burnt City\" in Sistan and Baluchestan, is a Bronze Age settlement on the World Heritage list.",
+                      "source":  "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran"
+                  },
+                  {
+                      "text":  "The Friday Mosque of Isfahan has roots going back to 841 and shows how Iranian architecture changed over the centuries.",
+                      "source":  "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran"
+                  },
+                  {
+                      "text":  "Barbad, a musician at the Sasanian court, is credited with a system of seven royal modes and 360 melodies.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Iran"
+                  },
+                  {
+                      "text":  "Nowruz, the Persian New Year, begins at the spring equinox, so it usually falls between 19 and 22 March. Its name means roughly \"new day\".",
+                      "source":  "https://en.wikipedia.org/wiki/Nowruz"
+                  },
+                  {
+                      "text":  "Before Nowruz, households traditionally give the home a thorough spring clean and buy new clothes and flowers such as hyacinths and tulips.",
+                      "source":  "https://en.wikipedia.org/wiki/Nowruz"
+                  },
+                  {
+                      "text":  "The haft-sin table holds seven items whose Persian names start with the letter sin, such as sprouts, apples, garlic, sumac and vinegar.",
+                      "source":  "https://en.wikipedia.org/wiki/Nowruz"
+                  },
+                  {
+                      "text":  "A Nowruz table may also carry a mirror, candles, painted eggs, goldfish, coins and a book such as the Shahnameh or the poems of Hafez.",
+                      "source":  "https://en.wikipedia.org/wiki/Nowruz"
+                  },
+                  {
+                      "text":  "During Nowruz visits, younger people traditionally call on their elders first, and hosts serve tea, pastries, fruit and nuts.",
+                      "source":  "https://en.wikipedia.org/wiki/Nowruz"
+                  },
+                  {
+                      "text":  "On Sizdah Bedar, the thirteenth day of the new year, people picnic outdoors and release the sprouts from their New Year table into running water.",
+                      "source":  "https://en.wikipedia.org/wiki/Nowruz"
+                  },
+                  {
+                      "text":  "Two traditional heralds of Nowruz are Amu Nowruz, who brings children gifts, and Haji Firuz, who dances and plays the tambourine.",
+                      "source":  "https://en.wikipedia.org/wiki/Nowruz"
+                  },
+                  {
+                      "text":  "Chelow kabab, fluffy steamed white rice served with kebab, is regarded as the national dish of Iran.",
+                      "source":  "https://en.wikipedia.org/wiki/Iranian_cuisine"
+                  },
+                  {
+                      "text":  "Tahdig is the prized crisp layer from the bottom of the rice pot, sometimes made with bread or potato slices.",
+                      "source":  "https://en.wikipedia.org/wiki/Iranian_cuisine"
+                  },
+                  {
+                      "text":  "Khoresh is a family of stews served with rice, often combining herbs, meat and fruit with flavours such as saffron and pomegranate.",
+                      "source":  "https://en.wikipedia.org/wiki/Iranian_cuisine"
+                  },
+                  {
+                      "text":  "Tea is usually the first thing offered to a guest, and some people hold a sugar lump in their mouth while sipping it.",
+                      "source":  "https://en.wikipedia.org/wiki/Iranian_cuisine"
+                  },
+                  {
+                      "text":  "Faloodeh, a semi-frozen dessert of thin noodles in rose-water syrup, is associated with the city of Shiraz.",
+                      "source":  "https://en.wikipedia.org/wiki/Iranian_cuisine"
+                  },
+                  {
+                      "text":  "Chogha Zanbil is an Elamite ziggurat from around 1250 BC and was among the first Iranian sites on the UNESCO World Heritage list, in 1979.",
+                      "source":  "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran"
+                  },
+                  {
+                      "text":  "Persepolis was a ceremonial capital of the Achaemenid Empire, founded under Darius I.",
+                      "source":  "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran"
+                  },
+                  {
+                      "text":  "Naqsh-e Jahan Square in Isfahan is a vast Safavid-era square ringed by mosques and palaces.",
+                      "source":  "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran"
+                  },
+                  {
+                      "text":  "Pasargadae, the early capital of Cyrus the Great, preserves palaces, gardens and his tomb.",
+                      "source":  "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran"
+                  },
+                  {
+                      "text":  "The Bisotun rock relief carries a trilingual inscription commissioned by Darius I.",
+                      "source":  "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran"
+                  },
+                  {
+                      "text":  "Shushtar\u0027s historic water system is an ancient network of canals, tunnels and mills fed by the Karun River.",
+                      "source":  "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran"
+                  },
+                  {
+                      "text":  "The Tabriz Bazaar is a covered brick market complex that was a major trading centre on the Silk Road.",
+                      "source":  "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran"
+                  },
+                  {
+                      "text":  "UNESCO lists \"The Persian Garden\" as a group of nine gardens, designed around water and a four-part layout.",
+                      "source":  "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran"
+                  },
+                  {
+                      "text":  "The Gonbad-e Qabus is an 11th-century brick tomb tower about 53 metres tall.",
+                      "source":  "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran"
+                  },
+                  {
+                      "text":  "In the village of Maymand in Kerman province, some residents still spend winters in homes carved into the rock.",
+                      "source":  "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran"
+                  },
+                  {
+                      "text":  "The historic city of Yazd is a desert city of earthen architecture, supplied by underground channels called qanats.",
+                      "source":  "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran"
+                  },
+                  {
+                      "text":  "The Hyrcanian Forests along the Caspian Sea are ancient woodlands, a green contrast to Iran\u0027s deserts.",
+                      "source":  "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran"
+                  },
+                  {
+                      "text":  "The Trans-Iranian Railway, built from 1927 to 1938, runs 1,394 km from the Caspian Sea to the Persian Gulf.",
+                      "source":  "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran"
+                  },
+                  {
+                      "text":  "Persian caravanserais were roadside inns for travellers; 54 of them were added to the World Heritage list in 2023.",
+                      "source":  "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran"
+                  },
+                  {
+                      "text":  "Iran lies between the Caspian Sea to the north and the Persian Gulf and Gulf of Oman to the south.",
+                      "source":  "https://en.wikipedia.org/wiki/Iran"
+                  },
+                  {
+                      "text":  "Goats were being domesticated in what is now Iran about 10,000 years ago, at sites such as Ganj Dareh.",
+                      "source":  "https://en.wikipedia.org/wiki/Iran"
+                  },
+                  {
+                      "text":  "Ferdowsi\u0027s Shahnameh, the \u0027Book of Kings\u0027, written around the 10th century, is Iran\u0027s national epic.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Iran"
+                  },
+                  {
+                      "text":  "Poets such as Hafez, Saadi, Rumi and Omar Khayyam are celebrated names of Persian literature, and they inspired writers including Goethe and Emerson.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Iran"
+                  },
+                  {
+                      "text":  "The Persian word for a walled garden spread into many languages as the word \"paradise\".",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Iran"
+                  },
+                  {
+                      "text":  "On Chaharshanbe Suri, before the last Wednesday of the Iranian year, people jump over bonfires.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Iran"
+                  },
+                  {
+                      "text":  "The zurkhaneh, or \"house of strength\", is a traditional gym where athletes train with ritual movements and wrestling.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Iran"
+                  },
+                  {
+                      "text":  "Polo is said to have originated among ancient Iranian peoples.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Iran"
+                  },
+                  {
+                      "text":  "Yalda Night celebrates the winter solstice: families and friends stay up late eating and reciting poetry through the longest night of the year.",
+                      "source":  "https://en.wikipedia.org/wiki/Yald%C4%81_Night"
+                  },
+                  {
+                      "text":  "Pomegranates and watermelon are Yalda Night favourites, their red colour linked with dawn and life.",
+                      "source":  "https://en.wikipedia.org/wiki/Yald%C4%81_Night"
+                  },
+                  {
+                      "text":  "UNESCO added Yalda Night to its Intangible Cultural Heritage lists in 2022.",
+                      "source":  "https://en.wikipedia.org/wiki/Yald%C4%81_Night"
+                  },
+                  {
+                      "text":  "Long before electric fridges, Persians stored ice in the desert in tall domed ice houses called yakhchal. Today the word also means \"refrigerator\".",
+                      "source":  "https://en.wikipedia.org/wiki/Yakhch%C4%81l"
+                  },
+                  {
+                      "text":  "Windcatchers, called badgir, are towers that funnel breezes into buildings to cool them, and they are a familiar sight on the skyline of Yazd.",
+                      "source":  "https://en.wikipedia.org/wiki/Windcatcher"
+                  },
+                  {
+                      "text":  "Iran is home to the only known surviving population of the critically endangered Asiatic cheetah.",
+                      "source":  "https://en.wikipedia.org/wiki/Asiatic_cheetah"
+                  },
+                  {
+                      "text":  "Satellites have recorded ground temperatures above 70 °C in the Lut Desert, among the highest measured anywhere on Earth.",
+                      "source":  "https://en.wikipedia.org/wiki/Lut_Desert"
+                  },
+                  {
+                      "text":  "The Lut Desert has sand dunes up to about 300 metres tall, among the tallest in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Lut_Desert"
+                  },
+                  {
+                      "text":  "The famous Ardabil Carpet carries a woven inscription dating it to 1539-1540.",
+                      "source":  "https://en.wikipedia.org/wiki/Persian_carpet"
+                  },
+                  {
+                      "text":  "Iran grows around 90 percent of the world\u0027s saffron.",
+                      "source":  "https://en.wikipedia.org/wiki/Saffron"
+                  }
+              ]
+}

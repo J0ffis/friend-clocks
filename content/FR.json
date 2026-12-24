@@ -1,0 +1,198 @@
+{
+    "items":  [
+                  {
+                      "type":  "saying",
+                      "original":  "Après la pluie, le beau temps.",
+                      "meaning":  "After the rain comes fine weather.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/French_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "C'est en forgeant qu'on devient forgeron.",
+                      "meaning":  "Practice makes perfect.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/French_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il n'y a pas de fumée sans feu.",
+                      "meaning":  "There's no smoke without fire.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/French_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il faut battre le fer pendant qu'il est chaud.",
+                      "meaning":  "Strike while the iron is hot.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/French_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il ne faut pas réveiller le chat qui dort.",
+                      "meaning":  "Let sleeping dogs lie.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/French_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chat échaudé craint l'eau froide.",
+                      "meaning":  "A scalded cat fears even cold water: once bitten, twice shy.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/French_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Il ne faut pas vendre la peau de l'ours avant de l'avoir tué.",
+                      "meaning":  "Don't sell the bear's skin before you've caught the bear.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/French_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chagrin partagé, chagrin diminué; plaisir partagé, plaisir doublé.",
+                      "meaning":  "Sorrow shared is halved; joy shared is doubled.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/French_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Aide-toi et le ciel t'aidera.",
+                      "meaning":  "Heaven helps those who help themselves.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/French_proverbs"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bonjour.",
+                      "meaning":  "Hello.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Salut.",
+                      "meaning":  "Hi.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bonsoir.",
+                      "meaning":  "Good evening.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bonne nuit.",
+                      "meaning":  "Good night.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Au revoir.",
+                      "meaning":  "Goodbye.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Enchanté(e).",
+                      "meaning":  "Nice to meet you.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "S'il vous plaît.",
+                      "meaning":  "Please.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Merci.",
+                      "meaning":  "Thank you.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "De rien.",
+                      "meaning":  "You're welcome.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Excusez-moi.",
+                      "meaning":  "Excuse me.",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Comment vas-tu ?",
+                      "meaning":  "How are you?",
+                      "lang":  "fr-FR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/French_phrasebook"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "Lyon is known as France's gastronomic capital.",
+                      "source":  "https://en.wikivoyage.org/wiki/France"
+                  },
+                  {
+                      "text":  "Terroir is the idea that soil, climate and land shape how food and wine taste.",
+                      "source":  "https://en.wikivoyage.org/wiki/France"
+                  },
+                  {
+                      "text":  "Brittany, a western peninsula with Celtic heritage, is famous for crêpes.",
+                      "source":  "https://en.wikivoyage.org/wiki/France"
+                  },
+                  {
+                      "text":  "Bordeaux is celebrated for its wine and stone mansions.",
+                      "source":  "https://en.wikivoyage.org/wiki/France"
+                  },
+                  {
+                      "text":  "It is polite to open a conversation with \"bonjour\" by day or \"bonsoir\" in the evening.",
+                      "source":  "https://en.wikivoyage.org/wiki/France"
+                  },
+                  {
+                      "text":  "Even an imperfect attempt at French is usually met warmly.",
+                      "source":  "https://en.wikivoyage.org/wiki/France"
+                  },
+                  {
+                      "text":  "The national holiday is 14 July, known abroad as Bastille Day.",
+                      "source":  "https://en.wikivoyage.org/wiki/France"
+                  },
+                  {
+                      "text":  "The Assumption, in mid-August, is a public holiday.",
+                      "source":  "https://en.wikivoyage.org/wiki/France"
+                  }
+              ]
+}

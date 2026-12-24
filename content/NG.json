@@ -1,0 +1,182 @@
+{
+    "items":  [
+                  {
+                      "type":  "greeting",
+                      "original":  "Bawo ni?",
+                      "meaning":  "How are you?",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Yoruba_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ku àárọ̀",
+                      "meaning":  "Good morning",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Yoruba_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ku ìrọ̀lẹ́",
+                      "meaning":  "Good evening",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Yoruba_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "O dàárọ̀",
+                      "meaning":  "Good night",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Yoruba_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "O dabọ̀",
+                      "meaning":  "Goodbye",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Yoruba_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Inu mi dùn lati mọ̀ ọ́.",
+                      "meaning":  "Nice to meet you",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Yoruba_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ẹ jọ̀wọ́",
+                      "meaning":  "Please / excuse me",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Yoruba_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ẹ ṣe",
+                      "meaning":  "Thank you (respectful)",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Yoruba_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kò si nnkan kan",
+                      "meaning":  "You\u0027re welcome",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Yoruba_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bẹ́ẹ̀ni",
+                      "meaning":  "Yes",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Yoruba_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kò ye mi",
+                      "meaning":  "I don\u0027t understand",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Yoruba_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Aago meloo lo lu?",
+                      "meaning":  "What time is it?",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Yoruba_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ero ona ni royin oka to gbo",
+                      "meaning":  "Passers-by are the ones who spread the news.",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wikibooks.org/wiki/Yoruba/Proverbs_in_Yoruba"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Eyin to ta yo,wahala enu ni",
+                      "meaning":  "A tooth that sticks out is trouble for the whole mouth.",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wikibooks.org/wiki/Yoruba/Proverbs_in_Yoruba"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ile oba t\u0027o jo, ewa lo busi",
+                      "meaning":  "When the king\u0027s palace burns, it is rebuilt more beautiful.",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wikibooks.org/wiki/Yoruba/Proverbs_in_Yoruba"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gbogbo alangba lo d\u0027anu dele, a ko mo eyi t\u0027inu nrun",
+                      "meaning":  "All lizards lie on their bellies, so we can\u0027t tell which one has a stomach ache.",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wikibooks.org/wiki/Yoruba/Proverbs_in_Yoruba"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ile la ti n ko eso re ode",
+                      "meaning":  "Good character starts at home before it is shown outside.",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wikibooks.org/wiki/Yoruba/Proverbs_in_Yoruba"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A pę ko to jęun, ki ję ibaję",
+                      "meaning":  "One who waits before eating does not eat spoiled food.",
+                      "lang":  "yo",
+                      "roman":  "",
+                      "source":  "https://en.wikibooks.org/wiki/Yoruba/Proverbs_in_Yoruba"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "Yoruba artists are renowned sculptors, with celebrated terracotta works from the 12th to 14th centuries.",
+                      "source":  "https://en.wikipedia.org/wiki/Yoruba_culture"
+                  },
+                  {
+                      "text":  "Adire is indigo-dyed cloth made by Yoruba women using tie-and-dye and resist techniques.",
+                      "source":  "https://en.wikipedia.org/wiki/Yoruba_culture"
+                  },
+                  {
+                      "text":  "A first-born twin is often named Taiwo, meaning roughly the one who tastes the world first.",
+                      "source":  "https://en.wikipedia.org/wiki/Yoruba_culture"
+                  },
+                  {
+                      "text":  "A Yoruba baby can collect more than a dozen names, as relatives each give their own.",
+                      "source":  "https://en.wikipedia.org/wiki/Yoruba_culture"
+                  },
+                  {
+                      "text":  "At weddings and parties, guests \u0027spray\u0027 money, letting banknotes rain down on the celebrants.",
+                      "source":  "https://en.wikipedia.org/wiki/Yoruba_culture"
+                  },
+                  {
+                      "text":  "Yoruba has no gendered pronouns: the same word covers both he and she.",
+                      "source":  "https://en.wikipedia.org/wiki/Yoruba_culture"
+                  },
+                  {
+                      "text":  "Moin-moin (steamed bean pudding) and akara (bean fritters) are classic Yoruba foods.",
+                      "source":  "https://en.wikipedia.org/wiki/Yoruba_culture"
+                  },
+                  {
+                      "text":  "Honey features in Yoruba naming ceremonies as a wish for a sweet life.",
+                      "source":  "https://en.wikipedia.org/wiki/Yoruba_culture"
+                  }
+              ]
+}

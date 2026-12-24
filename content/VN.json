@@ -1,0 +1,190 @@
+{
+    "items":  [
+                  {
+                      "type":  "greeting",
+                      "original":  "Xin chào.",
+                      "meaning":  "Hello.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Vietnamese_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Chào.",
+                      "meaning":  "Hi / bye.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Vietnamese_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "A-lô.",
+                      "meaning":  "Hello (on the phone).",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Vietnamese_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Bạn khỏe không?",
+                      "meaning":  "How are you?",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Vietnamese_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Tạm biệt",
+                      "meaning":  "Goodbye",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Vietnamese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tôi khoẻ, cảm ơn.",
+                      "meaning":  "I\u0027m fine, thank you.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Vietnamese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cảm ơn.",
+                      "meaning":  "Thank you.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Vietnamese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Làm ơn.",
+                      "meaning":  "Please.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Vietnamese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Không sao đâu.",
+                      "meaning":  "No problem / you\u0027re welcome.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Vietnamese_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Xin lỗi.",
+                      "meaning":  "Sorry.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Vietnamese_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chậm mà chắc.",
+                      "meaning":  "Slow but sure.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Có chí thì nên.",
+                      "meaning":  "Where there\u0027s a will, there\u0027s a way.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Có công mài sắt có ngày nên kim.",
+                      "meaning":  "Keep grinding the iron and one day you\u0027ll have a needle.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Đầu xuôi đuôi lọt.",
+                      "meaning":  "If the head goes through smoothly, the tail will follow.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gần mực thì đen, gần đèn thì rạng.",
+                      "meaning":  "Near ink you turn black; near a lamp you shine.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Im lặng là vàng.",
+                      "meaning":  "Silence is golden.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nhân nào, quả nấy.",
+                      "meaning":  "As the seed, so the fruit.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nước chảy đá mòn.",
+                      "meaning":  "Flowing water wears away stone.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Thất bại là mẹ thành công.",
+                      "meaning":  "Failure is the mother of success.",
+                      "lang":  "vi",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Vietnamese_proverbs"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "Vietnamese cooking has distinct northern, central and southern styles, built around rice and fish sauce.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Vietnam"
+                  },
+                  {
+                      "text":  "Phở comes from northern Vietnam, and thin slices of raw beef can cook right in the hot broth.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Vietnam"
+                  },
+                  {
+                      "text":  "More than 100 languages, from five language families, are spoken in Vietnam.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Vietnam"
+                  },
+                  {
+                      "text":  "Before the Latin-based alphabet, Vietnamese literature was often written in chữ Nôm, adapted from Chinese characters.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Vietnam"
+                  },
+                  {
+                      "text":  "A late 4th-century Old Cham inscription in Vietnam is the oldest known writing in any Southeast Asian language.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Vietnam"
+                  },
+                  {
+                      "text":  "Vietnamese silk painting is prized for its soft, atmospheric quality and bold colour.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Vietnam"
+                  },
+                  {
+                      "text":  "Families once asked scholars to write calligraphy for them at Tết, the Lunar New Year.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Vietnam"
+                  },
+                  {
+                      "text":  "Many Vietnamese keep an ancestor altar at home or at work, whatever their religion.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Vietnam"
+                  }
+              ]
+}

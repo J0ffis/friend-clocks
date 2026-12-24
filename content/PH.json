@@ -1,0 +1,198 @@
+{
+    "items":  [
+                  {
+                      "type":  "greeting",
+                      "original":  "Kumusta ka?",
+                      "meaning":  "How are you?",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Filipino_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Magandang umaga",
+                      "meaning":  "Good morning",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Filipino_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Magandang hapon",
+                      "meaning":  "Good afternoon",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Filipino_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Magandang gabi",
+                      "meaning":  "Good evening",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Filipino_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Paalam",
+                      "meaning":  "Goodbye",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Filipino_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ingat!",
+                      "meaning":  "Take care!",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Filipino_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Maraming salamat",
+                      "meaning":  "Thank you very much",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Filipino_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Walang anuman",
+                      "meaning":  "You\u0027re welcome",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Filipino_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sandali lang",
+                      "meaning":  "Just a moment",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Filipino_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tara na!",
+                      "meaning":  "Let\u0027s go!",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Filipino_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Habang may buhay, may pag-asa.",
+                      "meaning":  "While there is life, there is hope.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kapag may usok, may apoy.",
+                      "meaning":  "Where there\u0027s smoke, there\u0027s fire.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ang lumalakad nang mabagal, kung matinik ay mababaw; Ang lumalakad nang matulin, kung matinik ay malalim.",
+                      "meaning":  "Walk slowly and a thorn goes in shallow; rush and it goes in deep.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Filipino_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ang kita sa bula, sa bula rin mawawala.",
+                      "meaning":  "What comes from bubbles vanishes like bubbles: easy come, easy go.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://ling-app.com/blog/common-tagalog-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Batong pagulong-gulong, di kakapitan ng lumot.",
+                      "meaning":  "A rolling stone gathers no moss.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://ling-app.com/blog/common-tagalog-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ang kalusugan ay kayamanan.",
+                      "meaning":  "Health is wealth.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://ling-app.com/blog/common-tagalog-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ang buhay ay parang gulong: Minsang nasa ibabaw ka, minsang nasa ilalim ka.",
+                      "meaning":  "Life is like a wheel: sometimes you\u0027re on top, sometimes below.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://ling-app.com/blog/common-tagalog-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Walang palayok na walang kasukat na taklob.",
+                      "meaning":  "Every pot has a matching lid.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://ling-app.com/blog/common-tagalog-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kung ano ang puno, siya rin ang bunga.",
+                      "meaning":  "As the tree, so the fruit.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://ling-app.com/blog/common-tagalog-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Biruin mo ang lasing wag lang ang bagong gising.",
+                      "meaning":  "Joke with someone drunk, but not with someone who just woke up.",
+                      "lang":  "fil",
+                      "roman":  "",
+                      "source":  "https://ling-app.com/blog/common-tagalog-proverbs/"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "Pottery making in the Philippine islands goes back to around 6000 BC.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_Philippines"
+                  },
+                  {
+                      "text":  "Early Visayans were called \u0027painted people\u0027 by Europeans because of their tattoos.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_Philippines"
+                  },
+                  {
+                      "text":  "Traditional nipa huts are raised on stilts, partly because of rainy-season flooding.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_Philippines"
+                  },
+                  {
+                      "text":  "Four of the country\u0027s baroque churches are UNESCO World Heritage Sites.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_Philippines"
+                  },
+                  {
+                      "text":  "Ibong Adarna is a classic Filipino tale about a magical bird.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_Philippines"
+                  },
+                  {
+                      "text":  "In the Singkil dance, performers step nimbly between clashing bamboo poles.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_Philippines"
+                  },
+                  {
+                      "text":  "The Itneg people\u0027s binakol blankets use patterns that create optical illusions.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_Philippines"
+                  },
+                  {
+                      "text":  "The Tboli weave t\u0027nalak, a geometric tie-dyed cloth made from abaca fibre.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_Philippines"
+                  }
+              ]
+}

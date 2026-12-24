@@ -1,0 +1,182 @@
+{
+    "items":  [
+                  {
+                      "type":  "greeting",
+                      "original":  "안녕하세요",
+                      "meaning":  "Hello (polite)",
+                      "lang":  "ko",
+                      "roman":  "annyeonghaseyo",
+                      "source":  "https://en.wikivoyage.org/wiki/Korean_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "안녕",
+                      "meaning":  "Hi / bye (informal)",
+                      "lang":  "ko",
+                      "roman":  "annyeong",
+                      "source":  "https://en.wikivoyage.org/wiki/Korean_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "여보세요",
+                      "meaning":  "Hello (on the phone)",
+                      "lang":  "ko",
+                      "roman":  "yeoboseyo",
+                      "source":  "https://en.wikivoyage.org/wiki/Korean_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "만나서 반갑습니다",
+                      "meaning":  "Nice to meet you.",
+                      "lang":  "ko",
+                      "roman":  "mannaseo bangapseumnida",
+                      "source":  "https://en.wikivoyage.org/wiki/Korean_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "안녕히 가십시오",
+                      "meaning":  "Goodbye (to someone leaving)",
+                      "lang":  "ko",
+                      "roman":  "annyeonghi gasipsio",
+                      "source":  "https://en.wikivoyage.org/wiki/Korean_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "감사합니다",
+                      "meaning":  "Thank you.",
+                      "lang":  "ko",
+                      "roman":  "gamsahamnida",
+                      "source":  "https://en.wikivoyage.org/wiki/Korean_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "부탁합니다",
+                      "meaning":  "Please.",
+                      "lang":  "ko",
+                      "roman":  "butakamnida",
+                      "source":  "https://en.wikivoyage.org/wiki/Korean_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "죄송합니다",
+                      "meaning":  "I\u0027m sorry.",
+                      "lang":  "ko",
+                      "roman":  "joesonghamnida",
+                      "source":  "https://en.wikivoyage.org/wiki/Korean_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "도와주세요!",
+                      "meaning":  "Help me, please!",
+                      "lang":  "ko",
+                      "roman":  "dowajuseyo",
+                      "source":  "https://en.wikivoyage.org/wiki/Korean_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "아는 길도 물어가라",
+                      "meaning":  "Ask the way even on a road you know.",
+                      "lang":  "ko",
+                      "roman":  "aneun gildo mureogara",
+                      "source":  "https://en.wikiquote.org/wiki/Korean_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "빈 수레가 요란하다",
+                      "meaning":  "An empty cart rattles loudest.",
+                      "lang":  "ko",
+                      "roman":  "bin surega yoranhada",
+                      "source":  "https://en.wikiquote.org/wiki/Korean_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "고래 싸움에 새우등 터진다",
+                      "meaning":  "When whales fight, the shrimp\u0027s back breaks.",
+                      "lang":  "ko",
+                      "roman":  "gorae ssaume saeu deung teojinda",
+                      "source":  "https://en.wikiquote.org/wiki/Korean_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "콩 심은데 콩나고, 팥 심은데 팥난다",
+                      "meaning":  "Plant beans, get beans; plant red beans, get red beans.",
+                      "lang":  "ko",
+                      "roman":  "kong simeun de kong nago, pat simeun de pat nanda",
+                      "source":  "https://en.wikiquote.org/wiki/Korean_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "낮말은 새가 듣고 밤말은 쥐가 듣는다.",
+                      "meaning":  "Birds hear words by day, mice hear them by night.",
+                      "lang":  "ko",
+                      "roman":  "nanmareun saega deutgo bammareun jwiga deunneunda",
+                      "source":  "https://en.wikiquote.org/wiki/Korean_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "서당개 삼 년에 풍월 읊는다",
+                      "meaning":  "After three years at a village school, even the dog recites poetry.",
+                      "lang":  "ko",
+                      "roman":  "seodang gae sam nyeone pungwol eumneunda",
+                      "source":  "https://en.wikiquote.org/wiki/Korean_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "뜻이 있는 곳에 길이 있다",
+                      "meaning":  "Where there\u0027s a will, there\u0027s a way.",
+                      "lang":  "ko",
+                      "roman":  "tteusi inneun gose giri itda",
+                      "source":  "https://en.wikiquote.org/wiki/Korean_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "시작이 반이다",
+                      "meaning":  "Starting is half the job.",
+                      "lang":  "ko",
+                      "roman":  "sijagi banida",
+                      "source":  "https://en.wikiquote.org/wiki/Korean_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "원숭이도 나무에서 떨어진다.",
+                      "meaning":  "Even monkeys fall from trees.",
+                      "lang":  "ko",
+                      "roman":  "wonsungido namueseo tteoreojinda",
+                      "source":  "https://en.wikiquote.org/wiki/Korean_proverbs"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "Pansori is a traditional performance by one singer and one drummer that can last for hours.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Korea"
+                  },
+                  {
+                      "text":  "Chuseok is a three-day harvest holiday held around the 15th day of the eighth lunar month.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Korea"
+                  },
+                  {
+                      "text":  "Families enjoy songpyeon, filled rice cakes, at Chuseok.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Korea"
+                  },
+                  {
+                      "text":  "Eating tteokguk, rice cake soup, at Lunar New Year is said to make you a year older.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Korea"
+                  },
+                  {
+                      "text":  "The board game yut nori is a Lunar New Year favourite.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Korea"
+                  },
+                  {
+                      "text":  "Tteokbokki was once royal court food and is now a popular everyday snack.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Korea"
+                  },
+                  {
+                      "text":  "PC bangs are cafés where people play computer games at low hourly rates.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Korea"
+                  },
+                  {
+                      "text":  "Webtoons, comics made for scrolling online, took off in South Korea in the early 2000s.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_South_Korea"
+                  }
+              ]
+}

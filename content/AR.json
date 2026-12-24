@@ -1,0 +1,198 @@
+{
+    "items":  [
+                  {
+                      "type":  "saying",
+                      "original":  "Lo barato cuesta caro.",
+                      "meaning":  "Buying cheap ends up costing more.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://www.lifeder.com/refranes-argentinos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Amigos y libros, pocos y buenos.",
+                      "meaning":  "Friends and books: few but good.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://www.lifeder.com/refranes-argentinos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Después del chaparrón siempre sale el sol.",
+                      "meaning":  "After the downpour the sun always comes out.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://www.lifeder.com/refranes-argentinos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La casa con buen cimiento no teme a ningún viento.",
+                      "meaning":  "A house with good foundations fears no wind.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://www.lifeder.com/refranes-argentinos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Hoy por ti, mañana por mí.",
+                      "meaning":  "I help you today, you help me tomorrow.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://www.lifeder.com/refranes-argentinos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Más vale aprender de viejo que morir necio.",
+                      "meaning":  "Better to learn when old than to die ignorant.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://www.lifeder.com/refranes-argentinos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Al arbolito, hay que enderezarlo desde chiquito.",
+                      "meaning":  "Straighten the little tree while it is young.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://www.lifeder.com/refranes-argentinos/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Che",
+                      "meaning":  "Hey!",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://ciee.org/go-abroad/college-study-abroad/blog/top-20-argentinian-slang-words-and-phrases-you-must-know"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Joya",
+                      "meaning":  "Great, perfect.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://ciee.org/go-abroad/college-study-abroad/blog/top-20-argentinian-slang-words-and-phrases-you-must-know"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Copado",
+                      "meaning":  "Cool.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://ciee.org/go-abroad/college-study-abroad/blog/top-20-argentinian-slang-words-and-phrases-you-must-know"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Posta",
+                      "meaning":  "For real.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://ciee.org/go-abroad/college-study-abroad/blog/top-20-argentinian-slang-words-and-phrases-you-must-know"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Fiaca",
+                      "meaning":  "Laziness, no motivation.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://ciee.org/go-abroad/college-study-abroad/blog/top-20-argentinian-slang-words-and-phrases-you-must-know"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bondi",
+                      "meaning":  "Bus.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://ciee.org/go-abroad/college-study-abroad/blog/top-20-argentinian-slang-words-and-phrases-you-must-know"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Laburo",
+                      "meaning":  "Work or job.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://ciee.org/go-abroad/college-study-abroad/blog/top-20-argentinian-slang-words-and-phrases-you-must-know"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Quilombo",
+                      "meaning":  "A big mess.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://ciee.org/go-abroad/college-study-abroad/blog/top-20-argentinian-slang-words-and-phrases-you-must-know"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Traje facturas",
+                      "meaning":  "I brought pastries.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://www.babbel.com/learn-spanish/advanced/argentina-sayings"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Te mando un beso",
+                      "meaning":  "Sending you a kiss (friendly sign-off).",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://www.babbel.com/learn-spanish/advanced/argentina-sayings"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Hola!",
+                      "meaning":  "Hi!",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Buenos días",
+                      "meaning":  "Good morning.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hasta luego",
+                      "meaning":  "See you later.",
+                      "lang":  "es-AR",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "Argentines usually say \"vos\" where other Spanish speakers say \"tú\".",
+                      "source":  "https://en.wikivoyage.org/wiki/Argentina"
+                  },
+                  {
+                      "text":  "Lunfardo, a street slang of thousands of words, colors everyday speech in Argentina.",
+                      "source":  "https://en.wikivoyage.org/wiki/Argentina"
+                  },
+                  {
+                      "text":  "Around 60% of Argentines claim Italian ancestry.",
+                      "source":  "https://en.wikivoyage.org/wiki/Argentina"
+                  },
+                  {
+                      "text":  "Several towns in Chubut province have Welsh-speaking communities.",
+                      "source":  "https://en.wikivoyage.org/wiki/Argentina"
+                  },
+                  {
+                      "text":  "English immigrants introduced football, now the national sport.",
+                      "source":  "https://en.wikivoyage.org/wiki/Argentina"
+                  },
+                  {
+                      "text":  "Cuarteto is the favourite music style in Córdoba.",
+                      "source":  "https://en.wikivoyage.org/wiki/Argentina"
+                  },
+                  {
+                      "text":  "Mate, a bitter infusion, is shared among a group as a social ritual.",
+                      "source":  "https://www.babbel.com/learn-spanish/advanced/argentina-sayings"
+                  },
+                  {
+                      "text":  "An asado is a social barbecue where everyone pitches in.",
+                      "source":  "https://www.babbel.com/learn-spanish/advanced/argentina-sayings"
+                  }
+              ]
+}

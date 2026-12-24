@@ -1,0 +1,1342 @@
+{
+    "items":  [
+                  {
+                      "type":  "saying",
+                      "original":  "A close mouth catches nae flees.",
+                      "meaning":  "Keeping quiet keeps you out of trouble.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A fule may gie a wise man counsel.",
+                      "meaning":  "Good advice can come from anyone.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A gude beginning maks a gude ending.",
+                      "meaning":  "Start well and you will likely finish well.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "As the old Cock craws, the young Cock lears.",
+                      "meaning":  "The young learn from their elders.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Eagles catch nae flees.",
+                      "meaning":  "The great do not bother with trifles.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Empty barrels mak maist din.",
+                      "meaning":  "Those with least to say are often loudest.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gude health is better than wealth.",
+                      "meaning":  "Health matters more than money.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "He suld hae a langshankit spune that wad sup kail wi the deil.",
+                      "meaning":  "Be very careful when dealing with dangerous people.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "He that keeks through a keyhole may see what will vex him.",
+                      "meaning":  "Snoopers may find out things they will not like.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "If wishes were horses, beggars wad ride.",
+                      "meaning":  "Wishing alone gets you nothing.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "If ye like the nut, crack it.",
+                      "meaning":  "If you want the reward, do the work.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "In at ae lug and out at the ither.",
+                      "meaning":  "In one ear and out the other.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Necessity\u0027s the mither o invention.",
+                      "meaning":  "Need drives new ideas.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Our ain reek\u0027s better than ither folk\u0027s fire.",
+                      "meaning":  "Home, however humble, is best.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Speak well of the highlands, but dwell in the laigh.",
+                      "meaning":  "Admire the hills, but live where life is easier.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "The nearer the bane the sweeter.",
+                      "meaning":  "The best meat is near the bone.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Time and tide for nae man bide.",
+                      "meaning":  "Time waits for nobody.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "When ae door steeks anither opens.",
+                      "meaning":  "When one door closes, another opens.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Weel is that weel does.",
+                      "meaning":  "What counts is how you behave.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ye maun tak the will for the deed.",
+                      "meaning":  "Appreciate the good intention.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ae gude turn deserves anither.",
+                      "meaning":  "Return a kindness.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ae swallow disna mak a summer.",
+                      "meaning":  "One good sign is not proof.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A friend\u0027s ne\u0027er ken\u0027t till he\u0027s needed.",
+                      "meaning":  "You learn who your friends are in hard times.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A gude name is sooner tint than won.",
+                      "meaning":  "A good reputation is easier to lose than to earn.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A gude word is as easy said as an ill ane.",
+                      "meaning":  "Kind words cost no more than unkind ones.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A kindly word cools anger.",
+                      "meaning":  "Gentle words calm a temper.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A wise head maks a close mouth.",
+                      "meaning":  "Wise people do not blab.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Better bend than break.",
+                      "meaning":  "Give way a little rather than snap.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Better live in hope than die in despair.",
+                      "meaning":  "Stay hopeful.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Be a friend to yoursel, and others will.",
+                      "meaning":  "Treat yourself well and others will too.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Charity begins at hame, but shouldna end there.",
+                      "meaning":  "Care for your own, then for others too.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Dinna gut your fish till ye get them.",
+                      "meaning":  "Do not act before you have what you need.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Do weel and dread nae shame.",
+                      "meaning":  "Do right and you have nothing to fear.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Honesty hauds lang the gate.",
+                      "meaning":  "Honesty lasts the distance.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Hooly and fairly gangs far in a day.",
+                      "meaning":  "Slow and steady covers a lot of ground.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Hunger never fails of a gude cook.",
+                      "meaning":  "Everything tastes good when you are hungry.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Keep gude company, and ye\u0027ll be counted ane o\u0027 them.",
+                      "meaning":  "You are judged by your friends.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kindness is like cress-seed, it grows fast.",
+                      "meaning":  "Kindness spreads quickly.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Learn young, learn fair; learn auld, learn mair.",
+                      "meaning":  "Learning is good at any age.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Little and aften fills the purse.",
+                      "meaning":  "Small regular savings add up.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Look before ye loup, ye\u0027ll ken better how to light.",
+                      "meaning":  "Look before you leap.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mak hay while the sun shines.",
+                      "meaning":  "Use your chance while you have it.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Measure twice, cut but ance.",
+                      "meaning":  "Check carefully before acting.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mony hands maks light work.",
+                      "meaning":  "Help makes a job easier.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mony littles mak a muckle.",
+                      "meaning":  "Many small things add up to a lot.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Naething venture, naething win.",
+                      "meaning":  "Take a chance or you will gain nothing.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "It\u0027s gude to begin weel, but better to end weel.",
+                      "meaning":  "Finishing well matters most.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Rather spoil your joke than tine your friend.",
+                      "meaning":  "Drop the joke if it would cost you a friend.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Set a stout heart to a stey brae.",
+                      "meaning":  "Face a hard task with courage.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Step by step climbs the hill.",
+                      "meaning":  "Take it a step at a time.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "The farthest way aboot is aft the nearest way hame.",
+                      "meaning":  "The long way is often quickest in the end.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "The shortest road\u0027s where the company\u0027s gude.",
+                      "meaning":  "Good company makes a journey fly.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "The third time\u0027s lucky.",
+                      "meaning":  "Try a third time.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "True love kythes in time o\u0027 need.",
+                      "meaning":  "Real love shows itself when needed.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "When friends meet hearts warm.",
+                      "meaning":  "Seeing friends warms the heart.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Weel begun is half done.",
+                      "meaning":  "A good start is half the job.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.gutenberg.org/files/26150/26150-h/26150-h.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Am mac mar an t-athair.",
+                      "meaning":  "Like father, like son.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_Gaelic_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A\u0027 nighean mar a màthair.",
+                      "meaning":  "Like mother, like daughter.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_Gaelic_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Chan eil tuil air nach tig traoghadh.",
+                      "meaning":  "Every flood goes down eventually.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_Gaelic_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Is dà thrian tionnsgnadh.",
+                      "meaning":  "Getting started is two thirds of the job.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_Gaelic_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Is fheàrr Gàidhlig bhriste na Gàidhlig sa chiste.",
+                      "meaning":  "Better broken Gaelic than dead Gaelic.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_Gaelic_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Èist ri gaoth nam beann gus an traogh na h-uisgeachan.",
+                      "meaning":  "Wait patiently until the trouble passes.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_Gaelic_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Innsidh na geòidh as t-fhoghar e.",
+                      "meaning":  "Time will tell (literally, the geese will tell it in autumn).",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_Gaelic_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tuig thus\u0027 an t-eathar, \u0027s tuigidh an t-eathar thu.",
+                      "meaning":  "Understand the boat and the boat will understand you.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_Gaelic_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Coinnichidh na daoine far nach coinnich na cnuic.",
+                      "meaning":  "People can meet again, even if hills never do.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_Gaelic_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nuair a thig air duine thig air uile.",
+                      "meaning":  "When something comes to one, it comes to all.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Scottish_Gaelic_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Anail a Ghaidheil, air a mhullach!",
+                      "meaning":  "The Gael takes a breather at the summit.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Abair ach beagan agus abair gu math e.",
+                      "meaning":  "Say little and say it well.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "An ràmh is fhaisg air laimh, iomair leis.",
+                      "meaning":  "Use whatever is closest to hand.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A mheud \u0027sa gheibh thu gu math, Se\u0027n lughad a gheibh thu de\u0027n olc.",
+                      "meaning":  "The more good you get, the less bad.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Am fear is fliuche, rachadh e do\u0027n tobair.",
+                      "meaning":  "Whoever is already wettest can go to the well.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A taomadh na mara le cliabh.",
+                      "meaning":  "Bailing the sea with a basket: a hopeless task.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "An rud a nithear gu math, chithear a bhuil.",
+                      "meaning":  "Good work shows in its results.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A lion beag ìs bheagan, mar a dh\u0027 ith an cat an t-iasg.",
+                      "meaning":  "Little by little, as the cat ate the fish.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "An uair a chluinneas tu sgeul gun dreach na creid i.",
+                      "meaning":  "Do not believe an unkind tale.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Air rèir do mheas ort fhèin \u0027S ann a mheasas càch thu.",
+                      "meaning":  "Others value you as you value yourself.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A cheud sgeul air fear an taighe, Is sgeul gu làth\u0027 air an aoidh.",
+                      "meaning":  "The host tells the first story, then the guest tells tales till morning.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Am fear a bhios fad aig an aiseig Gheibh e thairis uaireigin.",
+                      "meaning":  "Whoever waits long enough at the ferry gets across.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A bheairt sin a bhios cearr, \u0027Se foighidinn is fhear a dheanamh ris.",
+                      "meaning":  "Patience is the best way to fix what has gone wrong.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "An rud nach gabh leasachadh, \u0027S fheudar cur suas leis.",
+                      "meaning":  "What cannot be fixed must be put up with.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "An rud is fhiach a ghabhail, \u0027s fhaich e iarraidh.",
+                      "meaning":  "If it is worth having, it is worth asking for.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bu mhath an sgàthan sùil caraid.",
+                      "meaning":  "A friend\u0027s eye is a good mirror.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Buinidh urram do\u0027n aois.",
+                      "meaning":  "Old age deserves respect.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bheir an èigin air rud-eigin a dheanamh.",
+                      "meaning":  "Necessity gets things done.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "An ni \u0027s an teid dàil theid dearmaid.",
+                      "meaning":  "What is put off gets forgotten.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "An rud a thèid fad o\u0027n t-sùil Thèid e fad o\u0027n chrìdhe.",
+                      "meaning":  "Out of sight, out of mind.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Am fear nach seall roimhe Seallaidh e as a dheigh.",
+                      "meaning":  "Those who do not look ahead end up looking back.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "An ràthad fada glan, is an ràthad goirid salach.",
+                      "meaning":  "The long road is clean and the short one muddy; shortcuts have a cost.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://www.teanga.info/gaidhlig/corpus/seanfhaclan/MacDonald.html"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Halò",
+                      "meaning":  "Hello.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Scottish_Gaelic_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ciamar a tha thu?",
+                      "meaning":  "How are you? (to a friend)",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Scottish_Gaelic_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Tioraidh!",
+                      "meaning":  "Goodbye; cheerio.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Scottish_Gaelic_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Madainn mhath",
+                      "meaning":  "Good morning.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Scottish_Gaelic_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Feasgar math",
+                      "meaning":  "Good afternoon or evening.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Scottish_Gaelic_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Oidhche mhath",
+                      "meaning":  "Good night.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Scottish_Gaelic_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Slàinte",
+                      "meaning":  "Cheers!",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Scottish_Gaelic_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Slàinte mhath",
+                      "meaning":  "Good health! (a toast)",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Scottish_Gaelic_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Fàilte",
+                      "meaning":  "Welcome.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://cairngorms.co.uk/documents/a-beginner-s-guide-to-gaelic/html"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Mar sin leibh",
+                      "meaning":  "Goodbye (to more than one person, or politely).",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://cairngorms.co.uk/documents/a-beginner-s-guide-to-gaelic/html"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Co-là-breith sona",
+                      "meaning":  "Happy birthday.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Category:Scottish_Gaelic_interjections"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tha mi gu math, tapadh leat",
+                      "meaning":  "I\u0027m well, thank you.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Scottish_Gaelic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tha mi duilich",
+                      "meaning":  "I\u0027m sorry.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Scottish_Gaelic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chan eil mi a\u0027 tuigsinn",
+                      "meaning":  "I don\u0027t understand.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Scottish_Gaelic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Càit a bheil an taigh beag?",
+                      "meaning":  "Where is the toilet?",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Scottish_Gaelic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tha e glè blasta",
+                      "meaning":  "It\u0027s very tasty.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Scottish_Gaelic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Aon eile",
+                      "meaning":  "One more.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Scottish_Gaelic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Uisge-beatha",
+                      "meaning":  "Whisky (literally, water of life).",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Scottish_Gaelic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dè an t-ainm a th\u0027ort?",
+                      "meaning":  "What\u0027s your name?",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://cairngorms.co.uk/documents/a-beginner-s-guide-to-gaelic/html"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Is mise",
+                      "meaning":  "My name is... / I am...",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://young.scot/get-informed/gaelic-phrases-introductory"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chan eil fios agam",
+                      "meaning":  "I don\u0027t know.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Category:Scottish_Gaelic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tha gaol agam ort",
+                      "meaning":  "I love you.",
+                      "lang":  "gd",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Category:Scottish_Gaelic_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "awricht",
+                      "meaning":  "Hello.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikibooks.org/wiki/Lowland_Scots/Common_phrases"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "whit like",
+                      "meaning":  "Hello, how are you? (North East)",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikibooks.org/wiki/Lowland_Scots/Common_phrases"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "see ye",
+                      "meaning":  "Goodbye.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikibooks.org/wiki/Lowland_Scots/Common_phrases"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A dinna unnerstaund",
+                      "meaning":  "I don\u0027t understand.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikibooks.org/wiki/Lowland_Scots/Common_phrases"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A dinna ken",
+                      "meaning":  "I don\u0027t know.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikibooks.org/wiki/Lowland_Scots/Common_phrases"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "whaur\u0027s the cludgie?",
+                      "meaning":  "Where\u0027s the toilet?",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikibooks.org/wiki/Lowland_Scots/Common_phrases"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Guid efternuin",
+                      "meaning":  "Good afternoon.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://blog.busuu.com/scottish-expressions/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Lang may yer lum reek.",
+                      "meaning":  "A wish for a long, healthy life (long may your chimney smoke).",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.babbel.com/en/magazine/scottish-phrases-the-world-should-be-using"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mony a mickle maks a muckle!",
+                      "meaning":  "Small amounts add up.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.babbel.com/en/magazine/scottish-phrases-the-world-should-be-using"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Keep the heid an\u0027 cairry oan",
+                      "meaning":  "Stay calm and carry on.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://blog.busuu.com/scottish-expressions/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pure dead brilliant",
+                      "meaning":  "Really great.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://blog.busuu.com/scottish-expressions/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ahm pure done in",
+                      "meaning":  "I\u0027m exhausted.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://blog.busuu.com/scottish-expressions/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "I\u0027m getting the messages",
+                      "meaning":  "I\u0027m doing the grocery shopping.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://blog.busuu.com/scottish-expressions/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "dreich",
+                      "meaning":  "Grey, damp and gloomy (weather).",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://blog.busuu.com/scottish-expressions/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "drookit",
+                      "meaning":  "Soaking wet.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://blog.busuu.com/scottish-expressions/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "How no?",
+                      "meaning":  "Why not?",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Scottish_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "It\u0027s your shot",
+                      "meaning":  "It\u0027s your turn.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Scottish_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "wean",
+                      "meaning":  "A child.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Scottish_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "numpty",
+                      "meaning":  "A silly person (said in fun).",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Scottish_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "braw",
+                      "meaning":  "Lovely, fine.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.visitscotland.com/things-to-do/attractions/arts-culture/scottish-languages/scots-words-meanings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "coorie",
+                      "meaning":  "To snuggle up.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.visitscotland.com/things-to-do/attractions/arts-culture/scottish-languages/scots-words-meanings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "haver",
+                      "meaning":  "To talk nonsense.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.visitscotland.com/things-to-do/attractions/arts-culture/scottish-languages/scots-words-meanings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "keek",
+                      "meaning":  "A quick peek.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.visitscotland.com/things-to-do/attractions/arts-culture/scottish-languages/scots-words-meanings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "shoogle",
+                      "meaning":  "To shake or wobble.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.visitscotland.com/things-to-do/attractions/arts-culture/scottish-languages/scots-words-meanings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "wheesht",
+                      "meaning":  "Hush, be quiet.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.visitscotland.com/things-to-do/attractions/arts-culture/scottish-languages/scots-words-meanings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "peelie-wally",
+                      "meaning":  "Pale and poorly looking.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.visitscotland.com/things-to-do/attractions/arts-culture/scottish-languages/scots-words-meanings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "fankle",
+                      "meaning":  "A tangle or muddle.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://www.visitscotland.com/things-to-do/attractions/arts-culture/scottish-languages/scots-words-meanings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Aye",
+                      "meaning":  "Yes.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://blog.duolingo.com/scottish-words"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "wee",
+                      "meaning":  "Small, little.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://blog.duolingo.com/scottish-words"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "blether",
+                      "meaning":  "A long, friendly chat.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://blog.duolingo.com/scottish-words"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "bonnie",
+                      "meaning":  "Pretty, lovely.",
+                      "lang":  "sco",
+                      "roman":  "",
+                      "source":  "https://blog.duolingo.com/scottish-words"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "The Bank of Scotland, founded in 1695, is the oldest bank still operating in Scotland.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "The Saltire, a white diagonal cross on blue, is often called the oldest flag in Europe.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "Scotland is widely known as the home of golf.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "Curling has deep roots in Scotland.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "Shinty is a Scottish stick-and-ball game related to Ireland\u0027s hurling.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "Highland Games, with their athletic contests, are held all over the country.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "The word Halloween was first recorded in 16th-century Scotland as a short form of All-Hallows-Eve.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "Guising, where costumed children go door to door at Halloween, was an established custom by the late 1800s.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "Before pumpkins, Scots carved faces into hollowed-out turnips to make lanterns.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "Robert Burns wrote a poem called Halloween in 1785 that is still recited on the night.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "Robert Burns, nicknamed the Bard, is regarded as Scotland\u0027s national poet.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "The Makar is Scotland\u0027s national poet laureate; Edwin Morgan was the first appointed, in 2004.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "Walter Scott\u0027s Waverley novels did much to shape ideas of Scottish identity.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "Robert Louis Stevenson, Arthur Conan Doyle and J. M. Barrie were all Scottish writers who won worldwide fame.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "Bagpipes, a key part of Scottish culture, arrived in the 14th century.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "Edinburgh hosts both the Royal Military Tattoo and the Festival Fringe every year.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "Celtic Connections in Glasgow and the Hebridean Celtic Festival in Stornoway both began in the mid-1990s.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "In Scotland, the soft drink Irn-Bru outsells big international brands and is nicknamed the other national drink.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "Traditional Scottish foods include cranachan, Arbroath smokies, stovies and tattie scones.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "Saint Andrew is Scotland\u0027s patron saint, celebrated on 30 November.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "The thistle is Scotland\u0027s floral emblem.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "Scotland\u0027s crown jewels, the Honours of Scotland, are displayed at Edinburgh Castle.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "Charles Rennie Mackintosh and the Glasgow Boys helped shape a Celtic Revival in art.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "The Scottish Colourists brought post-Impressionist style into Scottish painting.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "Carved stone balls from the Neolithic are among the earliest art found in Scotland.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "The Picts left standing stones carved with elaborate designs in the early Middle Ages.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "Scots and Scottish Gaelic are two distinct languages, both part of Scotland\u0027s identity.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "BBC Alba is a television channel broadcasting in Gaelic.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "The Scots Trad Music Awards, celebrating traditional music, began in 2003.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "Tartan is recognised around the world as a symbol of Scotland.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "The Scottish Enlightenment in Edinburgh included thinkers such as David Hume and Adam Smith.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "The Festival Interceltique in Lorient, Brittany, which features Scottish culture, has run since 1971.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Scotland"
+                  },
+                  {
+                      "text":  "John Logie Baird, a pioneer of television, was among Scotland\u0027s famous inventors.",
+                      "source":  "https://en.wikivoyage.org/wiki/Scotland"
+                  },
+                  {
+                      "text":  "Alexander Fleming, the Scot, is famous for discovering penicillin.",
+                      "source":  "https://en.wikivoyage.org/wiki/Scotland"
+                  },
+                  {
+                      "text":  "Dolly the sheep, a famous cloned animal, was created by scientists in Edinburgh.",
+                      "source":  "https://en.wikivoyage.org/wiki/Scotland"
+                  },
+                  {
+                      "text":  "Important early work on the MRI scanner was done by scientists in Aberdeen.",
+                      "source":  "https://en.wikivoyage.org/wiki/Scotland"
+                  },
+                  {
+                      "text":  "Scottish folk songs are sung in English, Gaelic and sometimes Scots.",
+                      "source":  "https://en.wikivoyage.org/wiki/Scotland"
+                  },
+                  {
+                      "text":  "A ceilidh is a sociable gathering with dancing to traditional music.",
+                      "source":  "https://en.wikivoyage.org/wiki/Scotland"
+                  },
+                  {
+                      "text":  "Highland dancing has military roots and is a regular sight at Highland Games.",
+                      "source":  "https://en.wikivoyage.org/wiki/Scotland"
+                  },
+                  {
+                      "text":  "The rules of golf were first set down at St Andrews.",
+                      "source":  "https://en.wikivoyage.org/wiki/Scotland"
+                  },
+                  {
+                      "text":  "Shinty is played mostly in the Highlands.",
+                      "source":  "https://en.wikivoyage.org/wiki/Scotland"
+                  },
+                  {
+                      "text":  "Murrayfield in Edinburgh is the home of Scottish international rugby.",
+                      "source":  "https://en.wikivoyage.org/wiki/Scotland"
+                  },
+                  {
+                      "text":  "Shetland keeps a strong Viking identity from its long links with Scandinavia.",
+                      "source":  "https://en.wikivoyage.org/wiki/Scotland"
+                  },
+                  {
+                      "text":  "On the island of Barra most people speak Gaelic.",
+                      "source":  "https://en.wikivoyage.org/wiki/Scotland"
+                  },
+                  {
+                      "text":  "\u0027Scotch\u0027 describes things such as whisky or eggs; people are called Scots or Scottish.",
+                      "source":  "https://en.wikivoyage.org/wiki/Scotland"
+                  },
+                  {
+                      "text":  "The word \u0027ben\u0027 in a place name means a mountain, and \u0027glen\u0027 means a valley.",
+                      "source":  "https://en.wikivoyage.org/wiki/Scotland"
+                  },
+                  {
+                      "text":  "Aber or Inver at the start of a place name points to a river mouth.",
+                      "source":  "https://en.wikivoyage.org/wiki/Scotland"
+                  },
+                  {
+                      "text":  "A lochan is a small loch, or pond.",
+                      "source":  "https://en.wikivoyage.org/wiki/Scotland"
+                  },
+                  {
+                      "text":  "Alba is the Gaelic name for Scotland.",
+                      "source":  "https://en.wikivoyage.org/wiki/Scotland"
+                  },
+                  {
+                      "text":  "In Gaelic, \u0027cèilidh\u0027 is pronounced roughly KAY-lay.",
+                      "source":  "https://en.wikivoyage.org/wiki/Scotland"
+                  },
+                  {
+                      "text":  "Firth is the Scottish word for an estuary, and kyle means a narrow strait.",
+                      "source":  "https://en.wikivoyage.org/wiki/Scotland"
+                  },
+                  {
+                      "text":  "A bridie is a Scottish meat pastry.",
+                      "source":  "https://en.wikivoyage.org/wiki/Scotland"
+                  }
+              ]
+}

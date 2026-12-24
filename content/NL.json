@@ -1,0 +1,198 @@
+{
+    "items":  [
+                  {
+                      "type":  "saying",
+                      "original":  "Beter laat dan nooit.",
+                      "meaning":  "Better late than never.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Dutch_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Alle beetjes helpen.",
+                      "meaning":  "Every little bit helps.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Dutch_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bezint eer gij begint.",
+                      "meaning":  "Think before you begin.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Dutch_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Eind goed, al goed.",
+                      "meaning":  "All's well that ends well.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Dutch_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Hoe meer zielen, hoe meer vreugd.",
+                      "meaning":  "The more the merrier.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Dutch_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Na regen komt zonneschijn.",
+                      "meaning":  "After rain comes sunshine.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Dutch_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nieuwe bezems vegen schoon.",
+                      "meaning":  "A new broom sweeps clean.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Dutch_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Goedkoop is duurkoop.",
+                      "meaning":  "Buying cheap ends up costing more.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Dutch_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Men vangt meer vliegen met stroop dan met azijn.",
+                      "meaning":  "You catch more flies with syrup than with vinegar.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Dutch_proverbs"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hallo.",
+                      "meaning":  "Hello.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Dutch_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Goedemorgen.",
+                      "meaning":  "Good morning.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Dutch_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Goedemiddag.",
+                      "meaning":  "Good afternoon.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Dutch_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Goedenavond.",
+                      "meaning":  "Good evening.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Dutch_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Slaap lekker.",
+                      "meaning":  "Sleep well.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Dutch_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Tot ziens.",
+                      "meaning":  "Goodbye.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Dutch_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hoe gaat het?",
+                      "meaning":  "How's it going?",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Dutch_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Alstublieft.",
+                      "meaning":  "Please (formal).",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Dutch_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dank u.",
+                      "meaning":  "Thank you (formal).",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Dutch_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Graag gedaan.",
+                      "meaning":  "You're welcome.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Dutch_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Aangenaam kennis te maken.",
+                      "meaning":  "Nice to meet you.",
+                      "lang":  "nl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Dutch_phrasebook"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "King's Day, 27 April, is a national holiday.",
+                      "source":  "https://en.wikivoyage.org/wiki/Netherlands"
+                  },
+                  {
+                      "text":  "The southern provinces are known for carnival celebrations.",
+                      "source":  "https://en.wikivoyage.org/wiki/Netherlands"
+                  },
+                  {
+                      "text":  "When it freezes for a few days, people take their skates out onto canals and ponds.",
+                      "source":  "https://en.wikivoyage.org/wiki/Netherlands"
+                  },
+                  {
+                      "text":  "The Elfstedentocht is a long skating race through eleven Frisian towns, held only after severe frost.",
+                      "source":  "https://en.wikivoyage.org/wiki/Netherlands"
+                  },
+                  {
+                      "text":  "Keukenhof, a famous flower park, draws more than 800,000 visitors.",
+                      "source":  "https://en.wikivoyage.org/wiki/Netherlands"
+                  },
+                  {
+                      "text":  "Foreign films and shows are usually subtitled, with dubbing mainly for children's programmes.",
+                      "source":  "https://en.wikivoyage.org/wiki/Netherlands"
+                  },
+                  {
+                      "text":  "Frisian is an official language alongside Dutch in Friesland.",
+                      "source":  "https://en.wikivoyage.org/wiki/Netherlands"
+                  },
+                  {
+                      "text":  "Bicycles are used for most short everyday trips.",
+                      "source":  "https://en.wikivoyage.org/wiki/Netherlands"
+                  }
+              ]
+}

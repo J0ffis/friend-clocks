@@ -1,0 +1,182 @@
+{
+    "items":  [
+                  {
+                      "type":  "greeting",
+                      "original":  "أهلاً",
+                      "meaning":  "Hi / welcome",
+                      "lang":  "arz",
+                      "roman":  "ahlan",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "صباح الخير",
+                      "meaning":  "Good morning",
+                      "lang":  "arz",
+                      "roman":  "sabaah el-kheer",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "مساء الخير",
+                      "meaning":  "Good evening",
+                      "lang":  "arz",
+                      "roman":  "masaa\u0027 el-kheer",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "تصبح على خير",
+                      "meaning":  "Good night (to a man)",
+                      "lang":  "arz",
+                      "roman":  "tesbah \u0027ala kheer",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "إزيك",
+                      "meaning":  "How are you? (to a man)",
+                      "lang":  "arz",
+                      "roman":  "ezzayyak",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "مع السلامة",
+                      "meaning":  "Goodbye",
+                      "lang":  "arz",
+                      "roman":  "ma\u0027as-salaama",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "شكراً",
+                      "meaning":  "Thank you",
+                      "lang":  "arz",
+                      "roman":  "shokran",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "العفو",
+                      "meaning":  "You\u0027re welcome",
+                      "lang":  "arz",
+                      "roman":  "el-\u0027afw",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "أيوا",
+                      "meaning":  "Yes",
+                      "lang":  "arz",
+                      "roman":  "aywa",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "من فضلك",
+                      "meaning":  "Please (to a man)",
+                      "lang":  "arz",
+                      "roman":  "men fadlak",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "كويس شكرا",
+                      "meaning":  "Fine, thanks",
+                      "lang":  "arz",
+                      "roman":  "kowayyes shokran",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "أنا مش فاهم",
+                      "meaning":  "I don\u0027t understand (male speaker)",
+                      "lang":  "arz",
+                      "roman":  "ana mesh faahem",
+                      "source":  "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "حبل الكذب قصير",
+                      "meaning":  "The rope of lying is short.",
+                      "lang":  "arz",
+                      "roman":  "habl el-kidb \u0027oseyyar",
+                      "source":  "https://en.wikiquote.org/wiki/Egyptian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "الوقت كالسيف إن لم تقطعه قطعك",
+                      "meaning":  "Time is like a sword: if you don\u0027t cut it, it cuts you.",
+                      "lang":  "arz",
+                      "roman":  "al-waqt kas-sayf in lam taqta\u0027hu qata\u0027ak",
+                      "source":  "https://en.wikiquote.org/wiki/Egyptian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "لا يفل الحديد إلا الحديد",
+                      "meaning":  "Only iron can dent iron.",
+                      "lang":  "arz",
+                      "roman":  "la yafull al-hadid illa al-hadid",
+                      "source":  "https://en.wikiquote.org/wiki/Egyptian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "انا اخبر بشمس بلديي",
+                      "meaning":  "I know the sun of my own country best.",
+                      "lang":  "arz",
+                      "roman":  "ana akhbar bi-shams baladi",
+                      "source":  "https://en.wikiquote.org/wiki/Egyptian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "اللي مايعرف الصقر يشويه",
+                      "meaning":  "Who doesn\u0027t know a falcon will roast it.",
+                      "lang":  "arz",
+                      "roman":  "illi ma ye\u0027raf es-sa\u0027r yeshwih",
+                      "source":  "https://en.wikiquote.org/wiki/Egyptian_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "إلى كثروا الرعيان ضاعت الغنم",
+                      "meaning":  "With too many shepherds, the sheep get lost.",
+                      "lang":  "arz",
+                      "roman":  "ila kutru er-ru\u0027yan da\u0027at el-ghanam",
+                      "source":  "https://en.wikiquote.org/wiki/Egyptian_proverbs"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "Egyptian Arabic is the most widely understood Arabic dialect, thanks largely to Egyptian film and media.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Egypt"
+                  },
+                  {
+                      "text":  "Coptic, the last stage of the ancient Egyptian language, is still used in Coptic church services.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Egypt"
+                  },
+                  {
+                      "text":  "Al-Azhar in Cairo, founded around 970, is one of the world\u0027s oldest centres of learning.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Egypt"
+                  },
+                  {
+                      "text":  "Imhotep is one of the earliest architects and physicians known by name, and may have designed the Step Pyramid at Saqqara.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Egypt"
+                  },
+                  {
+                      "text":  "The ancient Library of Alexandria may have held hundreds of thousands of scrolls.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Egypt"
+                  },
+                  {
+                      "text":  "Egyptians were playing harps and flutes thousands of years ago, and the ney and oud remain popular.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Egypt"
+                  },
+                  {
+                      "text":  "Cairo is nicknamed the Hollywood of the Middle East and hosts an annual international film festival.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Egypt"
+                  },
+                  {
+                      "text":  "Ancient Egyptian artists used grids to scale drawings and typically showed faces in profile.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Egypt"
+                  }
+              ]
+}

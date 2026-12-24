@@ -1,0 +1,198 @@
+{
+    "items":  [
+                  {
+                      "type":  "greeting",
+                      "original":  "Merhaba",
+                      "meaning":  "Hello",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Günaydın",
+                      "meaning":  "Good morning",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "İyi akşamlar",
+                      "meaning":  "Good evening",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "İyi geceler",
+                      "meaning":  "Good night",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Nasılsın?",
+                      "meaning":  "How are you? (informal)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Güle güle",
+                      "meaning":  "Goodbye (said by the one staying)",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Memnun oldum",
+                      "meaning":  "Nice to meet you",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Teşekkür ederim",
+                      "meaning":  "Thank you",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Lütfen",
+                      "meaning":  "Please",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bir şey değil",
+                      "meaning":  "You\u0027re welcome",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Şerefe!",
+                      "meaning":  "Cheers!",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hesap lütfen",
+                      "meaning":  "The bill, please",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Turkish_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ateş olmayan yerden duman çıkmaz.",
+                      "meaning":  "There\u0027s no smoke without fire.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Turkish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bir vurmakla ağaç devrilmez.",
+                      "meaning":  "A tree doesn\u0027t fall with a single blow.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Turkish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bilmemek değil, öğrenmemek ayıptır.",
+                      "meaning":  "The shame is not in not knowing, but in not learning.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Turkish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Demir tavında dövülür.",
+                      "meaning":  "Strike while the iron is hot.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Turkish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Dost kara günde belli olur.",
+                      "meaning":  "A true friend shows on a dark day.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Turkish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Armut dibine düşer.",
+                      "meaning":  "The pear falls close to its tree.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Turkish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gülü seven, dikenine katlanır.",
+                      "meaning":  "Whoever loves the rose puts up with its thorns.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Turkish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Sabır acıdır, meyvesi tatlıdır.",
+                      "meaning":  "Patience is bitter, but its fruit is sweet.",
+                      "lang":  "tr",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Turkish_proverbs"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "The Kırkpınar oil wrestling tournament in Edirne dates to 1362 and is described as the world\u0027s oldest continuously running sporting event.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Turkey"
+                  },
+                  {
+                      "text":  "Offering tea or coffee is central to Turkish hospitality.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Turkey"
+                  },
+                  {
+                      "text":  "Karagöz and Hacivat are the beloved lead characters of traditional Turkish shadow puppetry.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Turkey"
+                  },
+                  {
+                      "text":  "Turkish carpet and kilim weaving blends Turkic, Persian and Byzantine design traditions.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Turkey"
+                  },
+                  {
+                      "text":  "Weddings can last several days and often include a henna night with music and dancing.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Turkey"
+                  },
+                  {
+                      "text":  "Noel Baba, Turkey\u0027s version of Santa, is said to bring children gifts on New Year\u0027s Eve.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Turkey"
+                  },
+                  {
+                      "text":  "The nightingale and the rose are a classic symbolic pair in Ottoman Divan poetry.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Turkey"
+                  },
+                  {
+                      "text":  "The bağlama, a long-necked stringed instrument, is a mainstay of Turkish music.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Turkey"
+                  }
+              ]
+}

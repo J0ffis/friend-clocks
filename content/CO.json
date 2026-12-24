@@ -1,0 +1,182 @@
+{
+    "items":  [
+                  {
+                      "type":  "saying",
+                      "original":  "En la unión está la fuerza.",
+                      "meaning":  "There is strength in unity.",
+                      "lang":  "es-CO",
+                      "roman":  "",
+                      "source":  "https://www.lifeder.com/refranes-colombianos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "El que busca, encuentra.",
+                      "meaning":  "Whoever searches, finds.",
+                      "lang":  "es-CO",
+                      "roman":  "",
+                      "source":  "https://www.lifeder.com/refranes-colombianos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cuatro ojos ven más que dos.",
+                      "meaning":  "Four eyes see more than two.",
+                      "lang":  "es-CO",
+                      "roman":  "",
+                      "source":  "https://www.lifeder.com/refranes-colombianos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Más vale pan con amor que gallina con dolor.",
+                      "meaning":  "Better bread with love than chicken with sorrow.",
+                      "lang":  "es-CO",
+                      "roman":  "",
+                      "source":  "https://www.lifeder.com/refranes-colombianos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Una sonrisa no cuesta nada, pero vale mucho.",
+                      "meaning":  "A smile costs nothing but is worth a lot.",
+                      "lang":  "es-CO",
+                      "roman":  "",
+                      "source":  "https://www.lifeder.com/refranes-colombianos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "La práctica hace milagros.",
+                      "meaning":  "Practice works wonders.",
+                      "lang":  "es-CO",
+                      "roman":  "",
+                      "source":  "https://www.lifeder.com/refranes-colombianos/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mientras haya vida, hay esperanza.",
+                      "meaning":  "Where there's life, there's hope.",
+                      "lang":  "es-CO",
+                      "roman":  "",
+                      "source":  "https://www.lifeder.com/refranes-colombianos/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¿Qué más?",
+                      "meaning":  "What's up?",
+                      "lang":  "es-CO",
+                      "roman":  "",
+                      "source":  "https://www.fluentu.com/blog/spanish/colombian-spanish/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¿Qué hubo?",
+                      "meaning":  "How's it going?",
+                      "lang":  "es-CO",
+                      "roman":  "",
+                      "source":  "https://www.fluentu.com/blog/spanish/colombian-spanish/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¿Qué tal?",
+                      "meaning":  "How are things?",
+                      "lang":  "es-CO",
+                      "roman":  "",
+                      "source":  "https://www.fluentu.com/blog/spanish/colombian-spanish/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Todo bien",
+                      "meaning":  "All good.",
+                      "lang":  "es-CO",
+                      "roman":  "",
+                      "source":  "https://www.fluentu.com/blog/spanish/colombian-spanish/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "A la orden",
+                      "meaning":  "At your service, often said by vendors.",
+                      "lang":  "es-CO",
+                      "roman":  "",
+                      "source":  "https://www.fluentu.com/blog/spanish/colombian-spanish/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¡Qué pena con usted!",
+                      "meaning":  "Sorry about that!",
+                      "lang":  "es-CO",
+                      "roman":  "",
+                      "source":  "https://www.fluentu.com/blog/spanish/colombian-spanish/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Por si las moscas",
+                      "meaning":  "Just in case.",
+                      "lang":  "es-CO",
+                      "roman":  "",
+                      "source":  "https://www.fluentu.com/blog/spanish/colombian-spanish/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Estar en la jugada",
+                      "meaning":  "To be in the loop.",
+                      "lang":  "es-CO",
+                      "roman":  "",
+                      "source":  "https://www.fluentu.com/blog/spanish/colombian-spanish/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¡Qué nota!",
+                      "meaning":  "How great!",
+                      "lang":  "es-CO",
+                      "roman":  "",
+                      "source":  "https://www.fluentu.com/blog/spanish/colombian-spanish/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Buenos días",
+                      "meaning":  "Good morning.",
+                      "lang":  "es-CO",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Buenas noches",
+                      "meaning":  "Good evening or good night.",
+                      "lang":  "es-CO",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "Colombians love to dance, and many will happily teach a newcomer.",
+                      "source":  "https://en.wikivoyage.org/wiki/Colombia"
+                  },
+                  {
+                      "text":  "In and around Bogotá, people sometimes melt small pieces of cheese into their coffee.",
+                      "source":  "https://en.wikivoyage.org/wiki/Colombia"
+                  },
+                  {
+                      "text":  "Fresh fruit juice is hugely popular at home and in restaurants.",
+                      "source":  "https://en.wikivoyage.org/wiki/Colombia"
+                  },
+                  {
+                      "text":  "A \"tinto\" in Colombia is a cup of black coffee, not red wine.",
+                      "source":  "https://en.wikivoyage.org/wiki/Colombia"
+                  },
+                  {
+                      "text":  "Agua de panela is a hot drink made from dried sugar cane juice.",
+                      "source":  "https://en.wikivoyage.org/wiki/Colombia"
+                  },
+                  {
+                      "text":  "Sancocho de gallina, a hearty chicken soup, is a common Sunday dish.",
+                      "source":  "https://en.wikivoyage.org/wiki/Colombia"
+                  },
+                  {
+                      "text":  "Colombians are known for their sweet tooth.",
+                      "source":  "https://en.wikivoyage.org/wiki/Colombia"
+                  },
+                  {
+                      "text":  "Football is the national sport, and local rivalries are taken seriously.",
+                      "source":  "https://en.wikivoyage.org/wiki/Colombia"
+                  }
+              ]
+}

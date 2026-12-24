@@ -1,0 +1,1166 @@
+{
+    "items":  [
+                  {
+                      "type":  "greeting",
+                      "original":  "Kia ora",
+                      "meaning":  "Hello (informal); also used for thank you",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Tēnā koe",
+                      "meaning":  "Hello (to one person)",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Tēnā kōrua",
+                      "meaning":  "Hello (to two people)",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Tēnā koutou",
+                      "meaning":  "Hello (to three or more people)",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Nau mai, haere mai",
+                      "meaning":  "Welcome",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Kei te pēhea koe?",
+                      "meaning":  "How are you?",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "E noho rā",
+                      "meaning":  "Goodbye (to the person staying)",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Haere rā",
+                      "meaning":  "Goodbye (to the person leaving)",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hei konei rā",
+                      "meaning":  "Goodbye (informal)",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ata mārie",
+                      "meaning":  "Good morning",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ahiahi mārie",
+                      "meaning":  "Good afternoon",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Pō mārie",
+                      "meaning":  "Good night",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Mōrena",
+                      "meaning":  "Good morning",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/basic-words-in-maori"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ka kite anō",
+                      "meaning":  "See you again",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kia kaha",
+                      "meaning":  "Be strong (offered as support)",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kei te pai ahau.",
+                      "meaning":  "I'm fine",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ko wai tō ingoa?",
+                      "meaning":  "What is your name?",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kei te kōrero reo Pākehā koe?",
+                      "meaning":  "Do you speak English?",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kei hea te wharepaku?",
+                      "meaning":  "Where is the toilet?",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kei te hiahia ahau ki tō āwhina.",
+                      "meaning":  "I need your help",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "He aha te utu?",
+                      "meaning":  "How much is it?",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "He kaimanga ahau.",
+                      "meaning":  "I'm a vegetarian",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Homai koa he kaputī.",
+                      "meaning":  "A cup of tea, please",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "tēnei rā",
+                      "meaning":  "Today",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "āpōpō",
+                      "meaning":  "Tomorrow",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tino pai",
+                      "meaning":  "Very good",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/basic-words-in-maori"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kāore au i te mārama",
+                      "meaning":  "I don't understand",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/basic-words-in-maori"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "E hia te utu?",
+                      "meaning":  "How much does it cost?",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/basic-words-in-maori"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tēnā koa",
+                      "meaning":  "Please",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/basic-words-in-maori"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Whakaaroha mai",
+                      "meaning":  "Excuse me / sorry",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/basic-words-in-maori"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "He aha tēnei?",
+                      "meaning":  "What is this?",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/basic-words-in-maori"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Āwhina mai",
+                      "meaning":  "Help me",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/basic-words-in-maori"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Me tino tere tātou",
+                      "meaning":  "We need to hurry",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/basic-words-in-maori"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "He aroha whakatō, he aroha puta mai",
+                      "meaning":  "If kindness is sown, then kindness you shall receive",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Aroha mai, aroha atu",
+                      "meaning":  "Love received demands love returned",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.superprof.co.nz/blog/family-whakatauki/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "E iti noa ana nā te aroha",
+                      "meaning":  "A small thing given with love",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ahakoa he iti, he pounamu",
+                      "meaning":  "Although it is small, it is a treasure",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.superprof.co.nz/blog/whakatauki-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ahakoa he iti kete, he iti nā te aroha",
+                      "meaning":  "It is the thought that counts",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "He taonga rongonui te aroha ki te tangata",
+                      "meaning":  "Goodwill towards others is a precious treasure",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Waiho i te toipoto, kaua i te toiroa",
+                      "meaning":  "Let us keep close together, not far apart",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "E kore e mimiti te aroha mōu",
+                      "meaning":  "My love for you will never wane",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ka nui taku aroha ki a koe",
+                      "meaning":  "My love for you knows no bounds",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "He maonga āwhā",
+                      "meaning":  "Calm after the storm",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Haere taka mua, taka muri; kaua e whai",
+                      "meaning":  "Be a leader, not a follower",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "E noho e, kia raungāwari",
+                      "meaning":  "Sit down and bide your time",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "E kore a muri e hokia",
+                      "meaning":  "What is done is done",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "He rā ki tua",
+                      "meaning":  "Better times are coming",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "He rau ringa e oti ai",
+                      "meaning":  "Many hands make light work",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "He taonga nui te tūpato",
+                      "meaning":  "Caution is highly prized",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mauri tū mauri ora",
+                      "meaning":  "An active soul is a healthy soul",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kua hua te marama",
+                      "meaning":  "Something has completed a full cycle",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "He manawa tītī",
+                      "meaning":  "A person with great endurance",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "He pai ake te iti i te kore",
+                      "meaning":  "A little is better than none",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Whaowhia te kete mātauranga",
+                      "meaning":  "Fill the basket of knowledge",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ko ia kāhore nei i rapu, tē kitea",
+                      "meaning":  "Whoever does not seek will not find",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tē tōia, tē haumatia",
+                      "meaning":  "Nothing can be achieved without a plan, workers and a way of doing things",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Whāia te mātauranga hei oranga mō koutou",
+                      "meaning":  "Seek after learning for the sake of your wellbeing",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Itiiti rearea, teitei kahikatea ka taea",
+                      "meaning":  "Small as the rearea bird is, it can reach the top of the tall kahikatea tree",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "E koekoe te kōkō, e ketekete te kākā, e kūkū te kererū",
+                      "meaning":  "The tūī chatters, the parrot gabbles, the wood pigeon coos (everyone has their own voice)",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mā te tuakana ka tōtika te teina, mā te teina ka tōtika te tuakana",
+                      "meaning":  "Older and younger siblings help each other to get things right",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Aroha tētahi ki tētahi",
+                      "meaning":  "Care for one another",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.massey.ac.nz/student-life/m%C4%81ori-massey/ng%C4%81-rauemi-reo-m%C4%81ori-me-te-tikanga-m%C4%81ori/whakatauk%C4%AB-m%C4%81ori-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Whāia te iti kahurangi, ki te tūohu koe, me he maunga teitei",
+                      "meaning":  "Seek what you value most; if you bow, let it be to a lofty mountain",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.superprof.co.nz/blog/whakatauki-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Whatungarongaro te tangata, toitū te whenua",
+                      "meaning":  "People pass from sight, but the land remains",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.maori.cl/Proverbs.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ka mate te kāinga tahi, ka ora te kāinga rua",
+                      "meaning":  "When one home dies, a second one lives",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.maori.cl/Proverbs.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ka pū te ruha, ka hao te rangatahi",
+                      "meaning":  "When the worn-out net is set aside, the new net goes fishing",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://verbavia.com/learn/maori/whakatauki/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "He kai kei aku ringa",
+                      "meaning":  "There is food at the end of my hands",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.maori.cl/Proverbs.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kei mate ā-tarakihi koe, engari kia mate ā-ururoa",
+                      "meaning":  "Don't die like the tarakihi fish; die fighting like the shark",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://verbavia.com/learn/maori/whakatauki/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tama tū tama ora, tama noho tama mate",
+                      "meaning":  "An active person stays healthy while an idle one gets sick",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.maori.cl/Proverbs.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Mā pango mā whero ka oti te mahi",
+                      "meaning":  "With everyone of every rank working together, the job gets done",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://verbavia.com/learn/maori/whakatauki/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nāu te rourou, nāku te rourou, ka ora ai te iwi",
+                      "meaning":  "With your food basket and mine, the people will thrive",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.superprof.co.nz/blog/whakatauki-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "He waka eke noa",
+                      "meaning":  "We are all in this canoe together",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.superprof.co.nz/blog/whakatauki-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ehara taku toa i te toa takitahi, engari taku toa he toa takitini",
+                      "meaning":  "My strength is not that of one person but the strength of many",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://verbavia.com/learn/maori/whakatauki/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kāore te kumara e kōrero mō tōna ake reka",
+                      "meaning":  "The kūmara does not talk about how sweet it is",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.maori.cl/Proverbs.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Waiho mā te tangata e mihi",
+                      "meaning":  "Leave it to others to praise you",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://verbavia.com/learn/maori/whakatauki/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "He kōtuku rerenga tahi",
+                      "meaning":  "A white heron flies once (a rare and special event)",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.maori.cl/Proverbs.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ki te kotahi te kākaho ka whati, ki te kāpuia, e kore e whati",
+                      "meaning":  "A single reed snaps, but a bundle does not",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://verbavia.com/learn/maori/whakatauki/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ko te manu e kai ana i te miro, nōna te ngahere, ko te manu e kai ana i te mātauranga, nōna te ao",
+                      "meaning":  "The bird that feeds on miro berries owns the forest; the bird that feeds on knowledge owns the world",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://verbavia.com/learn/maori/whakatauki/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "He iti te mokoroa nāna i kakati te kahikatea",
+                      "meaning":  "Small as the grub is, it gnaws through the great tree",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://verbavia.com/learn/maori/whakatauki/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Hokia ki ō maunga kia purea koe e ngā hau a Tāwhirimātea",
+                      "meaning":  "Return to your mountains and be refreshed by the winds",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://verbavia.com/learn/maori/whakatauki/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ka ngaro he tētēkura, ka whakaete mai he tētēkura",
+                      "meaning":  "As one fern frond disappears, another rises in its place",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://verbavia.com/learn/maori/whakatauki/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "He aha te mea nui o te ao? He tangata, he tangata, he tangata",
+                      "meaning":  "What is the most important thing in the world? It is people, people, people",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://verbavia.com/learn/maori/whakatauki/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ko au te awa, ko te awa ko au",
+                      "meaning":  "I am the river and the river is me",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://verbavia.com/learn/maori/whakatauki/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kia whakatōmuri te haere whakamua",
+                      "meaning":  "I walk backwards into the future with my eyes on the past",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.superprof.co.nz/blog/whakatauki-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ko koe ki tēnā, ko ahau ki tēnei kīwai o te kete",
+                      "meaning":  "You take that handle of the basket, I'll take this one",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.superprof.co.nz/blog/whakatauki-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kia kaha, kia māia, kia manawanui",
+                      "meaning":  "Be strong, be brave, be steadfast",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.superprof.co.nz/blog/whakatauki-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "He moana pukepuke e ekengia e te waka",
+                      "meaning":  "A choppy sea can be navigated by the canoe",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.superprof.co.nz/blog/whakatauki-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "E kore au e ngaro; he kākano i ruia mai i Rangiātea",
+                      "meaning":  "I will not be lost; I am a seed sown from Rangiātea",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.superprof.co.nz/blog/whakatauki-proverbs/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Anei au, tō pou whirinaki",
+                      "meaning":  "Here I am, your support to lean on",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.superprof.co.nz/blog/family-whakatauki/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ko te amorangi ki mua, ko te hāpai ō ki muri",
+                      "meaning":  "Leaders at the front and supporters behind are both vital",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.superprof.co.nz/blog/family-whakatauki/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kua takoto te mānuka",
+                      "meaning":  "The mānuka leaves have been laid down (a challenge has been issued)",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.maori.cl/Proverbs.htm"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ko taku reo taku ohooho, ko taku reo taku māpihi mauria",
+                      "meaning":  "My language is my awakening, my language is the window to my soul",
+                      "lang":  "mi",
+                      "roman":  "",
+                      "source":  "https://www.maori.cl/Proverbs.htm"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sweet as!",
+                      "meaning":  "Cool, awesome, no problem",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chur",
+                      "meaning":  "Thanks, hi or bye",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://babbel.com/en/magazine/new-zealand-slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "She'll be right",
+                      "meaning":  "Don't worry, it'll turn out okay",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://babbel.com/en/magazine/new-zealand-slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Yeah-nah",
+                      "meaning":  "A soft, polite sort of no",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://babbel.com/en/magazine/new-zealand-slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Nah-yeah",
+                      "meaning":  "Agreement after a slight hesitation",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://babbel.com/en/magazine/new-zealand-slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Eh",
+                      "meaning":  "Tag added to a sentence to include the listener",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://babbel.com/en/magazine/new-zealand-slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tramping",
+                      "meaning":  "Hiking or bushwalking",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://babbel.com/en/magazine/new-zealand-slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Jandals",
+                      "meaning":  "Flip-flops",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://babbel.com/en/magazine/new-zealand-slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Give it some jandal",
+                      "meaning":  "Speed up, step on the accelerator",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://babbel.com/en/magazine/new-zealand-slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Scroggin",
+                      "meaning":  "Trail mix",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://babbel.com/en/magazine/new-zealand-slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Togs",
+                      "meaning":  "Swimwear",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://babbel.com/en/magazine/new-zealand-slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dairy",
+                      "meaning":  "Local corner shop",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://www.nzherald.co.nz/nz/15-kiwi-slang-words-a-chocka-tiki-tour-in-jandals/HLVM3FBOBQPMSD6NVIDYVS4JRQ"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bach",
+                      "meaning":  "Family holiday home, often by a beach or lake (say 'batch')",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://www.nzherald.co.nz/nz/15-kiwi-slang-words-a-chocka-tiki-tour-in-jandals/HLVM3FBOBQPMSD6NVIDYVS4JRQ"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Crib",
+                      "meaning":  "Holiday home, mostly in Otago and Southland",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Wop-wops",
+                      "meaning":  "The middle of nowhere",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://www.nzherald.co.nz/nz/15-kiwi-slang-words-a-chocka-tiki-tour-in-jandals/HLVM3FBOBQPMSD6NVIDYVS4JRQ"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ta",
+                      "meaning":  "Thank you",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://www.nzherald.co.nz/nz/15-kiwi-slang-words-a-chocka-tiki-tour-in-jandals/HLVM3FBOBQPMSD6NVIDYVS4JRQ"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tiki tour",
+                      "meaning":  "A wandering, roundabout trip",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://www.nzherald.co.nz/nz/15-kiwi-slang-words-a-chocka-tiki-tour-in-jandals/HLVM3FBOBQPMSD6NVIDYVS4JRQ"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chocka",
+                      "meaning":  "Completely full",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://www.nzherald.co.nz/nz/15-kiwi-slang-words-a-chocka-tiki-tour-in-jandals/HLVM3FBOBQPMSD6NVIDYVS4JRQ"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Stoked",
+                      "meaning":  "Very pleased or excited",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://www.nzherald.co.nz/nz/15-kiwi-slang-words-a-chocka-tiki-tour-in-jandals/HLVM3FBOBQPMSD6NVIDYVS4JRQ"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Munted",
+                      "meaning":  "Broken or ruined",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://www.nzherald.co.nz/nz/15-kiwi-slang-words-a-chocka-tiki-tour-in-jandals/HLVM3FBOBQPMSD6NVIDYVS4JRQ"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dodgy",
+                      "meaning":  "Off, or suspicious and unreliable",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://www.nzherald.co.nz/nz/15-kiwi-slang-words-a-chocka-tiki-tour-in-jandals/HLVM3FBOBQPMSD6NVIDYVS4JRQ"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chilly bin",
+                      "meaning":  "Insulated cooler box",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ice block",
+                      "meaning":  "Ice pop",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Heaps",
+                      "meaning":  "Lots",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hokey pokey",
+                      "meaning":  "Honeycomb toffee, also an ice cream flavour",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Jug",
+                      "meaning":  "Kettle",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Kai",
+                      "meaning":  "Food",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Puckerood",
+                      "meaning":  "Broken or wrecked (from Māori pakaru)",
+                      "lang":  "en-NZ",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand_English"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "The hāngī, a traditional Māori earth oven, is still used mostly for special occasions.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "A 'boil up' is an everyday Māori dish of meat and vegetables simmered in broth.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "Kūmara (sweet potato) was a key traditional Māori food, adapted to New Zealand's cooler climate.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "Māori cooked some food in natural hot springs in geothermal areas.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "Pavlova, a meringue dessert topped with cream and fruit, is a favourite national dessert.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "Café culture is a big part of daily life, and good espresso is found all over the country.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "The pōhutukawa is nicknamed the New Zealand Christmas tree.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "The Buzzy Bee, a small pull-along toy, is a classic piece of 'Kiwiana'.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "Pineapple Lumps, chewy pineapple-flavoured sweets, are a Kiwiana favourite.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "Gumboots and jandals are often counted among the icons of Kiwiana.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "The All Blacks perform a haka before their matches, a custom already seen with the 1905 team.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "The All Blacks won the first Rugby World Cup in 1987.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "The national basketball team is nicknamed the Tall Blacks.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "Football (soccer) is the most popular sport among New Zealand children.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "Te Matatini is a national kapa haka competition held every two years.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "Auckland's Pasifika Festival is described as the world's largest Polynesian festival.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "Auckland's Polyfest showcases cultural performances by secondary school groups.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "After a 1931 earthquake, Napier was rebuilt in Art Deco style and still has one of the world's biggest collections of it.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "The national museum in Wellington is called Te Papa, roughly 'Our Place'.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "Much of The Lord of the Rings and The Hobbit films was shot in New Zealand.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "Keri Hulme's The Bone People was the first New Zealand novel to win the Booker Prize.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "The kiwi has been a national symbol since the early 1900s, and New Zealanders are nicknamed Kiwis.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "New Zealand has two national anthems of equal status, and God Defend New Zealand is often sung in both Māori and English.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "The silver fern appears on sports uniforms and army insignia.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "Many young New Zealanders take an 'OE', a long overseas experience, usually in their twenties.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "Until 1967, pubs had to close at 6pm.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "Sir Edmund Hillary's climbing feats reflect a strong New Zealand mountaineering tradition.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "Sailing and rowing are especially popular water sports.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "Aoraki / Mount Cook, the highest mountain, stands about 3,724 metres tall.",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand"
+                  },
+                  {
+                      "text":  "The Southern Alps have 18 peaks over 3,000 metres.",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand"
+                  },
+                  {
+                      "text":  "Lake Taupō, the country's largest lake, fills the crater of a supervolcano.",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand"
+                  },
+                  {
+                      "text":  "Mount Ruapehu, about 2,797 metres, is the highest mountain in the North Island.",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand"
+                  },
+                  {
+                      "text":  "The country stretches over 1,600 km in length but is at most about 400 km wide.",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand"
+                  },
+                  {
+                      "text":  "Cook Strait, between the two main islands, is only about 22 km across at its narrowest.",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand"
+                  },
+                  {
+                      "text":  "Besides the two main islands, New Zealand has more than 700 smaller ones.",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand"
+                  },
+                  {
+                      "text":  "New Zealand sits on Zealandia, a mostly sunken microcontinent nearly half the size of Australia.",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand"
+                  },
+                  {
+                      "text":  "The fiords of Fiordland were shaped by ice age glaciers.",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand"
+                  },
+                  {
+                      "text":  "Christchurch is the driest of the seven largest cities, while Wellington gets nearly twice as much rain.",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand"
+                  },
+                  {
+                      "text":  "Aotearoa, the Māori name for New Zealand, is often translated as 'land of the long white cloud'.",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand"
+                  },
+                  {
+                      "text":  "The North Island is known in Māori tradition as the fish of Māui, a legendary hero.",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand"
+                  },
+                  {
+                      "text":  "Te Waipounamu, the Māori name for the South Island, means 'the waters of greenstone'.",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand"
+                  },
+                  {
+                      "text":  "The name New Zealand comes from Nova Zeelandia, after the Dutch province of Zeeland.",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand"
+                  },
+                  {
+                      "text":  "Early maps labelled the islands North, Middle and South.",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand"
+                  },
+                  {
+                      "text":  "The coastline is roughly 15,000 km long.",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand"
+                  },
+                  {
+                      "text":  "Temperatures have ranged from about 42°C in Rangiora to about −26°C in Ranfurly.",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand"
+                  },
+                  {
+                      "text":  "Auckland, Wellington and Christchurch each get more than 2,000 hours of sunshine a year.",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand"
+                  },
+                  {
+                      "text":  "The Chatham Islands, far to the east of the mainland, are among the inhabited islands.",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand"
+                  },
+                  {
+                      "text":  "Waiheke Island is a short ferry ride from central Auckland.",
+                      "source":  "https://en.wikipedia.org/wiki/New_Zealand"
+                  },
+                  {
+                      "text":  "Māori did not drink alcohol before European settlers arrived.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "Chinese New Year is celebrated especially in Auckland and Dunedin.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "Children's author Margaret Mahy is a much-loved figure in New Zealand literature.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  },
+                  {
+                      "text":  "Musicians such as Lorde, Crowded House and Split Enz have found success around the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_New_Zealand"
+                  }
+              ]
+}

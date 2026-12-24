@@ -1,0 +1,198 @@
+{
+    "items":  [
+                  {
+                      "type":  "saying",
+                      "original":  "A lo hecho, pecho.",
+                      "meaning":  "What's done is done; face up to it.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Spanish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cuanto menos se diga, mejor.",
+                      "meaning":  "Least said, soonest mended.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Spanish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "En la duda, abstente.",
+                      "meaning":  "When in doubt, don't.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Spanish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cuando una puerta se cierra, ciento se abren.",
+                      "meaning":  "When one door closes, a hundred open.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Spanish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Guarda mozo, y hallarás viejo.",
+                      "meaning":  "Save while young and you'll have it when old.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Spanish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Apretados pero contentos.",
+                      "meaning":  "Squeezed in but happy: the more the merrier.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Spanish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A canas honradas no hay puertas cerradas.",
+                      "meaning":  "No doors are closed to honorable grey hair.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Spanish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "El hilo siempre se rompe por lo más delgado.",
+                      "meaning":  "The thread always breaks at its thinnest point.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Spanish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "De noche los gatos Todos son Pardos.",
+                      "meaning":  "At night all cats are grey.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Spanish_proverbs"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Hola!",
+                      "meaning":  "Hi!",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Buenos días",
+                      "meaning":  "Good morning.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Buenas tardes",
+                      "meaning":  "Good afternoon or evening.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Buenas noches",
+                      "meaning":  "Good night.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Adiós",
+                      "meaning":  "Goodbye.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hasta luego",
+                      "meaning":  "See you later.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¿Cómo estás?",
+                      "meaning":  "How are you?",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Por favor",
+                      "meaning":  "Please.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gracias",
+                      "meaning":  "Thank you.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "De nada",
+                      "meaning":  "You're welcome.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Lo siento",
+                      "meaning":  "I'm sorry.",
+                      "lang":  "es-ES",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "Dining out is a strong part of Spanish custom.",
+                      "source":  "https://en.wikivoyage.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "A menú del día is a fixed-price daily meal popular with locals.",
+                      "source":  "https://en.wikivoyage.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Valencia is where paella was invented.",
+                      "source":  "https://en.wikivoyage.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Many Spaniards call the Spanish language castellano (Castilian).",
+                      "source":  "https://en.wikivoyage.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Catalan, Basque and Galician are co-official languages in their regions.",
+                      "source":  "https://en.wikivoyage.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Málaga is described as a heartland of flamenco.",
+                      "source":  "https://en.wikivoyage.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Motorcycling is very popular in Spain.",
+                      "source":  "https://en.wikivoyage.org/wiki/Spain"
+                  },
+                  {
+                      "text":  "Locals appreciate visitors who try a few words such as \"buenos días\" and \"gracias\".",
+                      "source":  "https://en.wikivoyage.org/wiki/Spain"
+                  }
+              ]
+}

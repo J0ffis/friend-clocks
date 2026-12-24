@@ -1,0 +1,1414 @@
+{
+    "items":  [
+                  {
+                      "type":  "saying",
+                      "original":  "Absence makes the heart grow fonder.",
+                      "meaning":  "Being apart makes you care more.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Actions speak louder than words.",
+                      "meaning":  "What you do matters more than what you say.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "All is well that ends well.",
+                      "meaning":  "A good result makes up for the trouble along the way.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "One rotten apple will spoil the whole barrel.",
+                      "meaning":  "One bad influence can affect a whole group.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "An apple a day keeps the doctor away.",
+                      "meaning":  "Healthy habits keep you well.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A bad workman quarrels with his tools.",
+                      "meaning":  "People who do a poor job often blame their equipment.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Barking dogs seldom bite.",
+                      "meaning":  "Those who threaten loudly rarely act.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "As you make your bed, so you will sleep on it.",
+                      "meaning":  "You live with the results of your choices.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "If you can't beat them, join them.",
+                      "meaning":  "If you cannot win against something, go along with it.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Beggars can't be choosers.",
+                      "meaning":  "When you need help, you take what is offered.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Two wrongs don't make a right.",
+                      "meaning":  "A second bad act does not fix the first.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Well begun is half done.",
+                      "meaning":  "A good start is a big part of the job.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Better late than never.",
+                      "meaning":  "Arriving or doing something late beats not at all.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Better safe than sorry.",
+                      "meaning":  "It is wise to be careful.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A bird in the hand is worth two in the bush.",
+                      "meaning":  "What you have is worth more than what you might get.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Birds of a feather flock together.",
+                      "meaning":  "Similar people tend to stick together.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Fine feathers make fine birds.",
+                      "meaning":  "Good clothes make people look impressive.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "It is the early bird that gets the worm.",
+                      "meaning":  "Those who start early get the best chances.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Don't bite off more than you can chew.",
+                      "meaning":  "Do not take on more than you can manage.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Don't bite the hand that feeds you.",
+                      "meaning":  "Do not turn on those who support you.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Blood is thicker than water.",
+                      "meaning":  "Family ties are strong.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Don't judge a book by its cover.",
+                      "meaning":  "Looks can be misleading.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A rising tide lifts all boats.",
+                      "meaning":  "When things improve, everyone benefits.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Better bow than break.",
+                      "meaning":  "It is better to bend than to be broken by being stubborn.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Fortune favors the brave.",
+                      "meaning":  "Courage tends to be rewarded.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Half a loaf is better than no bread.",
+                      "meaning":  "Getting part of what you want beats getting nothing.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Don't cross a bridge before you come to it.",
+                      "meaning":  "Do not worry about problems before they happen.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "If it ain't broke, don't fix it.",
+                      "meaning":  "Leave alone what works well.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "You can't have your cake and eat it too.",
+                      "meaning":  "You cannot have it both ways.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A candle loses nothing by lighting another candle.",
+                      "meaning":  "Helping others costs you nothing.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A cat may look at a king.",
+                      "meaning":  "Everyone has some basic rights, whatever their rank.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Curiosity killed the cat.",
+                      "meaning":  "Being too nosy can get you into trouble.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "There's more than one way to skin a cat.",
+                      "meaning":  "There are many ways to get something done.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "When the cat is away, the mice will play.",
+                      "meaning":  "People misbehave when nobody is in charge.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A chain is only as strong as its weakest link.",
+                      "meaning":  "A group is only as good as its weakest part.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Charity begins at home.",
+                      "meaning":  "Look after those close to you first.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Don't count your chickens before they're hatched.",
+                      "meaning":  "Do not rely on something that has not happened yet.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Circumstances alter cases.",
+                      "meaning":  "What is right depends on the situation.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Carrying coals to Newcastle.",
+                      "meaning":  "Bringing something to a place that already has plenty.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "The coast is clear.",
+                      "meaning":  "There is nobody around to see; it is safe to go.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A man is known by the company he keeps.",
+                      "meaning":  "Your friends say a lot about you.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Misery loves company.",
+                      "meaning":  "Unhappy people like others to share the feeling.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Two is company, three is none.",
+                      "meaning":  "A third person can spoil the mood for a pair.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Give credit where credit is due.",
+                      "meaning":  "Praise people for what they have earned.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "There's many a slip 'twixt cup and lip.",
+                      "meaning":  "Much can go wrong before a plan is complete.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "What can't be cured must be endured.",
+                      "meaning":  "Put up with what you cannot change.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "The day is short and the work is long.",
+                      "meaning":  "There is more to do than there is time for.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Better the devil you know (than the one you don't).",
+                      "meaning":  "A familiar problem may be safer than an unknown one.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Discretion is the better part of valor.",
+                      "meaning":  "Being careful is often wiser than being bold.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Do unto others as you would have them do unto you.",
+                      "meaning":  "Treat people the way you want to be treated.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "If you want a thing done right, do it yourself.",
+                      "meaning":  "Doing it yourself is the surest way to get it right.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Every dog has his day.",
+                      "meaning":  "Everyone gets a lucky moment sooner or later.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Let sleeping dogs lie.",
+                      "meaning":  "Do not stir up old trouble.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Love me, love my dog.",
+                      "meaning":  "Accepting someone means accepting what they care about.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "When one door closes, another door opens.",
+                      "meaning":  "A lost chance often leads to a new one.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Early to bed and early to rise, makes a man healthy, wealthy and wise.",
+                      "meaning":  "Good sleeping habits help you do well.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Easier said than done.",
+                      "meaning":  "Talking about it is easier than doing it.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "It's easy to be wise after the event.",
+                      "meaning":  "Hindsight makes things look obvious.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Don't put all your eggs in one basket.",
+                      "meaning":  "Do not risk everything on one plan.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "You can't have an omelette unless you break the egg.",
+                      "meaning":  "You cannot get results without some cost.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Empty vessels make the greatest sound.",
+                      "meaning":  "Those who know least often talk most.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Every cloud has a silver lining.",
+                      "meaning":  "There is something good in every bad situation.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Every rose has its thorn.",
+                      "meaning":  "Good things come with some drawbacks.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "The exception proves the rule.",
+                      "meaning":  "An exception shows that a general rule exists.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Experience is the best teacher.",
+                      "meaning":  "You learn most by doing.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Don't cut off your nose to spite your face.",
+                      "meaning":  "Do not hurt yourself just to get back at someone.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Good fences make good neighbors.",
+                      "meaning":  "Clear boundaries help people get along.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "First come, first served.",
+                      "meaning":  "Those who arrive first are helped first.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "If at first you don't succeed, try, try again.",
+                      "meaning":  "Keep trying.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Seek and ye shall find.",
+                      "meaning":  "If you look for something you are likely to find it.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "There is no smoke without fire.",
+                      "meaning":  "Rumours usually have some cause.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "There are as good fish in the sea as ever were caught.",
+                      "meaning":  "There will be other chances.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "You can catch more flies with a drop of honey than with a barrel of vinegar.",
+                      "meaning":  "Kindness gets you further than sourness.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Fools rush in where angels fear to tread.",
+                      "meaning":  "The reckless do things wiser people would avoid.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "There's no fool like an old fool.",
+                      "meaning":  "Foolishness is most striking in someone who should know better.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Forewarned, forearmed.",
+                      "meaning":  "Knowing about a problem helps you prepare.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Forgive and forget.",
+                      "meaning":  "Let old grievances go.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "To err is human, to forgive divine.",
+                      "meaning":  "Everyone makes mistakes, and forgiving them is noble.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A friend in need is a friend indeed.",
+                      "meaning":  "A real friend helps when times are hard.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Stolen fruit is the sweetest.",
+                      "meaning":  "Forbidden things seem more tempting.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "You know the tree by its fruit.",
+                      "meaning":  "People are judged by what they do.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A stitch in time saves nine.",
+                      "meaning":  "Fixing a small problem early prevents a bigger one.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "All good things must come to an end.",
+                      "meaning":  "Nothing pleasant lasts forever.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Honesty is the best policy.",
+                      "meaning":  "It pays to tell the truth.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Practice makes perfect.",
+                      "meaning":  "Repeating something makes you good at it.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Rome wasn't built in a day.",
+                      "meaning":  "Big things take time.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Still waters run deep.",
+                      "meaning":  "Quiet people can have hidden depth.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Too many cooks spoil the broth.",
+                      "meaning":  "Too many people in charge ruin a job.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Two heads are better than one.",
+                      "meaning":  "Working together helps solve problems.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "When in Rome, do as the Romans do.",
+                      "meaning":  "Follow local customs.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Where there's a will there's a way.",
+                      "meaning":  "Determination finds a method.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:English_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "He who hesitates is lost.",
+                      "meaning":  "Waiting too long can cost you the chance.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:English_proverbs"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Alright?",
+                      "meaning":  "A casual hello; a quick \"you alright?\" back is enough.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/british-sayings"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Morning",
+                      "meaning":  "Short for \"good morning\".",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/british-sayings"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Afternoon",
+                      "meaning":  "Short for \"good afternoon\".",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/british-sayings"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Evening",
+                      "meaning":  "Short for \"good evening\".",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/british-sayings"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "See ya later",
+                      "meaning":  "A casual goodbye.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/british-sayings"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Toodles",
+                      "meaning":  "A playful goodbye.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/british-sayings"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Pip, pip",
+                      "meaning":  "An old-fashioned, jokey goodbye.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.yourdictionary.com/articles/uk-expressions-sayings"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Old bean",
+                      "meaning":  "An old-fashioned friendly way to address someone.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.yourdictionary.com/articles/uk-expressions-sayings"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Cheers",
+                      "meaning":  "Thanks, or a toast when drinking.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/British_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Blimey",
+                      "meaning":  "Wow; an exclamation of surprise.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/British_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chuffed",
+                      "meaning":  "Very pleased.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/British_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chinwag",
+                      "meaning":  "A friendly chat.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/British_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gobsmacked",
+                      "meaning":  "Astonished.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/British_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Doddle",
+                      "meaning":  "Something very easy.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/British_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Knees-up",
+                      "meaning":  "A lively party.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/British_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Skint",
+                      "meaning":  "Having no money.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/British_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bezzie mate",
+                      "meaning":  "Best friend.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/British_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Know one's onions",
+                      "meaning":  "To know a subject well.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/British_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Muck in",
+                      "meaning":  "To help out with the work.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/British_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chucking it down",
+                      "meaning":  "Raining very hard.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/british-sayings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Storm in a teacup",
+                      "meaning":  "A big fuss over something small.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/british-sayings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Fancy a brew?",
+                      "meaning":  "Would you like a tea or coffee?",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/british-sayings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Brekkie",
+                      "meaning":  "Breakfast.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/british-sayings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chippy",
+                      "meaning":  "A fish and chip shop.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/british-sayings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cool as a cucumber",
+                      "meaning":  "Very calm under pressure.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/british-sayings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "The ball's in your court",
+                      "meaning":  "It is your turn to decide or act.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/british-sayings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Burning the midnight oil",
+                      "meaning":  "Staying up late to work or study.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://preply.com/en/blog/british-sayings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chuffed to bits",
+                      "meaning":  "Delighted.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.yourdictionary.com/articles/uk-expressions-sayings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Fancy a cuppa?",
+                      "meaning":  "Would you like a cup of tea?",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.yourdictionary.com/articles/uk-expressions-sayings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Takes the biscuit",
+                      "meaning":  "That is the most surprising or annoying thing yet.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.yourdictionary.com/articles/uk-expressions-sayings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Not my cup of tea",
+                      "meaning":  "Not something I like.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.yourdictionary.com/articles/uk-expressions-sayings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Have a gander",
+                      "meaning":  "Take a look.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.yourdictionary.com/articles/uk-expressions-sayings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Budge up",
+                      "meaning":  "Move over to make room.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.yourdictionary.com/articles/uk-expressions-sayings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Load of codswallop",
+                      "meaning":  "Complete nonsense.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.yourdictionary.com/articles/uk-expressions-sayings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Keep your hair on",
+                      "meaning":  "Calm down.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.yourdictionary.com/articles/uk-expressions-sayings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gone pear-shaped",
+                      "meaning":  "Gone wrong.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.yourdictionary.com/articles/uk-expressions-sayings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Full monty",
+                      "meaning":  "The whole lot.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.yourdictionary.com/articles/uk-expressions-sayings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dropped a clanger",
+                      "meaning":  "Made an embarrassing mistake.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.yourdictionary.com/articles/uk-expressions-sayings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cost a bomb",
+                      "meaning":  "Was very expensive.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.yourdictionary.com/articles/uk-expressions-sayings"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bob's your uncle",
+                      "meaning":  "And there you have it; it's that simple.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.fluentu.com/blog/english/british-expressions/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Just popping out",
+                      "meaning":  "Leaving briefly, back soon.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.fluentu.com/blog/english/british-expressions/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "I'll ring you",
+                      "meaning":  "I will phone you.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.fluentu.com/blog/english/british-expressions/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "The bee's knees",
+                      "meaning":  "Something excellent.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.fluentu.com/blog/english/british-expressions/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "It's raining cats and dogs",
+                      "meaning":  "It is raining heavily.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.fluentu.com/blog/english/british-expressions/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Stop faffing",
+                      "meaning":  "Stop wasting time.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.fluentu.com/blog/english/british-expressions/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Take a brolly",
+                      "meaning":  "Bring an umbrella.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.fluentu.com/blog/english/british-expressions/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "That's smashing",
+                      "meaning":  "That's great.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://www.fluentu.com/blog/english/british-expressions/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gutted",
+                      "meaning":  "Very disappointed.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://linguapress.com/slang.htm"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Knackered",
+                      "meaning":  "Exhausted.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://linguapress.com/slang.htm"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Half a mo'",
+                      "meaning":  "Wait a moment.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://linguapress.com/slang.htm"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Quid",
+                      "meaning":  "A pound (money).",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://linguapress.com/slang.htm"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sarnie",
+                      "meaning":  "A sandwich.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://linguapress.com/slang.htm"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Donkey's years",
+                      "meaning":  "A very long time.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Glossary_of_British_terms_not_widely_used_in_the_United_States"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sticky wicket",
+                      "meaning":  "A tricky situation (from cricket).",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Glossary_of_British_terms_not_widely_used_in_the_United_States"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Afters",
+                      "meaning":  "Dessert.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Glossary_of_British_terms_not_widely_used_in_the_United_States"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "On the trot",
+                      "meaning":  "One after another without a break.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Glossary_of_British_terms_not_widely_used_in_the_United_States"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Loo",
+                      "meaning":  "Toilet (informal).",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/English_language_varieties"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Queue",
+                      "meaning":  "A line of people waiting.",
+                      "lang":  "en-GB",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/English_language_varieties"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "Stonehenge and Avebury are among England's best-known prehistoric stone monuments.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_England"
+                  },
+                  {
+                      "text":  "Hadrian's Wall, built by the Romans, stretches roughly 73 miles across northern England.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_England"
+                  },
+                  {
+                      "text":  "The city of Bath still has its Roman bathing complex, which is remarkably well preserved.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_England"
+                  },
+                  {
+                      "text":  "Windsor Castle has been lived in for longer than any other castle in Europe.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_England"
+                  },
+                  {
+                      "text":  "Salisbury Cathedral's spire is the tallest church spire in the UK.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_England"
+                  },
+                  {
+                      "text":  "York Minster is the biggest Gothic cathedral in northern Europe.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_England"
+                  },
+                  {
+                      "text":  "The chapel of King's College, Cambridge, has the largest fan vault ceiling in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_England"
+                  },
+                  {
+                      "text":  "The world's first seaside pier was built at Ryde, on the Isle of Wight.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_England"
+                  },
+                  {
+                      "text":  "The Staffordshire Hoard, with nearly 4,600 pieces, is the biggest find of Anglo-Saxon gold and silver metalwork so far.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_England"
+                  },
+                  {
+                      "text":  "The RHS Chelsea Flower Show is often described as the largest gardening show in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_England"
+                  },
+                  {
+                      "text":  "Oxford's Ashmolean Museum, founded in 1677, is considered by some to be the first modern public museum.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_England"
+                  },
+                  {
+                      "text":  "England's blue plaques, marking buildings linked to notable people, form the oldest scheme of its kind in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_England"
+                  },
+                  {
+                      "text":  "George Orwell once wrote an essay laying out eleven rules for making a proper cup of tea.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_England"
+                  },
+                  {
+                      "text":  "Handel's anthem Zadok the Priest has been performed at every British coronation since 1727.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_England"
+                  },
+                  {
+                      "text":  "Ealing Studios in London has a claim to being the oldest film studio still working.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_England"
+                  },
+                  {
+                      "text":  "Jack in the Green, a leafy figure from English folk custom, is celebrated in Hastings Old Town.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_England"
+                  },
+                  {
+                      "text":  "The Royal Academy of Music, founded in 1822, is the UK's oldest conservatoire.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_England"
+                  },
+                  {
+                      "text":  "The Red Lion, opened in 1567, was the first permanent theatre in England.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_England"
+                  },
+                  {
+                      "text":  "Alfred Hitchcock's Blackmail (1929) is often regarded as the first British sound feature film.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_England"
+                  },
+                  {
+                      "text":  "Agatha Christie's play The Mousetrap opened in 1952 and became the longest-running show in the West End.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "The Theatre Royal, Drury Lane, dating from 1663, is London's oldest theatre.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "Bristol Old Vic's Theatre Royal, opened in 1768, is the oldest continually working theatre in the English-speaking world.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "The Royal Shakespeare Company was founded in Stratford-upon-Avon in 1959.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "Morris dancing goes back at least to the middle of the 15th century.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "The oldest surviving moving picture, the Roundhay Garden Scene, was shot in Leeds in 1888.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "Edward Raymond Turner filmed the world's first colour motion picture in 1902.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "Laurence Olivier's Hamlet was the first British film to win the Best Picture Oscar.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "A 1973 Hovis bread advert, filmed on a steep street in Shaftesbury, was voted the UK's favourite TV advert in 2006.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "Wallace and Gromit come from Aardman Animations in Bristol, created by Nick Park.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "Monty Python's Flying Circus first appeared in 1969.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "The 1966 World Cup final is one of the two most-watched television events in UK history.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "Heavy metal grew up in and around Birmingham in the 1960s.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "Liverpool and Manchester are only about 35 miles apart, yet their accents (Scouse and Mancunian) sound very different.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "Many words in northern English dialects have Old Norse roots.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "Emily Brontë included Yorkshire dialect in Wuthering Heights.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "Cornish died out as a first language in the late 1700s and has since been revived.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "In Wales, state-school pupils learn Welsh, or learn through Welsh, up to age 16.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "The Hay Festival, a well-known book festival in Wales, has run since 1988.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "Samuel Johnson's 1755 dictionary had about 40,000 words and nearly 114,000 quotations.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "The British Library holds the manuscript of the Old English poem Beowulf.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "Mary Shelley's Frankenstein (1818) is counted among the earliest works of science fiction.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "Lewis Carroll's Alice's Adventures in Wonderland (1865) helped pioneer literary nonsense.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "Richard Steele and Joseph Addison founded The Spectator in 1711.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "Wordsworth and Coleridge's Lyrical Ballads (1798) is taken as the start of the Romantic movement.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "The Grenadier Guards band, which dates to 1685, plays at ceremonies such as Trooping the Colour.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "Roald Dahl, born in Wales, often tops British polls of the best children's authors.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "The sea shanty, jig and hornpipe are all forms linked to English folk music.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "The Crystal Palace had more glass than any building before it.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "Tate Modern is one of the most visited modern art galleries in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "The Birmingham Triennial Music Festival, begun in 1784, was the longest-running classical festival of its kind until 1912.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "Portrait miniatures were more popular in Renaissance England than anywhere else.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  },
+                  {
+                      "text":  "Medieval English embroidery, known as Opus Anglicanum, was considered the finest in Europe.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom"
+                  }
+              ]
+}

@@ -1,0 +1,1398 @@
+{
+    "items":  [
+                  {
+                      "type":  "greeting",
+                      "original":  "G\u0027day",
+                      "meaning":  "Hello",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "How ya goin\u0027?",
+                      "meaning":  "How are you?",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Not bad, mate",
+                      "meaning":  "I\u0027m doing fine",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "See ya later",
+                      "meaning":  "Goodbye",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hoo roo",
+                      "meaning":  "Goodbye (old-fashioned)",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Take it easy",
+                      "meaning":  "Goodbye",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Ta-ta for now",
+                      "meaning":  "Goodbye for the time being",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Cheers, mate",
+                      "meaning":  "Thanks, friend",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Good onya",
+                      "meaning":  "Well done",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "How ya gahn?",
+                      "meaning":  "How are you?",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "No worries",
+                      "meaning":  "You\u0027re welcome, or no problem",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "No drama",
+                      "meaning":  "No problem",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Too easy",
+                      "meaning":  "No trouble at all",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Yeah, nah",
+                      "meaning":  "A polite no",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Nah, yeah",
+                      "meaning":  "Yes",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.remitly.com/blog/immigration/australian-idioms-and-expressions"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Arvo",
+                      "meaning":  "Afternoon",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Brekkie",
+                      "meaning":  "Breakfast",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Yonks",
+                      "meaning":  "A very long time",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Devo",
+                      "meaning":  "Devastated",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Reckon",
+                      "meaning":  "Sure, I think so",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Grab a feed",
+                      "meaning":  "Get something to eat",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Barbie",
+                      "meaning":  "Barbecue",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sanga",
+                      "meaning":  "Sandwich",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Snags",
+                      "meaning":  "Sausages",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Avo",
+                      "meaning":  "Avocado",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Lollies",
+                      "meaning":  "Sweets",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tucker",
+                      "meaning":  "Food",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Macca\u0027s",
+                      "meaning":  "McDonald\u0027s",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bikkie",
+                      "meaning":  "Biscuit",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cuppa",
+                      "meaning":  "A cup of tea or coffee",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Thongs",
+                      "meaning":  "Flip-flops",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bathers",
+                      "meaning":  "Swimsuit",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sunnies",
+                      "meaning":  "Sunglasses",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tradie",
+                      "meaning":  "Tradesperson",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sparkie",
+                      "meaning":  "Electrician",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chippie",
+                      "meaning":  "Carpenter",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Brickie",
+                      "meaning":  "Bricklayer",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Truckie",
+                      "meaning":  "Truck driver",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Old mate",
+                      "meaning":  "Someone whose name you\u0027ve forgotten",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Rello",
+                      "meaning":  "Relative",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mob",
+                      "meaning":  "A group of family or friends",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Woop Woop",
+                      "meaning":  "The middle of nowhere",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Servo",
+                      "meaning":  "Service station",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bottle-O",
+                      "meaning":  "Liquor shop",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Woolies",
+                      "meaning":  "Woolworths supermarket",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pokies",
+                      "meaning":  "Slot machines",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chook",
+                      "meaning":  "Chicken",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mozzie",
+                      "meaning":  "Mosquito",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Roo",
+                      "meaning":  "Kangaroo",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Drop bear",
+                      "meaning":  "A made-up dangerous koala, used to tease visitors",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chuck a uey",
+                      "meaning":  "Make a U-turn",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ute",
+                      "meaning":  "Pickup truck",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hard yakka",
+                      "meaning":  "Hard work",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chockers",
+                      "meaning":  "Completely full",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "The ditch",
+                      "meaning":  "The Tasman Sea between Australia and New Zealand",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Freo",
+                      "meaning":  "Fremantle",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Brissie",
+                      "meaning":  "Brisbane",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tassie",
+                      "meaning":  "Tasmania",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Australian_slang"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Footy",
+                      "meaning":  "Football (which code depends on where you are)",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Diminutives_in_Australian_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Esky",
+                      "meaning":  "Portable cooler",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Diminutives_in_Australian_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Op shop",
+                      "meaning":  "Charity or second-hand shop",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Diminutives_in_Australian_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Smoko",
+                      "meaning":  "Work rest break",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Diminutives_in_Australian_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Postie",
+                      "meaning":  "Postal worker",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Diminutives_in_Australian_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Prezzies",
+                      "meaning":  "Presents",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Diminutives_in_Australian_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chrissie",
+                      "meaning":  "Christmas",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Diminutives_in_Australian_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mushie",
+                      "meaning":  "Mushroom",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Diminutives_in_Australian_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Muso",
+                      "meaning":  "Musician",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Diminutives_in_Australian_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pav",
+                      "meaning":  "Pavlova",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Diminutives_in_Australian_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Uni",
+                      "meaning":  "University",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Diminutives_in_Australian_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Rego",
+                      "meaning":  "Vehicle registration",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Diminutives_in_Australian_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Firie",
+                      "meaning":  "Firefighter",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Diminutives_in_Australian_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ambo",
+                      "meaning":  "Paramedic",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Diminutives_in_Australian_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Garbo",
+                      "meaning":  "Rubbish collector",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Diminutives_in_Australian_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Maggie",
+                      "meaning":  "Magpie",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Diminutives_in_Australian_English"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Aussie salute",
+                      "meaning":  "Brushing flies away with your hand",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Big bickies",
+                      "meaning":  "A lot of money",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Your blood\u0027s worth bottling",
+                      "meaning":  "You\u0027re an excellent, helpful person",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bloody oath",
+                      "meaning":  "Certainly, definitely",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Buckley\u0027s chance",
+                      "meaning":  "Little or no chance",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bush telly",
+                      "meaning":  "The campfire",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Come a gutser",
+                      "meaning":  "Make a bad mistake or have an accident",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cop it sweet",
+                      "meaning":  "Take criticism or bad luck calmly",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dead set",
+                      "meaning":  "Certainly, completely",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dinky-di",
+                      "meaning":  "The real thing, genuine",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Fair dinkum",
+                      "meaning":  "True, genuine, honest",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wikipedia.org/wiki/Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Fair go",
+                      "meaning":  "A reasonable chance",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Fair suck of the sauce bottle",
+                      "meaning":  "Give me a fair chance",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Flat chat",
+                      "meaning":  "As fast or as busy as possible",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Give it a burl",
+                      "meaning":  "Have a go",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Good oil",
+                      "meaning":  "Useful, truthful information",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Heaps good",
+                      "meaning":  "Very good (South Australia)",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Hooly dooley",
+                      "meaning":  "An exclamation of surprise",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kangaroos loose in the top paddock",
+                      "meaning":  "A bit mad or not very bright",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "London to a brick",
+                      "meaning":  "An absolute certainty",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Mate\u0027s rates",
+                      "meaning":  "A discount for a friend",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Not the full quid",
+                      "meaning":  "Not very bright",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Rip snorter",
+                      "meaning":  "Something great",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Rock up",
+                      "meaning":  "Turn up or arrive",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Shoot through",
+                      "meaning":  "Leave suddenly",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Spit the dummy",
+                      "meaning":  "Throw a tantrum",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "She\u0027ll be right",
+                      "meaning":  "It will be okay",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tall poppy syndrome",
+                      "meaning":  "Resentment of people who show off their success",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "True blue",
+                      "meaning":  "Completely loyal, genuinely Australian",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Veg out",
+                      "meaning":  "Relax in front of the TV",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "What do you think this is, bush week?",
+                      "meaning":  "I\u0027m not falling for that",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://en.wiktionary.org/wiki/Appendix:Australian_English_vocabulary"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Back of Bourke",
+                      "meaning":  "A very remote place",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Beyond the Black Stump",
+                      "meaning":  "Far from civilisation",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Big ask",
+                      "meaning":  "A difficult request",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Big smoke",
+                      "meaning":  "The big city",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Blow-in",
+                      "meaning":  "A newcomer who has just turned up",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bush tucker",
+                      "meaning":  "Wild food from the bush",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chin wag",
+                      "meaning":  "A long, casual chat",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chuck a sickie",
+                      "meaning":  "Take a sick day when you\u0027re not sick",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Chuck a wobbly",
+                      "meaning":  "Have a tantrum",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Couldn\u0027t raffle a chook in a pub",
+                      "meaning":  "Hopelessly incompetent",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A couple of lamingtons short of a CWA meeting",
+                      "meaning":  "A bit slow-witted",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A few sandwiches short of a picnic",
+                      "meaning":  "A bit slow or odd",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "All alone like a country dunny",
+                      "meaning":  "Very lonely or on one\u0027s own",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "As useless as an ashtray on a motorbike",
+                      "meaning":  "Completely useless",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "All over bar the shouting",
+                      "meaning":  "Nearly finished, with the result certain",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dog\u0027s breakfast",
+                      "meaning":  "A mess",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Drink with the flies",
+                      "meaning":  "Drink alone",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Flat out like a lizard drinking",
+                      "meaning":  "Very busy",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Frog and toad",
+                      "meaning":  "Road (rhyming slang)",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Full as a goog",
+                      "meaning":  "Very full after eating",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Furphy",
+                      "meaning":  "A false rumour",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Game as Ned Kelly",
+                      "meaning":  "Very brave",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Go like the clappers",
+                      "meaning":  "Move very fast",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Like a bandicoot on a burnt ridge",
+                      "meaning":  "Completely alone",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Like a chook with its head cut off",
+                      "meaning":  "Rushing about without sense",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Like a house on fire",
+                      "meaning":  "Getting on very well",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "More front than Myer\u0027s",
+                      "meaning":  "Plenty of cheek (Myer is a department store)",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Not much chop",
+                      "meaning":  "Not very good",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Not worth a brass razoo",
+                      "meaning":  "Worthless",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Pull your head in",
+                      "meaning":  "Mind your own business",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Rapt",
+                      "meaning":  "Delighted",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ropeable",
+                      "meaning":  "Extremely angry",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Rough end of the pineapple",
+                      "meaning":  "A raw deal",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Too right",
+                      "meaning":  "Definitely",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "You little ripper!",
+                      "meaning":  "Fantastic!",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "You bewdy!",
+                      "meaning":  "An exclamation of approval",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Send her down, Hughie!",
+                      "meaning":  "A cheerful welcome for rain",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Sticky beak",
+                      "meaning":  "A nosy person",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Stone the crows",
+                      "meaning":  "An exclamation of surprise",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "It\u0027s my shout",
+                      "meaning":  "It\u0027s my turn to buy the drinks",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Tough as fencing wire",
+                      "meaning":  "Very tough",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Up a gum tree",
+                      "meaning":  "In serious trouble",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Wet enough to bog a duck",
+                      "meaning":  "Extremely wet",
+                      "lang":  "en-AU",
+                      "roman":  "",
+                      "source":  "https://www.australianculture.org/australian-slang/"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "Mainland Australia is considered the flattest and driest inhabited continent.",
+                      "source":  "https://en.wikipedia.org/wiki/Australia"
+                  },
+                  {
+                      "text":  "Australia is the sixth-largest country in the world by land area.",
+                      "source":  "https://en.wikipedia.org/wiki/Australia"
+                  },
+                  {
+                      "text":  "Australia is classed as megadiverse, with deserts inland and tropical rainforests on parts of the coast.",
+                      "source":  "https://en.wikipedia.org/wiki/Australia"
+                  },
+                  {
+                      "text":  "The name Australia comes from Latin for an unknown southern land.",
+                      "source":  "https://en.wikipedia.org/wiki/Australia"
+                  },
+                  {
+                      "text":  "Matthew Flinders helped popularise the name Australia after sailing around the continent in 1803.",
+                      "source":  "https://en.wikipedia.org/wiki/Australia"
+                  },
+                  {
+                      "text":  "Popular nicknames for the country include Oz, Straya and Down Under.",
+                      "source":  "https://en.wikipedia.org/wiki/Australia"
+                  },
+                  {
+                      "text":  "Aboriginal Australian culture is among the oldest continuous cultures on Earth.",
+                      "source":  "https://en.wikipedia.org/wiki/Australia"
+                  },
+                  {
+                      "text":  "At least 250 language groups were spoken in Australia at the time of first European contact.",
+                      "source":  "https://en.wikipedia.org/wiki/Australia"
+                  },
+                  {
+                      "text":  "The Kimberley region of Western Australia is notable for its Aboriginal rock art.",
+                      "source":  "https://en.wikipedia.org/wiki/Australia"
+                  },
+                  {
+                      "text":  "Queensland, Western Australia and the Northern Territory do not observe daylight saving.",
+                      "source":  "https://en.wikipedia.org/wiki/Australia"
+                  },
+                  {
+                      "text":  "Melbourne was the temporary national capital from 1901 to 1927.",
+                      "source":  "https://en.wikipedia.org/wiki/Australia"
+                  },
+                  {
+                      "text":  "Golden wattle is the national floral emblem, and green and gold are the national colours.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "The kangaroo and emu hold up the coat of arms, chosen to suggest a nation moving forward.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "The Southern Cross appears on the Australian flag, along with the seven-pointed Federation Star.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Australia has no official language, although English is the national language in practice.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Auslan is the most widely used sign language in Australia.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Australians love affectionate nicknames, so David easily becomes \u0027Davo\u0027.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "The Melbourne International Comedy Festival is among the largest comedy festivals in the world.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "The Magic Pudding, published in 1918, is still a much-loved children\u0027s book.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Patrick White won the Nobel Prize in Literature in 1973.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Hobart\u0027s Theatre Royal, opened in 1837, is the oldest continuously operating theatre in Australia.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "The first theatre show in the colony was put on by convicts in 1789.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "The Sydney Opera House opened in 1973 and is home to Opera Australia.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "The didgeridoo, a droning wind instrument from northern Australia, is considered a national instrument.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Slim Dusty\u0027s A Pub With No Beer was the first Australian single to go gold.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Slim Dusty released more than 100 albums over almost six decades.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Tamworth calls itself the Country Music Capital of Australia and holds a festival every year.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Waltzing Matilda, written in 1895 by Banjo Paterson, is often called the unofficial national anthem.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Advance Australia Fair is the national anthem.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Geoffrey Gurrumul Yunupingu won international fame singing in English and in Yolngu.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "The ARIA Music Awards have been held since 1987.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Opera singer Nellie Melba became one of the most famous Australians of her era.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Macadamias are the best-known bush food sold in large quantities.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Pavlova and lamingtons are considered iconic Australian desserts.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Vegemite, the famous spread, was invented in Australia.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "ANZAC biscuits are linked to the food of soldiers in the First World War.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Cooking on the barbecue is a cherished national tradition.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Billy tea, boiled over a campfire with a gum or lemon myrtle leaf, is a symbol of bush life.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Australia\u0027s first commercial brewery was founded in 1798.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Hobart\u0027s Cascade Brewery has been running since 1832.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "In 1995 Penfolds Grange became the first wine from outside France or California to be Wine Spectator\u0027s Wine of the Year.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Cricket is the most popular summer sport and was first played in Sydney in 1803.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "The Ashes cricket rivalry grew from a mock newspaper obituary for English cricket in 1882.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Australian rules football draws the biggest sporting crowds in the country.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "The AFL Grand Final is traditionally played on the last Saturday of September at the Melbourne Cricket Ground.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Rugby league was established in Australia in 1908.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "The Matildas are the national women\u0027s football (soccer) team.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Anzac Day dawn services are held across Australia every April.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "The King\u0027s Birthday holiday is usually on the second Monday in June.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Australia"
+                  },
+                  {
+                      "text":  "Australia claims about 42% of Antarctica as the Australian Antarctic Territory.",
+                      "source":  "https://en.wikipedia.org/wiki/Australia"
+                  },
+                  {
+                      "text":  "The Dutch ship Duyfken made the first documented European landing in Australia in 1606.",
+                      "source":  "https://en.wikipedia.org/wiki/Australia"
+                  },
+                  {
+                      "text":  "Port Arthur in Tasmania is one of the World Heritage-listed convict sites.",
+                      "source":  "https://en.wikipedia.org/wiki/Australia"
+                  }
+              ]
+}

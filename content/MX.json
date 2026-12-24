@@ -1,0 +1,198 @@
+{
+    "items":  [
+                  {
+                      "type":  "saying",
+                      "original":  "A caballo regalado no le mires los dientes.",
+                      "meaning":  "Don't look a gift horse in the mouth.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Mexican_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A la tercera va la vencida.",
+                      "meaning":  "Third time's the charm.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Mexican_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cuando una puerta se cierra, ciento se abren.",
+                      "meaning":  "When one door closes, a hundred open.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Mexican_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Dolor comunicado, dolor alviado.",
+                      "meaning":  "A problem shared is a problem halved.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Mexican_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Cada oveja, con su pareja.",
+                      "meaning":  "Like goes with like.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Mexican_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Hombre prevenido vale por dos.",
+                      "meaning":  "Forewarned is forearmed.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Mexican_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A cada pajarillo agrada su nidillo.",
+                      "meaning":  "Every little bird loves its own nest.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Mexican_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Hay que ponerse el huarache antes de espinarse.",
+                      "meaning":  "Put your sandal on before you get pricked: better safe than sorry.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://mexiconewsdaily.com/mexico-living/make-your-spanish-more-mexican-with-these-10-everyday-phrases/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Ahorita",
+                      "meaning":  "Soon, later, or at some undefined time.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://mexiconewsdaily.com/mexico-living/make-your-spanish-more-mexican-with-these-10-everyday-phrases/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "¡Aguas!",
+                      "meaning":  "Watch out!",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://mexiconewsdaily.com/mexico-living/make-your-spanish-more-mexican-with-these-10-everyday-phrases/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Apapachar",
+                      "meaning":  "To show affection with hugs and pampering.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://mexiconewsdaily.com/mexico-living/make-your-spanish-more-mexican-with-these-10-everyday-phrases/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "El mal del puerco",
+                      "meaning":  "The sleepiness after a big meal.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://mexiconewsdaily.com/mexico-living/make-your-spanish-more-mexican-with-these-10-everyday-phrases/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Quedarse con el ojo cuadrado",
+                      "meaning":  "To be very surprised.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://mexiconewsdaily.com/mexico-living/make-your-spanish-more-mexican-with-these-10-everyday-phrases/"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "De hueso colorado",
+                      "meaning":  "Die-hard, fervently devoted.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://mexiconewsdaily.com/mexico-living/make-your-spanish-more-mexican-with-these-10-everyday-phrases/"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¡Hola!",
+                      "meaning":  "Hi!",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Buenos días",
+                      "meaning":  "Good morning.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Buenas tardes",
+                      "meaning":  "Good afternoon.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Mucho gusto.",
+                      "meaning":  "A pleasure to meet you.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "¿Cómo estás?",
+                      "meaning":  "How are you?",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Hasta luego",
+                      "meaning":  "See you later.",
+                      "lang":  "es-MX",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Spanish_phrasebook"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "Traditional Mexican farming grows the \"three sisters\", maize, beans and squash, together so they support each other.",
+                      "source":  "https://en.wikivoyage.org/wiki/Mexico"
+                  },
+                  {
+                      "text":  "Day of the Dead celebrates family and friends who have died.",
+                      "source":  "https://en.wikivoyage.org/wiki/Mexico"
+                  },
+                  {
+                      "text":  "Sugar skulls and a sweet bread called pan de muerto are Day of the Dead treats.",
+                      "source":  "https://en.wikivoyage.org/wiki/Mexico"
+                  },
+                  {
+                      "text":  "Las Posadas are a run of nine evening parties in the Christmas season.",
+                      "source":  "https://en.wikivoyage.org/wiki/Mexico"
+                  },
+                  {
+                      "text":  "Christmas Eve is an evening spent with family.",
+                      "source":  "https://en.wikivoyage.org/wiki/Mexico"
+                  },
+                  {
+                      "text":  "Epiphany marks the Three Wise Men bringing gifts to the baby Jesus.",
+                      "source":  "https://en.wikivoyage.org/wiki/Mexico"
+                  },
+                  {
+                      "text":  "Guadalajara is known as the home of mariachi music and tequila.",
+                      "source":  "https://en.wikivoyage.org/wiki/Mexico"
+                  },
+                  {
+                      "text":  "Indigenous heritage lives on in Mexican Spanish loanwords and traditional dress.",
+                      "source":  "https://en.wikivoyage.org/wiki/Mexico"
+                  }
+              ]
+}

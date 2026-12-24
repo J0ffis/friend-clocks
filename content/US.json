@@ -1,0 +1,198 @@
+{
+    "items":  [
+                  {
+                      "type":  "saying",
+                      "original":  "Actions speak louder than words.",
+                      "meaning":  "What you do matters more than what you say.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/American_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Better late than never.",
+                      "meaning":  "Doing something late beats not doing it at all.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/American_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Birds of a feather flock together.",
+                      "meaning":  "Similar people tend to group together.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/American_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Don't judge a book by its cover.",
+                      "meaning":  "Don't judge by appearances.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/American_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Don't count your chickens before they're hatched.",
+                      "meaning":  "Don't rely on something before it happens.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/American_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "A bird in the hand is worth two in the bush.",
+                      "meaning":  "What you already have is worth more than what you might get.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/American_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Better safe than sorry.",
+                      "meaning":  "Caution is wiser than regret.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/American_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Two wrongs don't make a right.",
+                      "meaning":  "Answering a wrong with another wrong fixes nothing.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/American_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Absence makes the heart grow fonder.",
+                      "meaning":  "Time apart makes you care more.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/American_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "All is well that ends well.",
+                      "meaning":  "A good outcome makes up for the trouble along the way.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/American_proverbs"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "What's up?",
+                      "meaning":  "A casual hello, like \"how are you?\"",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://www.babbel.com/en/magazine/21-totally-useful-american-english-words-and-phrases"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "See you later.",
+                      "meaning":  "Goodbye, not necessarily a plan to meet again.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://www.babbel.com/en/magazine/21-totally-useful-american-english-words-and-phrases"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "No worries.",
+                      "meaning":  "It's not a big deal.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://www.babbel.com/en/magazine/21-totally-useful-american-english-words-and-phrases"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Awesome!",
+                      "meaning":  "Great!",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://www.babbel.com/en/magazine/21-totally-useful-american-english-words-and-phrases"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "I hear you.",
+                      "meaning":  "I understand and relate to your point.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://www.babbel.com/en/magazine/21-totally-useful-american-english-words-and-phrases"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To hang tight.",
+                      "meaning":  "To wait patiently.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://www.babbel.com/en/magazine/21-totally-useful-american-english-words-and-phrases"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "For sure.",
+                      "meaning":  "Definitely.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://www.babbel.com/en/magazine/21-totally-useful-american-english-words-and-phrases"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To give props to someone.",
+                      "meaning":  "To give someone credit.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://www.babbel.com/en/magazine/21-totally-useful-american-english-words-and-phrases"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Bummed.",
+                      "meaning":  "Feeling disappointed.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://www.babbel.com/en/magazine/21-totally-useful-american-english-words-and-phrases"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "To ride shotgun.",
+                      "meaning":  "To sit in the front passenger seat.",
+                      "lang":  "en-US",
+                      "roman":  "",
+                      "source":  "https://www.babbel.com/en/magazine/21-totally-useful-american-english-words-and-phrases"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "The US holiday season stretches from Thanksgiving to New Year's Day.",
+                      "source":  "https://en.wikivoyage.org/wiki/United_States_of_America"
+                  },
+                  {
+                      "text":  "Labor Day falls in September rather than on May 1.",
+                      "source":  "https://en.wikivoyage.org/wiki/United_States_of_America"
+                  },
+                  {
+                      "text":  "Veterans Day honors everyone who served in the armed forces, while Memorial Day remembers those who died in service.",
+                      "source":  "https://en.wikivoyage.org/wiki/United_States_of_America"
+                  },
+                  {
+                      "text":  "Federal holidays that land on a weekend are observed on a nearby weekday.",
+                      "source":  "https://en.wikivoyage.org/wiki/United_States_of_America"
+                  },
+                  {
+                      "text":  "Spanish is the most spoken language after English, used at home by about 45 million people.",
+                      "source":  "https://en.wikivoyage.org/wiki/United_States_of_America"
+                  },
+                  {
+                      "text":  "In Hawaii, some residents speak Hawaii Creole English, often called Pidgin.",
+                      "source":  "https://en.wikivoyage.org/wiki/United_States_of_America"
+                  },
+                  {
+                      "text":  "Americans usually write dates month first.",
+                      "source":  "https://en.wikivoyage.org/wiki/United_States_of_America"
+                  },
+                  {
+                      "text":  "The US mostly uses customary units, and its fluid ounce is slightly bigger than the British imperial one.",
+                      "source":  "https://en.wikivoyage.org/wiki/United_States_of_America"
+                  }
+              ]
+}

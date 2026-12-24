@@ -1,0 +1,198 @@
+{
+    "items":  [
+                  {
+                      "type":  "saying",
+                      "original":  "Níor bhris focal maith fiacail riamh.",
+                      "meaning":  "A good word never broke a tooth.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Irish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bíonn gach tosú lag.",
+                      "meaning":  "Every beginning is weak.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Irish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ní mar a shíltear a bhítear.",
+                      "meaning":  "Things aren't as they seem.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Irish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Bíonn cluasa ar na clathacha.",
+                      "meaning":  "Walls have ears.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Irish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ní thagann ciall roimh aois.",
+                      "meaning":  "Sense does not come before age.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Irish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Casar na daoiní ar a chéile, ach ní chastar na cnuic.",
+                      "meaning":  "People meet each other, but hills never do.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Irish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Is trian de'n obair tús a chur.",
+                      "meaning":  "Getting started is a third of the work.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Irish_proverbs"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Dia dhuit",
+                      "meaning":  "Hello.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Conas atá tú?",
+                      "meaning":  "How are you?",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Maidin maith.",
+                      "meaning":  "Good morning.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Tráthnóna maith.",
+                      "meaning":  "Good evening.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Oíche mhaith.",
+                      "meaning":  "Good night.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Slán",
+                      "meaning":  "Goodbye.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Deas bualadh leat.",
+                      "meaning":  "Nice to meet you.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Táim go maith",
+                      "meaning":  "I'm well.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Le do thoil",
+                      "meaning":  "Please.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Go raibh maith agat",
+                      "meaning":  "Thank you.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Cad is ainm duit?",
+                      "meaning":  "What is your name?",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Gabh mo leithscéal.",
+                      "meaning":  "Excuse me.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Tá brón orm.",
+                      "meaning":  "I'm sorry.",
+                      "lang":  "ga",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Irish_phrasebook"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "Under the constitution, Irish is the first official language, alongside English.",
+                      "source":  "https://en.wikivoyage.org/wiki/Ireland"
+                  },
+                  {
+                      "text":  "Ireland has long been called the Land of Saints and Scholars.",
+                      "source":  "https://en.wikivoyage.org/wiki/Ireland"
+                  },
+                  {
+                      "text":  "Hurling is one of the fastest field sports in the world.",
+                      "source":  "https://en.wikivoyage.org/wiki/Ireland"
+                  },
+                  {
+                      "text":  "Camogie is a women's sport very similar to hurling.",
+                      "source":  "https://en.wikivoyage.org/wiki/Ireland"
+                  },
+                  {
+                      "text":  "Irish round towers, mostly built between the 9th and 12th centuries, served as monastery bell towers.",
+                      "source":  "https://en.wikivoyage.org/wiki/Ireland"
+                  },
+                  {
+                      "text":  "Pubs with traditional music sessions are a good place to experience Gaelic culture.",
+                      "source":  "https://en.wikivoyage.org/wiki/Ireland"
+                  },
+                  {
+                      "text":  "In Irish English, \"deadly\" usually means cool or great.",
+                      "source":  "https://en.wikivoyage.org/wiki/Ireland"
+                  },
+                  {
+                      "text":  "\"Craic\" covers high-spirited fun and friendly teasing.",
+                      "source":  "https://en.wikivoyage.org/wiki/Ireland"
+                  }
+              ]
+}

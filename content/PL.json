@@ -1,0 +1,198 @@
+{
+    "items":  [
+                  {
+                      "type":  "greeting",
+                      "original":  "Cześć",
+                      "meaning":  "Hi",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Polish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Dzień dobry",
+                      "meaning":  "Good day / good morning",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Polish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Dobry wieczór",
+                      "meaning":  "Good evening",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Polish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Dobranoc",
+                      "meaning":  "Good night",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Polish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Do widzenia",
+                      "meaning":  "Goodbye",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Polish_phrasebook"
+                  },
+                  {
+                      "type":  "greeting",
+                      "original":  "Jak się masz?",
+                      "meaning":  "How are you?",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Polish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Proszę",
+                      "meaning":  "Please",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Polish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Dziękuję.",
+                      "meaning":  "Thank you.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Polish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Nie ma za co",
+                      "meaning":  "You\u0027re welcome",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Polish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Przepraszam.",
+                      "meaning":  "Excuse me / I\u0027m sorry.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Polish_phrasebook"
+                  },
+                  {
+                      "type":  "phrase",
+                      "original":  "Nie rozumiem",
+                      "meaning":  "I don\u0027t understand",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikivoyage.org/wiki/Polish_phrasebook"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Co z jabłoni spadnie, niedaleko upadnie.",
+                      "meaning":  "The apple doesn\u0027t fall far from the tree.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Polish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Kropla drąży kamień.",
+                      "meaning":  "Drop by drop wears away the stone.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Polish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nie wszystko złoto, co się świeci.",
+                      "meaning":  "All that glitters is not gold.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Polish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Dobry początek to połowa roboty.",
+                      "meaning":  "A good start is half the work.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Polish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Do tanga trzeba dwojga.",
+                      "meaning":  "It takes two to tango.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Polish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Jak sobie pościelesz, tak się wyśpisz.",
+                      "meaning":  "As you make your bed, so you will sleep.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Polish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Nie ma reguły bez wyjątku.",
+                      "meaning":  "There is no rule without an exception.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Polish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Ten się śmieje, kto się śmieje ostatni",
+                      "meaning":  "Whoever laughs last, laughs best.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Polish_proverbs"
+                  },
+                  {
+                      "type":  "saying",
+                      "original":  "Gdzie nie można przeskoczyć, tam trzeba podleźć.",
+                      "meaning":  "If you can\u0027t jump over it, crawl under it.",
+                      "lang":  "pl",
+                      "roman":  "",
+                      "source":  "https://en.wikiquote.org/wiki/Polish_proverbs"
+                  }
+              ],
+    "facts":  [
+                  {
+                      "text":  "The first known written mention of the word vodka is in court documents from 1405.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Poland"
+                  },
+                  {
+                      "text":  "Mead, a honey wine, has been a traditional Polish drink since the Middle Ages.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Poland"
+                  },
+                  {
+                      "text":  "The traditional Christmas Eve supper is called Wigilia, often served with a dried-fruit kompot.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Poland"
+                  },
+                  {
+                      "text":  "On Fat Thursday, before Lent, Poles eat lots of pączki (filled doughnuts) and other sweets.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Poland"
+                  },
+                  {
+                      "text":  "Pierogi can be savoury or sweet, with fillings from potato and cheese to fruit.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Poland"
+                  },
+                  {
+                      "text":  "Poland\u0027s national dances include the polonaise, mazur, krakowiak, oberek and kujawiak.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Poland"
+                  },
+                  {
+                      "text":  "Kraków has one of Europe\u0027s best-preserved Gothic and Renaissance old urban complexes.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Poland"
+                  },
+                  {
+                      "text":  "The Polish School of Posters became a celebrated graphic design movement in the mid-20th century.",
+                      "source":  "https://en.wikipedia.org/wiki/Culture_of_Poland"
+                  }
+              ]
+}
